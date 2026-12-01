@@ -1,7 +1,6 @@
 import { useEffect, useState, ReactNode } from "react";
 import { Link, useLocation } from "react-router-dom";
 import {
-  Wind,
   Menu,
   X,
   Phone,
@@ -70,14 +69,12 @@ export function Header() {
 
       <div className="header-main">
         <div className="wrap nav">
-          <Link to="/" className="brand">
-            <span className="brandmark">
-              <Wind />
-            </span>
-            <span>
-              {SITE_SETTINGS.shortName}
-              <small>PVT. LTD. · DUCTING &amp; STEEL FABRICATION</small>
-            </span>
+          <Link to="/" className="brand" aria-label={SITE_SETTINGS.companyName}>
+            <img
+              src="/images/akt-logo-light.png"
+              alt="AKT Air Management System Pvt. Ltd."
+              className="header-logo-img"
+            />
           </Link>
 
           <button className="mobile-toggle" onClick={() => setOpen(!open)} aria-label="Toggle menu">
@@ -132,15 +129,13 @@ export function Footer() {
     <footer className="site-footer-dark">
       <div className="wrap footer-dark-grid">
         <div>
-          <div className="brand footer-brand-dark">
-            <span className="brandmark">
-              <Wind />
-            </span>
-            <span>
-              {SITE_SETTINGS.shortName}
-              <small>PRIVATE LIMITED</small>
-            </span>
-          </div>
+          <Link to="/" className="footer-logo-link" aria-label={SITE_SETTINGS.companyName}>
+            <img
+              src="/images/akt-logo-dark.png"
+              alt="AKT Air Management System Pvt. Ltd."
+              className="footer-logo-img"
+            />
+          </Link>
           <p className="footer-dark-desc">{SITE_SETTINGS.footerDescription}</p>
           <Link to="/about" className="footer-readmore">
             Read More →
