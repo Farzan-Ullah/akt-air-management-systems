@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>/</loc><priority>1.0</priority></url>
+  <url><loc>/about</loc><priority>0.8</priority></url>
+  <url><loc>/services</loc><priority>0.9</priority></url>
+  <url><loc>/services/gi-galvanized-iron-ducting</loc><priority>0.8</priority></url>
+  <url><loc>/services/stainless-steel-ss-ducting</loc><priority>0.8</priority></url>
+  <url><loc>/services/aluminum-ducting</loc><priority>0.8</priority></url>
+  <url><loc>/services/pre-insulated-acoustic-ducting</loc><priority>0.8</priority></url>
+  <url><loc>/services/duct-accessories</loc><priority>0.8</priority></url>
+  <url><loc>/services/handrails-safety-railings</loc><priority>0.8</priority></url>
+  <url><loc>/services/industrial-platforms-walkways</loc><priority>0.8</priority></url>
+  <url><loc>/services/staircases-caged-ladders</loc><priority>0.8</priority></url>
+  <url><loc>/services/hvac-mep-structural-supports</loc><priority>0.8</priority></url>
+  <url><loc>/services/custom-gates-grills-enclosures</loc><priority>0.8</priority></url>
+  <url><loc>/services/air-handling-units-ahus</loc><priority>0.8</priority></url>
+  <url><loc>/services/aluminum-air-diffusers</loc><priority>0.8</priority></url>
+  <url><loc>/services/aluminum-air-grills</loc><priority>0.8</priority></url>
+  <url><loc>/services/central-ac-amc-services</loc><priority>0.8</priority></url>
+  <url><loc>/projects</loc><priority>0.9</priority></url>
+  <url><loc>/projects/patancheru-pharma-ss-cleanroom-ducting</loc><priority>0.8</priority></url>
+  <url><loc>/projects/industrial-exhaust-ducting-and-steel-platforms</loc><priority>0.8</priority></url>
+  <url><loc>/projects/commercial-it-park-gi-ducting-and-handrails</loc><priority>0.8</priority></url>
+  <url><loc>/contact</loc><priority>0.8</priority></url>
+</urlset>
