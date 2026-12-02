@@ -23,7 +23,7 @@ export function AboutPage() {
       <section
         className="page-banner"
         style={{
-          backgroundImage: `linear-gradient(90deg,rgba(26,25,25,.90),rgba(26,25,25,.72)),url(${ABOUT_DATA.heroImageUrl})`
+          backgroundImage: `linear-gradient(90deg,rgba(26,25,25,.90),rgba(26,25,25,.72)),url("${ABOUT_DATA.heroImageUrl}")`
         }}
       >
         <div className="wrap">

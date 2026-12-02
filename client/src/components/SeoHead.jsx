@@ -4,7 +4,8 @@ import { SITE_SETTINGS } from "../data/siteData";
 function toAbsoluteUrl(baseUrl, pathOrUrl) {
   if (!pathOrUrl) return "";
   if (/^https?:\/\//i.test(pathOrUrl)) return pathOrUrl;
-  return `${baseUrl}${pathOrUrl.startsWith("/") ? pathOrUrl : `/${pathOrUrl}`}`;
+  const normalized = pathOrUrl.startsWith("/") ? pathOrUrl : `/${pathOrUrl}`;
+  return `${baseUrl}${encodeURI(normalized)}`;
 }
 
 export function SeoHead({

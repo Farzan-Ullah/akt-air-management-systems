@@ -121,7 +121,7 @@ export const CORE_CAPABILITIES = [
     title: "Air Distribution & AHUs",
     description:
       "High-efficiency Air Handling Units (AHUs), aluminum air grilles, diffusers, and Central AC Annual Maintenance Contracts (AMC).",
-    imageUrl: "/images/hero-duct-3.jpg",
+    imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.56.55 AM (1).jpeg",
     url: "/services?group=hvac"
   }
 ];
@@ -167,7 +167,7 @@ export const SERVICES = [
     fullDescription:
       "Manufactured at our Patancheru facility using high-grade galvanized steel sheets (18G to 26G) with precision Pittsburgh and snap-lock seams, TDF flanges, and angle-iron stiffeners for commercial and industrial HVAC systems.",
     specifications: "18G to 26G GI sheets · Pittsburgh / snap-lock seams · TDF & angle flanges",
-    imageUrl: "/images/hero-duct-1.jpg",
+    imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.57.03 AM.jpeg",
     features: [
       "18G to 26G high-grade galvanized steel sheets",
       "Precision Pittsburgh and snap-lock seams",
@@ -191,7 +191,7 @@ export const SERVICES = [
     fullDescription:
       "Precision-fabricated SS 304 and SS 316 ductwork with clean TIG-welded seams and sanitary finishes, engineered specifically for sterile cleanrooms, pharmaceutical labs, hospital air distribution, and heavy-duty kitchen exhaust lines.",
     specifications: "SS 304 / SS 316 grades · TIG-welded hygienic joints",
-    imageUrl: "/images/hero-duct-2.jpg",
+    imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.56.57 AM (2).jpeg",
     features: [
       "SS 304 and SS 316 corrosion-resistant construction",
       "TIG-welded leak-proof and liquid-tight exhaust options",
@@ -215,7 +215,7 @@ export const SERVICES = [
     fullDescription:
       "Custom-formed aluminum sheet metal ducting offering lightweight handling, rust-proof reliability, and clean air transport in high-humidity facilities, coastal/chemical zones, and specialized industrial ventilation setups.",
     specifications: "Lightweight corrosion-proof aluminum alloy sheets",
-    imageUrl: "/images/hero-duct-6.jpg",
+    imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.57.04 AM.jpeg",
     features: [
       "Lightweight and non-corrosive aluminum construction",
       "Precision bends, tapers, and flanged connections",
@@ -238,7 +238,7 @@ export const SERVICES = [
     fullDescription:
       "Thermal and acoustic-lined ducting assemblies engineered to reduce conductive heat gain, prevent surface condensation, and absorb equipment fan noise across offices, hospitals, auditoriums, and cleanrooms.",
     specifications: "Thermal cladding & acoustic inner lining",
-    imageUrl: "/images/hero-duct-3.jpg",
+    imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.57.02 AM (1).jpeg",
     features: [
       "Nitrile rubber / glass-wool thermal insulation",
       "Perforated acoustic liner options near AHU discharges",
@@ -333,7 +333,7 @@ export const SERVICES = [
     fullDescription:
       "Custom-fabricated industrial MS spiral and straight-flight staircases, exterior fire-escape stairways, and OSHA/IS-aligned safety-caged vertical access ladders for rooftops, silos, and plant rooms.",
     specifications: "MS spiral & fire-escape stairs · Safety-caged vertical ladders",
-    imageUrl: "/images/steel-railing-2.jpg",
+    imageUrl: "/images/steel-stairs.jpg",
     features: [
       "Anti-skid chequered or grating stair treads",
       "Full safety hoops and intermediate landing platforms on caged ladders",
@@ -356,7 +356,7 @@ export const SERVICES = [
     fullDescription:
       "Precision structural supports fabricated in-house for MEP contractors and facility owners—including heavy-duty AHU base skids, chiller structural frames, multi-tier pipe racks, duct trapeze brackets, and rooftop equipment pedestals.",
     specifications: "AHU skids · Chiller frames · Pipe racks · Rooftop pedestals",
-    imageUrl: "/images/steel-welding.jpg",
+    imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.57.05 AM.jpeg",
     features: [
       "Heavy channel & ISMB structural equipment skids",
       "Vibration-isolated chiller and AHU mounting frames",
@@ -379,7 +379,7 @@ export const SERVICES = [
     fullDescription:
       "Bespoke MS and SS fabrication covering industrial sliding/swing security gates, perimeter safety fencing, OSHA-style rotating machine guards, heavy-duty louver sub-frames, and custom architectural metalwork.",
     specifications: "Security gates · Machine guards · Louver frames · Custom metalwork",
-    imageUrl: "/images/steel-stairs.jpg",
+    imageUrl: "/images/steel-welding.jpg",
     features: [
       "Heavy-duty sliding and hinged industrial gates",
       "Perforated/mesh machine safety enclosures",
@@ -450,7 +450,7 @@ export const SERVICES = [
     fullDescription:
       "Heavy-duty extruded aluminum supply and return air grilles, double-deflection registers, weatherproof fresh air intake louvers with bird screens, and continuous linear bar grilles for commercial walls, ducts, and facades.",
     specifications: "Supply/return grills · Fresh air louvers · Linear bar grills",
-    imageUrl: "/images/hero-duct-5.jpg",
+    imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.56.54 AM.jpeg",
     features: [
       "Single and double deflection adjustable blade grilles",
       "Weatherproof exterior fresh-air louvers with bird mesh",
@@ -473,7 +473,7 @@ export const SERVICES = [
     fullDescription:
       "Structured comprehensive and non-comprehensive Annual Maintenance Contracts (AMC) for commercial buildings, pharma plants, and hospitals—covering scheduled preventive maintenance, AHU/chiller coil cleaning, damper & duct leakage inspection, filter replacement, and priority breakdown support.",
     specifications: "Comprehensive & Non-Comprehensive AMC · Preventive & Emergency Support",
-    imageUrl: "/images/hero-duct-2.jpg",
+    imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.56.55 AM (1).jpeg",
     features: [
       "Scheduled monthly/quarterly preventive maintenance visits",
       "AHU coil, blower, belt, and filter servicing",
@@ -513,7 +513,7 @@ export const PROJECTS = [
       "Heavy-gauge GI exhaust duct runs, structural pipe racks, MS catwalk maintenance platforms, and caged access ladders.",
     fullDescription:
       "Delivered integrated sheet-metal exhaust ducting alongside heavy structural MS maintenance platforms, anti-slip grating walkways, safety handrails, and equipment support skids—manufactured in-house at M G Road, Patancheru.",
-    imageUrl: "/images/hero-duct-1.jpg"
+    imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.56.56 AM.jpeg"
   },
   {
     slug: "commercial-it-park-gi-ducting-and-handrails",
@@ -569,7 +569,7 @@ export const INDUSTRIES = [
     description:
       "Industrial ventilation systems, mezzanine railings, and heavy-duty gates.",
     servicesOffered: ["Industrial Ventilation", "Mezzanine Railings", "Security Gates"],
-    imageUrl: "/images/warehouse.jpg"
+    imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.56.56 AM.jpeg"
   }
 ];
 
@@ -611,6 +611,105 @@ export const ABOUT_DATA = {
   manufacturingEdge:
     "Located at M G Road, Patancheru, our workshop is equipped to handle bulk manufacturing as well as bespoke site-specific fabrication. By maintaining strict control over material sourcing, cutting, bending, welding, and finishing, we eliminate middleman delays and ensure consistent quality across every linear foot of ducting and every ton of fabricated steel.",
   heroImageUrl: "/images/hero-duct-3.jpg",
-  introImageUrl: "/images/hero-duct-1.jpg",
+  introImageUrl: "/images/WhatsApp Image 2026-12-02 at 11.57.02 AM (1).jpeg",
   workshopImageUrl: "/images/steel-welding.jpg"
 };
+
+export const GALLERY_ITEMS = [
+  {
+    id: "workshop-flanged-gi-ducting",
+    title: "Workshop-Fabricated Rectangular GI Ducts",
+    category: "Ducting Fabrication",
+    caption: "Precision flanged galvanized iron ductwork fabricated in-house at our Patancheru workshop.",
+    imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.57.03 AM.jpeg",
+    alt: "Stacked rectangular flanged GI ducts fabricated at AKT Patancheru workshop"
+  },
+  {
+    id: "insulated-ducting-ss-hoods",
+    title: "Thermal-Insulated Ducting & SS Exhaust Hoods",
+    category: "Ducting Fabrication",
+    caption: "Foil-clad insulated rectangular supply ducting on channel trapeze supports alongside SS hoods.",
+    imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.57.02 AM (1).jpeg",
+    alt: "Thermal-insulated foil-clad HVAC ducting and stainless steel exhaust hoods"
+  },
+  {
+    id: "suspended-exterior-ductwork",
+    title: "Suspended Exterior Ductwork & Discharge Hood",
+    category: "Ducting Fabrication",
+    caption: "Weather-resistant suspended rectangular ducting with threaded-rod hangers and bird-mesh screen.",
+    imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.57.04 AM.jpeg",
+    alt: "Exterior suspended rectangular HVAC ducting with discharge screen and hangers"
+  },
+  {
+    id: "commercial-ss-baffle-hood",
+    title: "Commercial Kitchen SS Exhaust Canopy & GI Duct",
+    category: "Ducting Fabrication",
+    caption: "Stainless steel baffle-filter exhaust hood integrated with heavy-gauge GI exhaust trunking.",
+    imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.56.57 AM (2).jpeg",
+    alt: "Stainless steel commercial kitchen exhaust hood connected to GI ducting"
+  },
+  {
+    id: "ceiling-ahu-canvas-connector",
+    title: "Ceiling AHU & Canvas Flexible Connector",
+    category: "AHUs & Air Distribution",
+    caption: "Ceiling-suspended air handling unit paired with vibration-isolating canvas connector and GI duct.",
+    imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.56.55 AM (1).jpeg",
+    alt: "Technician installing ceiling Air Handling Unit with canvas connector and GI ducting"
+  },
+  {
+    id: "aluminum-air-grille-vcd",
+    title: "Aluminum Air Grille with Volume Control Damper",
+    category: "AHUs & Air Distribution",
+    caption: "Extruded aluminum grille fitted with opposed-blade VCD for precision branch airflow balancing.",
+    imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.56.54 AM.jpeg",
+    alt: "Aluminum air grille with opposed-blade volume control damper mounted on GI duct"
+  },
+  {
+    id: "round-diffuser-spiral-duct",
+    title: "Round Aluminum Diffuser & Spiral Duct",
+    category: "AHUs & Air Distribution",
+    caption: "Architectural round ceiling air diffuser integrated directly onto galvanized spiral ductwork.",
+    imageUrl: "/images/hero-duct-4.jpg",
+    alt: "Round aluminum air diffuser mounted on galvanized spiral HVAC duct"
+  },
+  {
+    id: "modular-ahu-plant-room",
+    title: "Double-Skin Modular AHU Plant Room",
+    category: "AHUs & Air Distribution",
+    caption: "Commercial double-skin Air Handling Units connected to insulated supply and return manifolds.",
+    imageUrl: "/images/hero-duct-3.jpg",
+    alt: "Double-skin modular Air Handling Units connected to insulated HVAC ductwork"
+  },
+  {
+    id: "rooftop-centrifugal-exhaust-blower",
+    title: "Rooftop Centrifugal Blower & GI Transition",
+    category: "Industrial Ventilation",
+    caption: "Heavy-duty centrifugal exhaust fan on structural steel motor frame with custom GI taper transition.",
+    imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.57.05 AM.jpeg",
+    alt: "Rooftop centrifugal exhaust blower with steel frame and GI duct transition"
+  },
+  {
+    id: "industrial-axial-exhaust-fans",
+    title: "Industrial Axial Flow Exhaust Fans",
+    category: "Industrial Ventilation",
+    caption: "High-capacity flanged axial exhaust fan assemblies prepared for industrial ventilation dispatch.",
+    imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.56.53 AM (2).jpeg",
+    alt: "Industrial axial flow exhaust fans at AKT workshop"
+  },
+  {
+    id: "industrial-riser-duct-stands",
+    title: "Industrial Ventilation Risers & Steel Stands",
+    category: "Steel & Supports",
+    caption: "Insulated exterior duct risers and industrial air coolers mounted on custom-welded MS stands.",
+    imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.56.56 AM.jpeg",
+    alt: "Industrial building exterior with insulated duct risers on welded steel frames"
+  },
+  {
+    id: "brushed-ss-handrail-fabrication",
+    title: "Brushed SS 304 Handrails & Railings",
+    category: "Steel & Supports",
+    caption: "Precision TIG-welded stainless steel architectural handrails with flush-ground joints.",
+    imageUrl: "/images/steel-handrail.jpg",
+    alt: "Custom fabricated brushed stainless steel handrail installation"
+  }
+];

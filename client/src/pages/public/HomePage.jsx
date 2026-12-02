@@ -15,6 +15,7 @@ import {
   Factory,
   Wrench
 } from "lucide-react";
+import { GallerySection } from "../../components/GallerySection";
 import { PublicLayout } from "../../components/PublicLayout";
 import { QuoteForm } from "../../components/QuoteForm";
 import { SeoHead } from "../../components/SeoHead";
@@ -68,7 +69,7 @@ export function HomePage() {
             <div
               key={slide.src}
               className={`hero-slide ${idx === slideIndex ? "is-active" : ""}`}
-              style={{ backgroundImage: `url(${slide.src})` }}
+              style={{ backgroundImage: `url("${slide.src}")` }}
               role="img"
               aria-label={slide.alt}
             />
@@ -395,8 +396,11 @@ export function HomePage() {
         </div>
       </section>
 
+      {/* Workshop & Site Gallery */}
+      <GallerySection />
+
       {/* FAQs */}
-      <section className="section section-soft faq-band" id="faq">
+      <section className="section faq-band" id="faq">
         <div className="wrap faq">
           <div>
             <div className="eyebrow dark">FREQUENTLY ASKED</div>
@@ -423,8 +427,8 @@ export function HomePage() {
       </section>
 
       {/* Quick Inquiry & Quote Section */}
-      <section className="section wrap" id="quote">
-        <div className="quote-layout">
+      <section className="section section-soft" id="quote">
+        <div className="wrap quote-layout">
           <div>
             <div className="eyebrow dark">REQUEST A QUOTE</div>
             <h2>
