@@ -9,8 +9,9 @@ export function ContactPage() {
     <PublicLayout>
       <SeoHead
         title={`Contact Us | ${SITE_SETTINGS.companyName}`}
-        description="Get in touch with AKT Air Management Systems Pvt. Ltd. in Patancheru, Hyderabad for HVAC ducting and custom steel fabrication quotes."
+        description="Contact AKT Air Management Systems Pvt. Ltd. at M G Road, Patancheru, Hyderabad for GI/SS HVAC ducting, MS/SS steel fabrication, AHU & Central AC AMC quotes."
         canonicalPath="/contact"
+        pageType="ContactPage"
         breadcrumbs={[
           { name: "Home", url: "/" },
           { name: "Contact Us", url: "/contact" }
@@ -42,7 +43,7 @@ export function ContactPage() {
             </p>
             <div className="contact-points">
               <p>
-                <MapPin />
+                <MapPin aria-hidden="true" />
                 <span>
                   <strong>Office Address:</strong>
                   <br />
@@ -50,7 +51,7 @@ export function ContactPage() {
                 </span>
               </p>
               <p>
-                <Mail />
+                <Mail aria-hidden="true" />
                 <span>
                   <strong>Email:</strong>{" "}
                   <a href={`mailto:${SITE_SETTINGS.email}`} className="text-link" style={{ marginTop: 0 }}>
@@ -60,34 +61,34 @@ export function ContactPage() {
               </p>
               {SITE_SETTINGS.phone && (
                 <p>
-                  <Phone />
+                  <Phone aria-hidden="true" />
                   <span>
                     <strong>Phone:</strong> {SITE_SETTINGS.phone}
                   </span>
                 </p>
               )}
               <p>
-                <Globe />
+                <Globe aria-hidden="true" />
                 <span>
                   <strong>Website:</strong> {SITE_SETTINGS.website}
                 </span>
               </p>
               <p>
-                <Clock />
+                <Clock aria-hidden="true" />
                 <span>
                   <strong>Working Hours:</strong> {SITE_SETTINGS.businessHours}
                 </span>
               </p>
               <p>
-                <MapPin />
+                <MapPin aria-hidden="true" />
                 <a
                   href={SITE_SETTINGS.mapsUrl}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="text-link"
                   style={{ marginTop: 0 }}
                 >
-                  Open Patancheru Location in Google Maps <ExternalLink size={14} />
+                  Open Patancheru Location in Google Maps <ExternalLink size={14} aria-hidden="true" />
                 </a>
               </p>
             </div>

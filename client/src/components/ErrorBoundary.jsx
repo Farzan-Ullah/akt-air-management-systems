@@ -1,15 +1,13 @@
-import { Component, ErrorInfo, ReactNode } from "react";
+import { Component } from "react";
 
-type State = { hasError: boolean; message: string };
+export class ErrorBoundary extends Component {
+  state = { hasError: false, message: "" };
 
-export class ErrorBoundary extends Component<{ children: ReactNode }, State> {
-  state: State = { hasError: false, message: "" };
-
-  static getDerivedStateFromError(error: Error): State {
+  static getDerivedStateFromError(error) {
     return { hasError: true, message: error.message || "Unexpected rendering error" };
   }
 
-  componentDidCatch(error: Error, info: ErrorInfo) {
+  componentDidCatch(error, info) {
     console.error("UI ErrorBoundary:", error, info);
   }
 

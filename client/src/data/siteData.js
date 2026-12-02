@@ -1,14 +1,4 @@
-import {
-  AboutData,
-  FaqItem,
-  IndustryItem,
-  NavItem,
-  ProjectItem,
-  ServiceItem,
-  SiteSettings
-} from "../types";
-
-export const SITE_SETTINGS: SiteSettings = {
+export const SITE_SETTINGS = {
   companyName: "AKT Air Management Systems Private Limited",
   shortName: "AKT AIR MANAGEMENT SYSTEMS",
   tagline:
@@ -30,17 +20,18 @@ export const SITE_SETTINGS: SiteSettings = {
   footerDescription:
     "Headquartered in Patancheru, Hyderabad, delivering precision sheet metal HVAC ducting, custom MS/SS steel fabrication, AHUs, air distribution terminals, and Central AC AMC across Telangana.",
   seo: {
+    canonicalBaseUrl: "https://www.aktams.com",
     defaultTitle:
-      "AKT Air Management Systems Pvt. Ltd. | Precision Ducting & Custom Steel Fabrication in Hyderabad",
+      "AKT Air Management Systems | HVAC Ducting & Steel Fabrication Hyderabad",
     defaultDescription:
-      "Precision HVAC ducting fabrication (GI, SS 304/316, Aluminum), MS/SS handrails, industrial platforms, AHUs, air diffusers, grilles, and Central AC AMC from our Patancheru, Hyderabad manufacturing hub.",
+      "Precision HVAC ducting (GI, SS 304/316, Aluminum), MS/SS handrails, industrial steel platforms, AHUs, diffusers & Central AC AMC in Patancheru, Hyderabad.",
     defaultKeywords:
       "HVAC ducting fabrication Hyderabad, GI ducting Patancheru, stainless steel ducting cleanroom, MS SS handrails Hyderabad, industrial steel fabrication Hyderabad, Air Handling Units Hyderabad, aluminum air diffusers grilles Hyderabad, Central AC AMC Hyderabad",
     ogImageUrl: "/images/hero-duct-1.jpg"
   }
 };
 
-export const NAV_LINKS: NavItem[] = [
+export const NAV_LINKS = [
   { label: "Home", url: "/" },
   { label: "About Us", url: "/about" },
   {
@@ -163,7 +154,7 @@ export const WHY_CHOOSE_AKT = [
   }
 ];
 
-export const SERVICES: ServiceItem[] = [
+export const SERVICES = [
   // A. HVAC Ducting Fabrication (Core Specialty)
   {
     slug: "gi-galvanized-iron-ducting",
@@ -334,7 +325,7 @@ export const SERVICES: ServiceItem[] = [
   {
     slug: "staircases-caged-ladders",
     group: "steel",
-    groupLabel: "Steel Fabrication",
+    groupLabel: "Steel Fabrication Works",
     title: "Staircases & Caged Ladders",
     category: "Steel Fabrication",
     shortDescription:
@@ -357,7 +348,7 @@ export const SERVICES: ServiceItem[] = [
   {
     slug: "hvac-mep-structural-supports",
     group: "steel",
-    groupLabel: "Steel Fabrication",
+    groupLabel: "Steel Fabrication Works",
     title: "HVAC & MEP Structural Supports",
     category: "Steel Fabrication",
     shortDescription:
@@ -380,7 +371,7 @@ export const SERVICES: ServiceItem[] = [
   {
     slug: "custom-gates-grills-enclosures",
     group: "steel",
-    groupLabel: "Steel Fabrication",
+    groupLabel: "Steel Fabrication Works",
     title: "Custom Gates, Grills & Enclosures",
     category: "Steel Fabrication",
     shortDescription:
@@ -497,7 +488,7 @@ export const SERVICES: ServiceItem[] = [
   }
 ];
 
-export const PROJECTS: ProjectItem[] = [
+export const PROJECTS = [
   {
     slug: "patancheru-pharma-ss-cleanroom-ducting",
     title: "Pharmaceutical Cleanroom SS Ducting & AHU Integration",
@@ -539,7 +530,7 @@ export const PROJECTS: ProjectItem[] = [
   }
 ];
 
-export const INDUSTRIES: IndustryItem[] = [
+export const INDUSTRIES = [
   {
     slug: "pharmaceuticals-cleanrooms",
     title: "Pharmaceuticals & Cleanrooms",
@@ -582,7 +573,7 @@ export const INDUSTRIES: IndustryItem[] = [
   }
 ];
 
-export const FAQS: FaqItem[] = [
+export const FAQS = [
   {
     question: "Do you manufacture both HVAC ducting and steel fabrication works in-house?",
     answer:
@@ -605,7 +596,7 @@ export const FAQS: FaqItem[] = [
   }
 ];
 
-export const ABOUT_DATA: AboutData = {
+export const ABOUT_DATA = {
   eyebrow: "ABOUT AKT AIR MANAGEMENT SYSTEMS PVT. LTD.",
   title: "Precision Ducting & Custom Steel Fabrication Hub in Patancheru",
   subtitle:

@@ -1,4 +1,4 @@
-import { useState, FormEvent, ChangeEvent } from "react";
+import { useState } from "react";
 import { ArrowRight, CheckCircle2, Mail, Paperclip } from "lucide-react";
 import { SITE_SETTINGS } from "../data/siteData";
 
@@ -10,20 +10,20 @@ const INQUIRY_SERVICE_OPTIONS = [
   "Other"
 ];
 
-export function QuoteForm({ defaultService = "" }: { defaultService?: string }) {
-  const [submitted, setSubmitted] = useState<Record<string, string> | null>(null);
+export function QuoteForm({ defaultService = "" }) {
+  const [submitted, setSubmitted] = useState(null);
   const [boqFileName, setBoqFileName] = useState("");
   const [error, setError] = useState("");
 
-  function onBoqChange(e: ChangeEvent<HTMLInputElement>) {
+  function onBoqChange(e) {
     const file = e.target.files?.[0];
     setBoqFileName(file ? file.name : "");
   }
 
-  function submit(e: FormEvent<HTMLFormElement>) {
+  function submit(e) {
     e.preventDefault();
     setError("");
-    const data = Object.fromEntries(new FormData(e.currentTarget).entries()) as Record<string, string>;
+    const data = Object.fromEntries(new FormData(e.currentTarget).entries());
     if (!data.name?.trim() || !data.phone?.trim()) {
       setError("Full Name / Company Name and Phone Number are required.");
       return;
@@ -51,8 +51,8 @@ export function QuoteForm({ defaultService = "" }: { defaultService?: string }) 
     )}&body=${encodeURIComponent(bodyText)}`;
 
     return (
-      <div className="success">
-        <CheckCircle2 size={32} />
+      <div className="success" role="status" aria-live="polite">
+        <CheckCircle2 size={32} aria-hidden="true" />
         <h3>Inquiry Summary Ready — {submitted.name}</h3>
         <p>
           Click below to send your specifications (and attach your CAD/BOQ file if applicable) directly to{" "}
@@ -60,7 +60,7 @@ export function QuoteForm({ defaultService = "" }: { defaultService?: string }) 
         </p>
         <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
           <a className="btn" href={mailHref}>
-            <Mail size={16} /> Send via Email ({SITE_SETTINGS.email})
+            <Mail size={16} aria-hidden="true" /> Send via Email ({SITE_SETTINGS.email})
           </a>
           <button className="btn btn-ghost" type="button" onClick={() => setSubmitted(null)}>
             Prepare another inquiry
@@ -71,19 +71,19 @@ export function QuoteForm({ defaultService = "" }: { defaultService?: string }) 
   }
 
   return (
-    <form className="quote-form" onSubmit={submit}>
+    <form className="quote-form" onSubmit={submit} aria-label="Request a technical quote">
       <div className="form-grid">
         <label>
           Full Name / Company Name *
-          <input name="name" required placeholder="Your name or company" />
+          <input name="name" required autoComplete="organization" placeholder="Your name or company" />
         </label>
         <label>
           Phone Number *
-          <input name="phone" required placeholder="+91 98XXXXXXXX" />
+          <input name="phone" type="tel" required autoComplete="tel" placeholder="+91 98XXXXXXXX" />
         </label>
         <label>
           Email Address
-          <input name="email" type="email" placeholder="you@company.com" />
+          <input name="email" type="email" autoComplete="email" placeholder="you@company.com" />
         </label>
         <label>
           Service Required
@@ -109,7 +109,7 @@ export function QuoteForm({ defaultService = "" }: { defaultService?: string }) 
         <label>
           BOQ / CAD Drawing Reference (optional)
           <div className="file-input-wrap">
-            <Paperclip size={15} />
+            <Paperclip size={15} aria-hidden="true" />
             <input type="file" accept=".pdf,.dwg,.dxf,.xls,.xlsx,.doc,.docx,image/*" onChange={onBoqChange} />
           </div>
           {boqFileName && <small className="file-selected-name">Selected: {boqFileName}</small>}
@@ -125,10 +125,10 @@ export function QuoteForm({ defaultService = "" }: { defaultService?: string }) 
         />
       </label>
 
-      {error && <p className="error">{error}</p>}
+      {error && <p className="error" role="alert">{error}</p>}
 
       <button className="btn" type="submit">
-        Request Technical Estimate <ArrowRight size={17} />
+        Request Technical Estimate <ArrowRight size={17} aria-hidden="true" />
       </button>
       <p className="fineprint">
         Or email your BOQ / CAD drawings directly to {SITE_SETTINGS.email}.

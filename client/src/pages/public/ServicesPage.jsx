@@ -5,23 +5,22 @@ import { PublicLayout } from "../../components/PublicLayout";
 import { QuoteForm } from "../../components/QuoteForm";
 import { SeoHead } from "../../components/SeoHead";
 import { SERVICES, SITE_SETTINGS } from "../../data/siteData";
-import { ServiceGroup } from "../../types";
 
-type FilterValue = "all" | ServiceGroup;
+const VALID_GROUPS = ["all", "ducting", "steel", "hvac"];
 
 export function ServicesPage() {
   const [searchParams, setSearchParams] = useSearchParams();
-  const initialGroup = (searchParams.get("group") as FilterValue) || "all";
-  const [group, setGroup] = useState<FilterValue>(
-    ["all", "ducting", "steel", "hvac"].includes(initialGroup) ? initialGroup : "all"
+  const initialGroup = searchParams.get("group") || "all";
+  const [group, setGroup] = useState(
+    VALID_GROUPS.includes(initialGroup) ? initialGroup : "all"
   );
 
   useEffect(() => {
-    const param = (searchParams.get("group") as FilterValue) || "all";
-    if (["all", "ducting", "steel", "hvac"].includes(param)) setGroup(param);
+    const param = searchParams.get("group") || "all";
+    if (VALID_GROUPS.includes(param)) setGroup(param);
   }, [searchParams]);
 
-  const selectGroup = (g: FilterValue) => {
+  const selectGroup = (g) => {
     setGroup(g);
     if (g === "all") setSearchParams({});
     else setSearchParams({ group: g });
@@ -41,6 +40,7 @@ export function ServicesPage() {
         title={`Products & Services | ${SITE_SETTINGS.companyName}`}
         description="GI, SS 304/316 & Aluminum HVAC ducting fabrication, MS/SS handrails, industrial steel platforms, AHUs, aluminum diffusers, grilles, and Central AC AMC in Hyderabad."
         canonicalPath="/services"
+        pageType="CollectionPage"
         breadcrumbs={[
           { name: "Home", url: "/" },
           { name: "Products & Services", url: "/services" }
@@ -60,26 +60,34 @@ export function ServicesPage() {
       </section>
 
       <section className="section wrap">
-        <div className="filter-pills">
+        <div className="filter-pills" role="group" aria-label="Filter products and services">
           <button
+            type="button"
+            aria-pressed={group === "all"}
             className={`pill-btn ${group === "all" ? "active" : ""}`}
             onClick={() => selectGroup("all")}
           >
             All Products &amp; Services
           </button>
           <button
+            type="button"
+            aria-pressed={group === "ducting"}
             className={`pill-btn ${group === "ducting" ? "active" : ""}`}
             onClick={() => selectGroup("ducting")}
           >
             A. HVAC Ducting Fabrication
           </button>
           <button
+            type="button"
+            aria-pressed={group === "steel"}
             className={`pill-btn ${group === "steel" ? "active" : ""}`}
             onClick={() => selectGroup("steel")}
           >
             B. Steel Fabrication Works
           </button>
           <button
+            type="button"
+            aria-pressed={group === "hvac"}
             className={`pill-btn ${group === "hvac" ? "active" : ""}`}
             onClick={() => selectGroup("hvac")}
           >
@@ -99,8 +107,8 @@ export function ServicesPage() {
               <table className="specs-table">
                 <thead>
                   <tr>
-                    <th>Ducting Category</th>
-                    <th>Specifications &amp; Applications</th>
+                    <th scope="col">Ducting Category</th>
+                    <th scope="col">Specifications &amp; Applications</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -122,13 +130,17 @@ export function ServicesPage() {
               {ductingItems.map((item, i) => (
                 <article className="service-card" key={item.slug}>
                   <div className="card-thumb">
-                    <img src={item.imageUrl} alt={item.title} loading="lazy" />
+                    <img src={item.imageUrl} alt={`${item.title} — ${item.category} in Hyderabad`} loading="lazy" decoding="async" />
                   </div>
                   <span className="card-number-badge">{String(i + 1).padStart(2, "0")}</span>
                   <h3>{item.title}</h3>
                   <p>{item.shortDescription}</p>
-                  <Link to={`/services/${item.slug}`} className="text-link">
-                    Explore specifications <ArrowRight size={16} />
+                  <Link
+                    to={`/services/${item.slug}`}
+                    className="text-link"
+                    aria-label={`Explore specifications for ${item.title}`}
+                  >
+                    Explore specifications <ArrowRight size={16} aria-hidden="true" />
                   </Link>
                 </article>
               ))}
@@ -147,13 +159,17 @@ export function ServicesPage() {
               {steelItems.map((item, i) => (
                 <article className="service-card" key={item.slug}>
                   <div className="card-thumb">
-                    <img src={item.imageUrl} alt={item.title} loading="lazy" />
+                    <img src={item.imageUrl} alt={`${item.title} — ${item.category} in Hyderabad`} loading="lazy" decoding="async" />
                   </div>
                   <span className="card-number-badge">{String(i + 1).padStart(2, "0")}</span>
                   <h3>{item.title}</h3>
                   <p>{item.shortDescription}</p>
-                  <Link to={`/services/${item.slug}`} className="text-link">
-                    Explore specifications <ArrowRight size={16} />
+                  <Link
+                    to={`/services/${item.slug}`}
+                    className="text-link"
+                    aria-label={`Explore specifications for ${item.title}`}
+                  >
+                    Explore specifications <ArrowRight size={16} aria-hidden="true" />
                   </Link>
                 </article>
               ))}
@@ -172,13 +188,17 @@ export function ServicesPage() {
               {hvacItems.map((item, i) => (
                 <article className="service-card" key={item.slug}>
                   <div className="card-thumb">
-                    <img src={item.imageUrl} alt={item.title} loading="lazy" />
+                    <img src={item.imageUrl} alt={`${item.title} — ${item.category} in Hyderabad`} loading="lazy" decoding="async" />
                   </div>
                   <span className="card-number-badge">{String(i + 1).padStart(2, "0")}</span>
                   <h3>{item.title}</h3>
                   <p>{item.shortDescription}</p>
-                  <Link to={`/services/${item.slug}`} className="text-link">
-                    Explore specifications <ArrowRight size={16} />
+                  <Link
+                    to={`/services/${item.slug}`}
+                    className="text-link"
+                    aria-label={`Explore specifications for ${item.title}`}
+                  >
+                    Explore specifications <ArrowRight size={16} aria-hidden="true" />
                   </Link>
                 </article>
               ))}
@@ -197,10 +217,15 @@ export function ServiceDetailPage() {
   if (!service) {
     return (
       <PublicLayout>
+        <SeoHead
+          title={`Product or Service Not Found | ${SITE_SETTINGS.companyName}`}
+          canonicalPath="/services"
+          noindex
+        />
         <div className="wrap section">
-          <h2>Product / Service not found</h2>
+          <h1>Product / Service not found</h1>
           <Link to="/services" className="btn btn-small" style={{ marginTop: 16 }}>
-            <ArrowLeft size={16} /> Back to Products &amp; Services
+            <ArrowLeft size={16} aria-hidden="true" /> Back to Products &amp; Services
           </Link>
         </div>
       </PublicLayout>
@@ -220,9 +245,12 @@ export function ServiceDetailPage() {
     <PublicLayout>
       <SeoHead
         title={`${service.title} | ${SITE_SETTINGS.companyName}`}
-        description={service.shortDescription}
+        description={`${service.title} in Patancheru, Hyderabad — ${service.shortDescription}`}
+        keywords={`${service.title} Hyderabad, ${service.category} Patancheru, ${SITE_SETTINGS.seo.defaultKeywords}`}
         image={service.imageUrl}
+        imageAlt={`${service.title} by AKT Air Management Systems in Hyderabad`}
         canonicalPath={`/services/${service.slug}`}
+        pageType="ItemPage"
         breadcrumbs={[
           { name: "Home", url: "/" },
           { name: "Products & Services", url: "/services" },
@@ -238,7 +266,7 @@ export function ServiceDetailPage() {
       <section className="page-banner">
         <div className="wrap">
           <Link to="/services" className="breadcrumb-back">
-            <ArrowLeft size={14} /> All Products &amp; Services
+            <ArrowLeft size={14} aria-hidden="true" /> All Products &amp; Services
           </Link>
           <div className="eyebrow" style={{ marginTop: 14 }}>
             <span /> {service.groupLabel}
@@ -252,7 +280,7 @@ export function ServiceDetailPage() {
         <div className="detail-grid">
           <div>
             <div className="detail-hero-img">
-              <img src={service.imageUrl} alt={service.title} />
+              <img src={service.imageUrl} alt={`${service.title} — ${service.category} fabricated in Patancheru, Hyderabad`} decoding="async" />
             </div>
             {service.specifications && (
               <div className="spec-chip-bar">{service.specifications}</div>
@@ -267,7 +295,7 @@ export function ServiceDetailPage() {
               <ul>
                 {service.features.map((f) => (
                   <li key={f}>
-                    <CheckCircle2 size={16} /> {f}
+                    <CheckCircle2 size={16} aria-hidden="true" /> {f}
                   </li>
                 ))}
               </ul>
@@ -278,7 +306,7 @@ export function ServiceDetailPage() {
               <ul>
                 {service.benefits.map((b) => (
                   <li key={b}>
-                    <CheckCircle2 size={16} /> {b}
+                    <CheckCircle2 size={16} aria-hidden="true" /> {b}
                   </li>
                 ))}
               </ul>

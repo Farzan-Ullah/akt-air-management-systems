@@ -29,9 +29,8 @@ import {
   SITE_SETTINGS,
   WHY_CHOOSE_AKT
 } from "../../data/siteData";
-import { ServiceGroup } from "../../types";
 
-const GROUP_TABS: { id: ServiceGroup; label: string }[] = [
+const GROUP_TABS = [
   { id: "ducting", label: "A. HVAC Ducting Fabrication" },
   { id: "steel", label: "B. Steel Fabrication Works" },
   { id: "hvac", label: "C. HVAC Systems & Air Distribution" }
@@ -39,7 +38,7 @@ const GROUP_TABS: { id: ServiceGroup; label: string }[] = [
 
 export function HomePage() {
   const [slideIndex, setSlideIndex] = useState(0);
-  const [activeGroup, setActiveGroup] = useState<ServiceGroup>("ducting");
+  const [activeGroup, setActiveGroup] = useState("ducting");
 
   useEffect(() => {
     const timer = window.setInterval(() => {
@@ -56,10 +55,14 @@ export function HomePage() {
 
   return (
     <PublicLayout>
-      <SeoHead canonicalPath="/" />
+      <SeoHead
+        canonicalPath="/"
+        faqSchema={FAQS}
+        imageAlt="Precision GI HVAC spiral ductwork fabricated by AKT Air Management Systems in Patancheru, Hyderabad"
+      />
 
       {/* Centered Faded Hero Slideshow matching msairsystems.com */}
-      <section className="hero hero-centered">
+      <section className="hero hero-centered" aria-label="HVAC ducting and steel fabrication showcase">
         <div className="hero-slides" aria-hidden="true">
           {HERO_SLIDES.map((slide, idx) => (
             <div
@@ -79,7 +82,7 @@ export function HomePage() {
           onClick={prevSlide}
           aria-label="Previous slide"
         >
-          <ChevronLeft size={22} />
+          <ChevronLeft size={22} aria-hidden="true" />
         </button>
         <button
           type="button"
@@ -87,7 +90,7 @@ export function HomePage() {
           onClick={nextSlide}
           aria-label="Next slide"
         >
-          <ChevronRight size={22} />
+          <ChevronRight size={22} aria-hidden="true" />
         </button>
 
         <div className="wrap hero-inner hero-inner-centered">
@@ -98,7 +101,7 @@ export function HomePage() {
           <p>{SITE_SETTINGS.tagline}</p>
           <div className="hero-actions hero-actions-centered">
             <a className="btn" href="#quote">
-              Request a Quote <ArrowRight size={17} />
+              Request a Quote <ArrowRight size={17} aria-hidden="true" />
             </a>
             <Link className="btn btn-outline" to="/services">
               Explore Our Capabilities
@@ -120,7 +123,7 @@ export function HomePage() {
       </section>
 
       {/* Core Value Strip (4 highlights) */}
-      <section className="trustbar">
+      <section className="trustbar" aria-label="Core manufacturing strengths">
         <div className="wrap trustgrid">
           {CORE_VALUE_STRIP.map((item) => (
             <div key={item.title}>
@@ -136,11 +139,12 @@ export function HomePage() {
         <div className="intro-image">
           <img
             src={SITE_SETTINGS.aboutImageUrl}
-            alt="Patancheru HVAC ducting and air handling unit manufacturing"
+            alt="Commercial Air Handling Units and HVAC ducting manufactured in Patancheru, Hyderabad"
             loading="lazy"
+            decoding="async"
           />
           <div className="image-label">
-            <Factory size={22} />
+            <Factory size={22} aria-hidden="true" />
             <span>
               Patancheru Hub
               <br />
@@ -155,11 +159,15 @@ export function HomePage() {
           </h2>
           <p>{SITE_SETTINGS.description}</p>
           <div className="inline-links-row">
-            <Link to="/about" className="btn btn-small">
-              READ MORE <ArrowRight size={16} />
+            <Link
+              to="/about"
+              className="btn btn-small"
+              aria-label="Read more about AKT Air Management Systems Pvt. Ltd."
+            >
+              READ MORE <ArrowRight size={16} aria-hidden="true" />
             </Link>
             <Link to="/contact" className="text-link" style={{ marginTop: 0 }}>
-              Talk to our engineers <ArrowRight size={16} />
+              Talk to our engineers <ArrowRight size={16} aria-hidden="true" />
             </Link>
           </div>
         </div>
@@ -185,10 +193,15 @@ export function HomePage() {
 
           <div className="cap-grid">
             {CORE_CAPABILITIES.map((cap, i) => (
-              <Link to={cap.url} className="cap-card" key={cap.title}>
+              <Link
+                to={cap.url}
+                className="cap-card"
+                key={cap.title}
+                aria-label={`Read more about ${cap.title}`}
+              >
                 <div className="cap-card-img">
-                  <img src={cap.imageUrl} alt={cap.title} loading="lazy" />
-                  <span className="cap-badge">
+                  <img src={cap.imageUrl} alt={`${cap.title} — AKT Air Management Systems Hyderabad`} loading="lazy" decoding="async" />
+                  <span className="cap-badge" aria-hidden="true">
                     {i === 0 ? <Wind size={18} /> : i === 1 ? <Wrench size={18} /> : <Factory size={18} />}
                   </span>
                 </div>
@@ -215,11 +228,13 @@ export function HomePage() {
           <p>Browse our HVAC ducting, structural/architectural steel fabrication, and air distribution solutions.</p>
         </div>
 
-        <div className="filter-pills" style={{ marginBottom: 24 }}>
+        <div className="filter-pills" style={{ marginBottom: 24 }} role="tablist" aria-label="Product and service categories">
           {GROUP_TABS.map((t) => (
             <button
               key={t.id}
               type="button"
+              role="tab"
+              aria-selected={activeGroup === t.id}
               className={`pill-btn ${activeGroup === t.id ? "active" : ""}`}
               onClick={() => setActiveGroup(t.id)}
             >
@@ -232,7 +247,7 @@ export function HomePage() {
           {activeServices.map((item, idx) => (
             <article className="service-card" key={item.slug}>
               <div className="card-thumb">
-                <img src={item.imageUrl} alt={item.title} loading="lazy" />
+                <img src={item.imageUrl} alt={`${item.title} — ${item.category} in Hyderabad`} loading="lazy" decoding="async" />
               </div>
               <span className="card-number-badge">
                 {String(idx + 1).padStart(2, "0")}
@@ -241,8 +256,12 @@ export function HomePage() {
                 {idx + 1} – {item.title}
               </h3>
               <p>{item.shortDescription}</p>
-              <Link to={`/services/${item.slug}`} className="text-link">
-                View specifications <ArrowRight size={15} />
+              <Link
+                to={`/services/${item.slug}`}
+                className="text-link"
+                aria-label={`View specifications for ${item.title}`}
+              >
+                View specifications <ArrowRight size={15} aria-hidden="true" />
               </Link>
             </article>
           ))}
@@ -254,8 +273,8 @@ export function HomePage() {
             <table className="specs-table">
               <thead>
                 <tr>
-                  <th>Ducting Category</th>
-                  <th>Specifications &amp; Applications</th>
+                  <th scope="col">Ducting Category</th>
+                  <th scope="col">Specifications &amp; Applications</th>
                 </tr>
               </thead>
               <tbody>
@@ -276,7 +295,7 @@ export function HomePage() {
 
         <div className="section-cta-center">
           <Link to="/services" className="btn btn-small">
-            View Full Products &amp; Services Catalog <ArrowRight size={16} />
+            View Full Products &amp; Services Catalog <ArrowRight size={16} aria-hidden="true" />
           </Link>
         </div>
       </section>
@@ -296,7 +315,7 @@ export function HomePage() {
               cutting, bending, TIG/MIG welding, and finishing.
             </p>
             <Link to="/about" className="btn btn-small" style={{ marginTop: 18 }}>
-              Our Manufacturing Edge <ArrowRight size={16} />
+              Our Manufacturing Edge <ArrowRight size={16} aria-hidden="true" />
             </Link>
           </div>
           <div className="steps">
@@ -329,11 +348,11 @@ export function HomePage() {
             {INDUSTRIES.map((ind) => (
               <article className="industry-card" key={ind.slug}>
                 <div className="industry-img">
-                  <img src={ind.imageUrl} alt={ind.title} loading="lazy" />
+                  <img src={ind.imageUrl} alt={`${ind.title} HVAC ducting and steel fabrication`} loading="lazy" decoding="async" />
                 </div>
                 <div className="industry-body">
                   <div className="industry-title-row">
-                    <Building2 size={17} />
+                    <Building2 size={17} aria-hidden="true" />
                     <h3>{ind.title}</h3>
                   </div>
                   <p>{ind.description}</p>
@@ -365,7 +384,7 @@ export function HomePage() {
         <div className="project-grid">
           {PROJECTS.map((p) => (
             <Link to={`/projects/${p.slug}`} className="project-card" key={p.slug}>
-              <img src={p.imageUrl} alt={p.title} loading="lazy" />
+              <img src={p.imageUrl} alt={`${p.title} — ${p.location}`} loading="lazy" decoding="async" />
               <div>
                 <span>{p.category}</span>
                 <h3>{p.title}</h3>
@@ -377,7 +396,7 @@ export function HomePage() {
       </section>
 
       {/* FAQs */}
-      <section className="section section-soft faq-band">
+      <section className="section section-soft faq-band" id="faq">
         <div className="wrap faq">
           <div>
             <div className="eyebrow dark">FREQUENTLY ASKED</div>
@@ -386,7 +405,7 @@ export function HomePage() {
             </h2>
             <p>Have a CAD drawing, BOQ, or custom steel specification? Reach out to our Patancheru engineering team.</p>
             <a href="#quote" className="text-link">
-              Submit a Quick Inquiry <ArrowRight size={16} />
+              Submit a Quick Inquiry <ArrowRight size={16} aria-hidden="true" />
             </a>
           </div>
           <div className="faq-list">
@@ -394,7 +413,7 @@ export function HomePage() {
               <details key={f.question}>
                 <summary>
                   {f.question}
-                  <span>+</span>
+                  <span aria-hidden="true">+</span>
                 </summary>
                 <p>{f.answer}</p>
               </details>
@@ -417,23 +436,23 @@ export function HomePage() {
             </p>
             <div className="contact-points">
               <p>
-                <MapPin />
+                <MapPin aria-hidden="true" />
                 <span>{SITE_SETTINGS.address}</span>
               </p>
               <p>
-                <Mail />
+                <Mail aria-hidden="true" />
                 <a href={`mailto:${SITE_SETTINGS.email}`}>{SITE_SETTINGS.email}</a>
               </p>
               {SITE_SETTINGS.phone && (
                 <p>
-                  <Phone /> {SITE_SETTINGS.phone}
+                  <Phone aria-hidden="true" /> {SITE_SETTINGS.phone}
                 </p>
               )}
               <p>
-                <Clock /> {SITE_SETTINGS.businessHours}
+                <Clock aria-hidden="true" /> {SITE_SETTINGS.businessHours}
               </p>
               <p>
-                <ShieldCheck /> Adhering to SMACNA / IS standards
+                <ShieldCheck aria-hidden="true" /> Adhering to SMACNA / IS standards
               </p>
             </div>
           </div>
@@ -450,7 +469,7 @@ export function HomePage() {
           </div>
           <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
             <a className="btn btn-light" href="#quote">
-              <CheckCircle2 size={17} /> Request a Quote
+              <CheckCircle2 size={17} aria-hidden="true" /> Request a Quote
             </a>
             <Link className="btn btn-outline" to="/contact">
               Contact Us

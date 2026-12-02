@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, CheckCircle2, ShieldCheck, Target, Eye, Factory } from "lucide-react";
+import { ArrowRight, CheckCircle2, Target, Eye, Factory } from "lucide-react";
 import { PublicLayout } from "../../components/PublicLayout";
 import { SeoHead } from "../../components/SeoHead";
 import { ABOUT_DATA, SITE_SETTINGS, WHY_CHOOSE_AKT } from "../../data/siteData";
@@ -9,9 +9,11 @@ export function AboutPage() {
     <PublicLayout>
       <SeoHead
         title={`About Us | ${SITE_SETTINGS.companyName}`}
-        description={ABOUT_DATA.whoWeAre}
+        description="Learn about AKT Air Management Systems Pvt. Ltd. in Patancheru, Hyderabad — in-house HVAC ducting fabrication and MS/SS structural steel manufacturing."
         image={ABOUT_DATA.heroImageUrl}
+        imageAlt="AKT Air Management Systems HVAC ducting and steel fabrication workshop in Patancheru, Hyderabad"
         canonicalPath="/about"
+        pageType="AboutPage"
         breadcrumbs={[
           { name: "Home", url: "/" },
           { name: "About Us", url: "/about" }
@@ -35,9 +37,14 @@ export function AboutPage() {
 
       <section className="section wrap intro">
         <div className="intro-image">
-          <img src={ABOUT_DATA.introImageUrl} alt="HVAC ductwork fabrication by AKT Air Management Systems" />
+          <img
+            src={ABOUT_DATA.introImageUrl}
+            alt="HVAC ductwork fabrication by AKT Air Management Systems in Patancheru, Hyderabad"
+            loading="lazy"
+            decoding="async"
+          />
           <div className="image-label">
-            <Factory size={22} />
+            <Factory size={22} aria-hidden="true" />
             <span>
               Patancheru Hub
               <br />
@@ -53,7 +60,7 @@ export function AboutPage() {
           <p>{ABOUT_DATA.whoWeAre}</p>
           <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 18 }}>
             <Link to="/services" className="btn btn-small">
-              Explore Products &amp; Services <ArrowRight size={16} />
+              Explore Products &amp; Services <ArrowRight size={16} aria-hidden="true" />
             </Link>
             <Link to="/contact" className="btn btn-small btn-ghost">
               Contact Us
@@ -65,14 +72,14 @@ export function AboutPage() {
       <section className="section section-soft">
         <div className="wrap two-col-grid">
           <div className="info-box">
-            <div className="service-icon">
+            <div className="service-icon" aria-hidden="true">
               <Target size={20} />
             </div>
             <h3>Our Mission</h3>
             <p>{ABOUT_DATA.mission}</p>
           </div>
           <div className="info-box">
-            <div className="service-icon">
+            <div className="service-icon" aria-hidden="true">
               <Eye size={20} />
             </div>
             <h3>Our Vision</h3>
@@ -93,7 +100,9 @@ export function AboutPage() {
         <div className="intro-image">
           <img
             src={ABOUT_DATA.workshopImageUrl}
-            alt="Workshop steel fabrication and welding capabilities"
+            alt="Patancheru workshop steel fabrication and TIG/MIG welding capabilities"
+            loading="lazy"
+            decoding="async"
           />
         </div>
       </section>
@@ -130,7 +139,7 @@ export function AboutPage() {
             <h2>Have a CAD drawing or BOQ for ducting or steel fabrication?</h2>
           </div>
           <Link className="btn btn-light" to="/contact">
-            <CheckCircle2 size={17} /> Get a Fast Estimate
+            <CheckCircle2 size={17} aria-hidden="true" /> Get a Fast Estimate
           </Link>
         </div>
       </section>

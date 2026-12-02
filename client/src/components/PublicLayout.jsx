@@ -1,4 +1,4 @@
-import { useEffect, useState, ReactNode } from "react";
+import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import {
   Menu,
@@ -13,24 +13,10 @@ import {
 } from "lucide-react";
 import { NAV_LINKS, SITE_SETTINGS } from "../data/siteData";
 
-function NavAnchor({
-  url,
-  label,
-  onClick
-}: {
-  url: string;
-  label: string;
-  onClick: () => void;
-}) {
-  if (url.startsWith("#") || url.startsWith("/#")) {
-    return (
-      <a href={url.startsWith("#") ? `/${url}` : url} onClick={onClick}>
-        {label}
-      </a>
-    );
-  }
+function NavAnchor({ url, label, onClick }) {
+  const target = url.startsWith("#") ? `/${url}` : url;
   return (
-    <Link to={url} onClick={onClick}>
+    <Link to={target} onClick={onClick}>
       {label}
     </Link>
   );
@@ -52,13 +38,13 @@ export function Header() {
         <div className="wrap header-top-inner">
           <div className="header-top-left">
             <span className="top-meta-item">
-              <Clock size={13} /> {SITE_SETTINGS.businessHours}
+              <Clock size={13} aria-hidden="true" /> {SITE_SETTINGS.businessHours}
             </span>
             <a href={`mailto:${SITE_SETTINGS.email}`} className="top-meta-item">
-              <Mail size={13} /> {SITE_SETTINGS.email}
+              <Mail size={13} aria-hidden="true" /> {SITE_SETTINGS.email}
             </a>
             <span className="top-meta-item top-meta-hide-sm">
-              <MapPin size={13} /> Patancheru, Hyderabad
+              <MapPin size={13} aria-hidden="true" /> Patancheru, Hyderabad
             </span>
           </div>
           <Link to="/contact" className="header-top-cta">
@@ -69,19 +55,26 @@ export function Header() {
 
       <div className="header-main">
         <div className="wrap nav">
-          <Link to="/" className="brand" aria-label={SITE_SETTINGS.companyName}>
+          <Link to="/" className="brand" aria-label={`${SITE_SETTINGS.companyName} Home`}>
             <img
               src="/images/akt-logo-light.png"
-              alt="AKT Air Management System Pvt. Ltd."
+              alt="AKT Air Management Systems Pvt. Ltd. — HVAC Ducting & Steel Fabrication"
               className="header-logo-img"
+              decoding="async"
             />
           </Link>
 
-          <button className="mobile-toggle" onClick={() => setOpen(!open)} aria-label="Toggle menu">
-            {open ? <X /> : <Menu />}
+          <button
+            type="button"
+            className="mobile-toggle"
+            onClick={() => setOpen(!open)}
+            aria-label="Toggle menu"
+            aria-expanded={open}
+          >
+            {open ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
           </button>
 
-          <nav className={open ? "navlinks show" : "navlinks"}>
+          <nav className={open ? "navlinks show" : "navlinks"} aria-label="Primary navigation">
             {NAV_LINKS.map((item) =>
               item.children ? (
                 <div
@@ -94,8 +87,9 @@ export function Header() {
                     type="button"
                     className={`nav-drop-btn ${pathname.startsWith("/services") ? "active" : ""}`}
                     onClick={() => setDropdownOpen(!dropdownOpen)}
+                    aria-expanded={dropdownOpen}
                   >
-                    {item.label} <ChevronDown size={14} />
+                    {item.label} <ChevronDown size={14} aria-hidden="true" />
                   </button>
                   <div className={`nav-drop-menu ${dropdownOpen ? "open" : ""}`}>
                     {item.children.map((sub) => (
@@ -114,9 +108,9 @@ export function Header() {
                 </span>
               )
             )}
-            <a className="btn btn-small" href="/#quote" onClick={() => setOpen(false)}>
+            <Link className="btn btn-small" to="/#quote" onClick={() => setOpen(false)}>
               Request a Quote
-            </a>
+            </Link>
           </nav>
         </div>
       </div>
@@ -129,15 +123,21 @@ export function Footer() {
     <footer className="site-footer-dark">
       <div className="wrap footer-dark-grid">
         <div>
-          <Link to="/" className="footer-logo-link" aria-label={SITE_SETTINGS.companyName}>
+          <Link to="/" className="footer-logo-link" aria-label={`${SITE_SETTINGS.companyName} Home`}>
             <img
               src="/images/akt-logo-dark.png"
-              alt="AKT Air Management System Pvt. Ltd."
+              alt="AKT Air Management Systems Pvt. Ltd. — Patancheru, Hyderabad"
               className="footer-logo-img"
+              loading="lazy"
+              decoding="async"
             />
           </Link>
           <p className="footer-dark-desc">{SITE_SETTINGS.footerDescription}</p>
-          <Link to="/about" className="footer-readmore">
+          <Link
+            to="/about"
+            className="footer-readmore"
+            aria-label="Read more about AKT Air Management Systems Pvt. Ltd."
+          >
             Read More →
           </Link>
         </div>
@@ -145,14 +145,15 @@ export function Footer() {
         <div>
           <h4>Our Address</h4>
           <p className="footer-dark-item">
-            <MapPin size={15} />
+            <MapPin size={15} aria-hidden="true" />
             <span>{SITE_SETTINGS.address}</span>
           </p>
           <a
             href={SITE_SETTINGS.mapsUrl}
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             className="footer-readmore"
+            aria-label="Get directions to AKT Air Management Systems Patancheru workshop on Google Maps"
           >
             Get Directions →
           </a>
@@ -162,26 +163,26 @@ export function Footer() {
           <h4>Our Contacts</h4>
           {SITE_SETTINGS.phone && (
             <p className="footer-dark-item">
-              <Phone size={15} /> <span>{SITE_SETTINGS.phone}</span>
+              <Phone size={15} aria-hidden="true" /> <span>{SITE_SETTINGS.phone}</span>
             </p>
           )}
           <p className="footer-dark-item">
-            <Mail size={15} />
+            <Mail size={15} aria-hidden="true" />
             <a href={`mailto:${SITE_SETTINGS.email}`}>{SITE_SETTINGS.email}</a>
           </p>
           <p className="footer-dark-item">
-            <Globe size={15} />
+            <Globe size={15} aria-hidden="true" />
             <span>{SITE_SETTINGS.website}</span>
           </p>
           <p className="footer-dark-item">
-            <Clock size={15} />
+            <Clock size={15} aria-hidden="true" />
             <span>{SITE_SETTINGS.businessHours}</span>
           </p>
         </div>
 
         <div>
           <h4>Important Links</h4>
-          <div className="footer-dark-links">
+          <nav className="footer-dark-links" aria-label="Footer navigation">
             <Link to="/">Home</Link>
             <Link to="/about">About Us</Link>
             <Link to="/services?group=ducting">HVAC Ducting Fabrication</Link>
@@ -189,7 +190,7 @@ export function Footer() {
             <Link to="/services?group=hvac">AHUs &amp; Air Distribution</Link>
             <Link to="/projects">Projects</Link>
             <Link to="/contact">Contact Us</Link>
-          </div>
+          </nav>
         </div>
       </div>
 
@@ -205,22 +206,22 @@ export function Footer() {
       <a
         href={SITE_SETTINGS.mapsUrl}
         target="_blank"
-        rel="noreferrer"
+        rel="noopener noreferrer"
         className="float-direction-btn"
         aria-label="Directions to Patancheru workshop"
         title="Directions to Patancheru Workshop"
       >
-        <Navigation size={20} />
+        <Navigation size={20} aria-hidden="true" />
       </a>
     </footer>
   );
 }
 
-export function PublicLayout({ children }: { children: ReactNode }) {
+export function PublicLayout({ children }) {
   return (
     <>
       <Header />
-      <main>{children}</main>
+      <main id="main-content">{children}</main>
       <Footer />
     </>
   );
