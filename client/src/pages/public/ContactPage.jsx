@@ -59,11 +59,23 @@ export function ContactPage() {
                   </a>
                 </span>
               </p>
-              {SITE_SETTINGS.phone && (
+              {SITE_SETTINGS.phones?.length > 0 && (
                 <p>
                   <Phone aria-hidden="true" />
                   <span>
-                    <strong>Phone:</strong> {SITE_SETTINGS.phone}
+                    <strong>Phone:</strong>{" "}
+                    {SITE_SETTINGS.phones.map((num, idx) => (
+                      <span key={num}>
+                        <a
+                          href={`tel:${num.replace(/\s+/g, "")}`}
+                          className="text-link"
+                          style={{ marginTop: 0 }}
+                        >
+                          {num}
+                        </a>
+                        {idx < SITE_SETTINGS.phones.length - 1 ? " / " : ""}
+                      </span>
+                    ))}
                   </span>
                 </p>
               )}

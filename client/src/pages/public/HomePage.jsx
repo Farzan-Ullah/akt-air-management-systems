@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import {
-  Wind,
   ArrowRight,
   ChevronLeft,
   ChevronRight,
@@ -12,8 +11,7 @@ import {
   Clock,
   ShieldCheck,
   Building2,
-  Factory,
-  Wrench
+  Factory
 } from "lucide-react";
 import { GallerySection } from "../../components/GallerySection";
 import { PublicLayout } from "../../components/PublicLayout";
@@ -32,9 +30,9 @@ import {
 } from "../../data/siteData";
 
 const GROUP_TABS = [
-  { id: "ducting", label: "A. HVAC Ducting Fabrication" },
-  { id: "steel", label: "B. Steel Fabrication Works" },
-  { id: "hvac", label: "C. HVAC Systems & Air Distribution" }
+  { id: "ducting", label: "HVAC Ducting Fabrication" },
+  { id: "steel", label: "Steel Fabrication Works" },
+  { id: "hvac", label: "HVAC Systems & Air Distribution" }
 ];
 
 export function HomePage() {
@@ -193,7 +191,7 @@ export function HomePage() {
           </div>
 
           <div className="cap-grid">
-            {CORE_CAPABILITIES.map((cap, i) => (
+            {CORE_CAPABILITIES.map((cap) => (
               <Link
                 to={cap.url}
                 className="cap-card"
@@ -202,9 +200,6 @@ export function HomePage() {
               >
                 <div className="cap-card-img">
                   <img src={cap.imageUrl} alt={`${cap.title} — AKT Air Management Systems Hyderabad`} loading="lazy" decoding="async" />
-                  <span className="cap-badge" aria-hidden="true">
-                    {i === 0 ? <Wind size={18} /> : i === 1 ? <Wrench size={18} /> : <Factory size={18} />}
-                  </span>
                 </div>
                 <div className="cap-card-body">
                   <h3>{cap.title}</h3>
@@ -245,17 +240,12 @@ export function HomePage() {
         </div>
 
         <div className="showcase-grid">
-          {activeServices.map((item, idx) => (
+          {activeServices.map((item) => (
             <article className="service-card" key={item.slug}>
               <div className="card-thumb">
                 <img src={item.imageUrl} alt={`${item.title} — ${item.category} in Hyderabad`} loading="lazy" decoding="async" />
               </div>
-              <span className="card-number-badge">
-                {String(idx + 1).padStart(2, "0")}
-              </span>
-              <h3>
-                {idx + 1} – {item.title}
-              </h3>
+              <h3>{item.title}</h3>
               <p>{item.shortDescription}</p>
               <Link
                 to={`/services/${item.slug}`}
@@ -447,9 +437,17 @@ export function HomePage() {
                 <Mail aria-hidden="true" />
                 <a href={`mailto:${SITE_SETTINGS.email}`}>{SITE_SETTINGS.email}</a>
               </p>
-              {SITE_SETTINGS.phone && (
+              {SITE_SETTINGS.phones?.length > 0 && (
                 <p>
-                  <Phone aria-hidden="true" /> {SITE_SETTINGS.phone}
+                  <Phone aria-hidden="true" />
+                  <span>
+                    {SITE_SETTINGS.phones.map((num, idx) => (
+                      <span key={num}>
+                        <a href={`tel:${num.replace(/\s+/g, "")}`}>{num}</a>
+                        {idx < SITE_SETTINGS.phones.length - 1 ? " / " : ""}
+                      </span>
+                    ))}
+                  </span>
                 </p>
               )}
               <p>

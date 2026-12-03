@@ -25,31 +25,37 @@ function NavAnchor({ url, label, onClick }) {
 export function Header() {
   const [open, setOpen] = useState(false);
   const [dropdownOpen, setDropdownOpen] = useState(false);
-  const { pathname } = useLocation();
+  const { pathname, search, hash } = useLocation();
 
   useEffect(() => {
     setOpen(false);
     setDropdownOpen(false);
-  }, [pathname]);
+  }, [pathname, search, hash]);
+
+  useEffect(() => {
+    if (!open) return undefined;
+    const onKeyDown = (e) => {
+      if (e.key === "Escape") {
+        setOpen(false);
+        setDropdownOpen(false);
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [open]);
 
   return (
     <header className="site-header">
       <div className="header-top">
         <div className="wrap header-top-inner">
           <div className="header-top-left">
-            <span className="top-meta-item">
-              <Clock size={13} aria-hidden="true" /> {SITE_SETTINGS.businessHours}
-            </span>
             <a href={`mailto:${SITE_SETTINGS.email}`} className="top-meta-item">
               <Mail size={13} aria-hidden="true" /> {SITE_SETTINGS.email}
             </a>
-            <span className="top-meta-item top-meta-hide-sm">
-              <MapPin size={13} aria-hidden="true" /> Patancheru, Hyderabad
+            <span className="top-meta-item">
+              <MapPin size={13} aria-hidden="true" /> Hyderabad
             </span>
           </div>
-          <Link to="/contact" className="header-top-cta">
-            CONTACT US
-          </Link>
         </div>
       </div>
 
@@ -57,7 +63,7 @@ export function Header() {
         <div className="wrap nav">
           <Link to="/" className="brand" aria-label={`${SITE_SETTINGS.companyName} Home`}>
             <img
-              src="/images/akt-logo-light.png"
+              src="/images/akt-header-logo.png"
               alt="AKT Air Management Systems Pvt. Ltd. — HVAC Ducting & Steel Fabrication"
               className="header-logo-img"
               decoding="async"
@@ -161,10 +167,17 @@ export function Footer() {
 
         <div>
           <h4>Our Contacts</h4>
-          {SITE_SETTINGS.phone && (
-            <p className="footer-dark-item">
-              <Phone size={15} aria-hidden="true" /> <span>{SITE_SETTINGS.phone}</span>
-            </p>
+          {SITE_SETTINGS.phones?.length > 0 && (
+            <div className="footer-dark-item">
+              <Phone size={15} aria-hidden="true" />
+              <div style={{ display: "flex", flexDirection: "column", gap: 4 }}>
+                {SITE_SETTINGS.phones.map((num) => (
+                  <a key={num} href={`tel:${num.replace(/\s+/g, "")}`}>
+                    {num}
+                  </a>
+                ))}
+              </div>
+            </div>
           )}
           <p className="footer-dark-item">
             <Mail size={15} aria-hidden="true" />

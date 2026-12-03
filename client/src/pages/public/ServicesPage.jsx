@@ -75,7 +75,7 @@ export function ServicesPage() {
             className={`pill-btn ${group === "ducting" ? "active" : ""}`}
             onClick={() => selectGroup("ducting")}
           >
-            A. HVAC Ducting Fabrication
+            HVAC Ducting Fabrication
           </button>
           <button
             type="button"
@@ -83,7 +83,7 @@ export function ServicesPage() {
             className={`pill-btn ${group === "steel" ? "active" : ""}`}
             onClick={() => selectGroup("steel")}
           >
-            B. Steel Fabrication Works
+            Steel Fabrication Works
           </button>
           <button
             type="button"
@@ -91,13 +91,13 @@ export function ServicesPage() {
             className={`pill-btn ${group === "hvac" ? "active" : ""}`}
             onClick={() => selectGroup("hvac")}
           >
-            C. HVAC Systems &amp; Air Distribution
+            HVAC Systems &amp; Air Distribution
           </button>
         </div>
 
         {showDucting && (
           <div style={{ marginTop: 42 }}>
-            <div className="eyebrow dark">CORE SPECIALTY A</div>
+            <div className="eyebrow dark">CORE SPECIALTY</div>
             <h2 className="group-heading">HVAC Ducting Fabrication</h2>
             <p className="group-sub">
               We manufacture and install custom-engineered ducting systems designed for maximum airflow efficiency, low noise, and long-term corrosion resistance.
@@ -127,12 +127,11 @@ export function ServicesPage() {
             </div>
 
             <div className="showcase-grid">
-              {ductingItems.map((item, i) => (
+              {ductingItems.map((item) => (
                 <article className="service-card" key={item.slug}>
                   <div className="card-thumb">
                     <img src={item.imageUrl} alt={`${item.title} — ${item.category} in Hyderabad`} loading="lazy" decoding="async" />
                   </div>
-                  <span className="card-number-badge">{String(i + 1).padStart(2, "0")}</span>
                   <h3>{item.title}</h3>
                   <p>{item.shortDescription}</p>
                   <Link
@@ -150,18 +149,17 @@ export function ServicesPage() {
 
         {showSteel && (
           <div style={{ marginTop: 56 }}>
-            <div className="eyebrow dark">CORE SPECIALTY B</div>
+            <div className="eyebrow dark">CORE SPECIALTY</div>
             <h2 className="group-heading">Steel Fabrication Works</h2>
             <p className="group-sub">
               Our structural and architectural steel fabrication division delivers high-strength Mild Steel (MS) and Stainless Steel (SS) assemblies built for safety, load-bearing reliability, and clean aesthetics.
             </p>
             <div className="showcase-grid">
-              {steelItems.map((item, i) => (
+              {steelItems.map((item) => (
                 <article className="service-card" key={item.slug}>
                   <div className="card-thumb">
                     <img src={item.imageUrl} alt={`${item.title} — ${item.category} in Hyderabad`} loading="lazy" decoding="async" />
                   </div>
-                  <span className="card-number-badge">{String(i + 1).padStart(2, "0")}</span>
                   <h3>{item.title}</h3>
                   <p>{item.shortDescription}</p>
                   <Link
@@ -179,18 +177,17 @@ export function ServicesPage() {
 
         {showHvac && (
           <div style={{ marginTop: 56 }}>
-            <div className="eyebrow dark">DIVISION C</div>
+            <div className="eyebrow dark">HVAC DIVISION</div>
             <h2 className="group-heading">Complete HVAC Systems &amp; Air Distribution</h2>
             <p className="group-sub">
               Beyond fabrication, we supply and maintain complete air management components including AHUs, aluminum diffusers, grilles, and Central AC AMC programs.
             </p>
             <div className="showcase-grid">
-              {hvacItems.map((item, i) => (
+              {hvacItems.map((item) => (
                 <article className="service-card" key={item.slug}>
                   <div className="card-thumb">
                     <img src={item.imageUrl} alt={`${item.title} — ${item.category} in Hyderabad`} loading="lazy" decoding="async" />
                   </div>
-                  <span className="card-number-badge">{String(i + 1).padStart(2, "0")}</span>
                   <h3>{item.title}</h3>
                   <p>{item.shortDescription}</p>
                   <Link

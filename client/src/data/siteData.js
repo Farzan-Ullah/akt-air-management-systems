@@ -5,7 +5,8 @@ export const SITE_SETTINGS = {
     "Engineering high-performance HVAC air distribution systems and heavy-duty architectural & industrial steel structures—built to international standards from our Patancheru manufacturing hub.",
   description:
     "AKT Air Management Systems Pvt. Ltd. is a premier engineering and manufacturing partner based in Patancheru, Hyderabad. While we deliver end-to-end HVAC air management solutions, our core strength lies in precision sheet metal ducting fabrication and custom steel fabrication works. From high-velocity industrial ductwork to heavy-duty MS/SS handrails, staircases, and equipment supports, we combine modern machinery with skilled craftsmanship to deliver durable, safe, and cost-effective installations.",
-  phone: "",
+  phone: "+91 7660001293",
+  phones: ["+91 7660001293", "+91 7660001294", "+91 7660001295"],
   email: "info@aktams.com",
   whatsapp: "",
   website: "www.aktams.com",
@@ -45,6 +46,7 @@ export const NAV_LINKS = [
     ]
   },
   { label: "Projects", url: "/projects" },
+  { label: "Gallery", url: "/#gallery" },
   { label: "Why Us?", url: "/#why-us" },
   { label: "Industries", url: "/#industries" },
   { label: "Contact Us", url: "/contact" }

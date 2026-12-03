@@ -1,9 +1,9 @@
 # AKT AIR MANAGEMENT SYSTEMS
 
-Static React + TypeScript website for **AKT AIR MANAGEMENT SYSTEMS** (Hyderabad, Telangana, India).
+Static React + JavaScript website for **AKT AIR MANAGEMENT SYSTEMS** (Hyderabad, Telangana, India).
 
 ## Stack
-- React 18 + TypeScript
+- React 18 + JavaScript
 - Vite 6
 - React Router v7
 - Tailwind CSS
@@ -19,7 +19,7 @@ The site runs at `http://localhost:5173`.
 
 ## Editing Content
 All website content (company info, services, projects, industries, FAQs, and About page details) is stored statically in:
-- `client/src/data/siteData.ts`
+- `client/src/data/siteData.js`
 
 ## Production Build & Deployment
 ```bash

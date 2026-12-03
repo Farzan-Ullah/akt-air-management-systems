@@ -87,7 +87,7 @@ export function SeoHead({
     const orgId = `${baseUrl}/#organization`;
     const websiteId = `${baseUrl}/#website`;
     const localBusinessId = `${baseUrl}/#localbusiness`;
-    const logoUrl = toAbsoluteUrl(baseUrl, "/images/akt-logo-light.png");
+    const logoUrl = toAbsoluteUrl(baseUrl, "/images/akt-header-logo.png");
 
     const graph = [
       {
@@ -97,7 +97,17 @@ export function SeoHead({
         url: `${baseUrl}/`,
         logo: logoUrl,
         ...(SITE_SETTINGS.email ? { email: SITE_SETTINGS.email } : {}),
-        ...(SITE_SETTINGS.phone ? { telephone: SITE_SETTINGS.phone } : {})
+        ...(SITE_SETTINGS.phone ? { telephone: SITE_SETTINGS.phone } : {}),
+        ...(SITE_SETTINGS.phones?.length
+          ? {
+              contactPoint: SITE_SETTINGS.phones.map((num) => ({
+                "@type": "ContactPoint",
+                telephone: num,
+                contactType: "customer service",
+                areaServed: "IN"
+              }))
+            }
+          : {})
       },
       {
         "@type": "WebSite",
@@ -117,6 +127,16 @@ export function SeoHead({
         ...(resolvedImage ? { image: resolvedImage } : {}),
         ...(SITE_SETTINGS.email ? { email: SITE_SETTINGS.email } : {}),
         ...(SITE_SETTINGS.phone ? { telephone: SITE_SETTINGS.phone } : {}),
+        ...(SITE_SETTINGS.phones?.length
+          ? {
+              contactPoint: SITE_SETTINGS.phones.map((num) => ({
+                "@type": "ContactPoint",
+                telephone: num,
+                contactType: "customer service",
+                areaServed: "IN"
+              }))
+            }
+          : {}),
         address: {
           "@type": "PostalAddress",
           streetAddress: "Building No./Flat No. 6-79/2, M G Road, Patancheru",
