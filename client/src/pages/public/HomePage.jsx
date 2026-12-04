@@ -145,7 +145,7 @@ export function HomePage() {
           <div className="image-label">
             <Factory size={22} aria-hidden="true" />
             <span>
-              Patancheru Hub
+
               <br />
               M G Road, Hyderabad
             </span>
@@ -302,7 +302,7 @@ export function HomePage() {
               <em>Built to Standard.</em>
             </h2>
             <p style={{ color: "#d5d9df", lineHeight: 1.8, marginTop: 14, fontSize: 14 }}>
-              From our Patancheru manufacturing hub on M G Road, we maintain strict control over raw material sourcing,
+              From our manufacturing hub on M G Road, we maintain strict control over raw material sourcing,
               cutting, bending, TIG/MIG welding, and finishing.
             </p>
             <Link to="/about" className="btn btn-small" style={{ marginTop: 18 }}>
@@ -466,7 +466,7 @@ export function HomePage() {
       <section className="contact-strip" id="contact">
         <div className="wrap contact-strip-inner">
           <div>
-            <span>PATANCHERU WORKSHOP · HYDERABAD</span>
+            <span>WORKSHOP · HYDERABAD</span>
             <h2>Precision Ducting &amp; Steel Fabrication Delivered On Time.</h2>
           </div>
           <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>

@@ -63,7 +63,7 @@ export function Header() {
         <div className="wrap nav">
           <Link to="/" className="brand" aria-label={`${SITE_SETTINGS.companyName} Home`}>
             <img
-              src="/images/akt-header-logo.png"
+              src="/images/akt-logo.png"
               alt="AKT Air Management Systems Pvt. Ltd. — HVAC Ducting & Steel Fabrication"
               className="header-logo-img"
               decoding="async"
@@ -131,7 +131,7 @@ export function Footer() {
         <div>
           <Link to="/" className="footer-logo-link" aria-label={`${SITE_SETTINGS.companyName} Home`}>
             <img
-              src="/images/akt-logo-dark.png"
+              src="/images/akt-logo.png"
               alt="AKT Air Management Systems Pvt. Ltd. — Patancheru, Hyderabad"
               className="footer-logo-img"
               loading="lazy"

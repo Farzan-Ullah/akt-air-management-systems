@@ -87,7 +87,7 @@ export function SeoHead({
     const orgId = `${baseUrl}/#organization`;
     const websiteId = `${baseUrl}/#website`;
     const localBusinessId = `${baseUrl}/#localbusiness`;
-    const logoUrl = toAbsoluteUrl(baseUrl, "/images/akt-header-logo.png");
+    const logoUrl = toAbsoluteUrl(baseUrl, "/images/akt-logo.png");
 
     const graph = [
       {

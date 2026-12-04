@@ -43,8 +43,8 @@ button, input, textarea, select { font: inherit; }
 .nav { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
 .brand { display: flex; align-items: center; gap: 11px; font-family: 'Roboto', sans-serif; font-size: 14px; font-weight: 900; letter-spacing: .02em; color: var(--brand-secondary); flex-shrink: 0; }
 .header-logo-img { height: 64px; width: auto; max-width: 190px; object-fit: contain; display: block; }
-.footer-logo-link { display: inline-block; margin-bottom: 6px; }
-.footer-logo-img { height: 96px; width: auto; max-width: 240px; object-fit: contain; display: block; filter: drop-shadow(0 0 1px rgba(255, 255, 255, .38)); }
+.footer-logo-link { display: inline-block; margin-bottom: 10px; background: #fff; padding: 10px 16px; border-radius: 6px; box-shadow: 0 4px 14px rgba(0, 0, 0, .25); }
+.footer-logo-img { height: 78px; width: auto; max-width: 220px; object-fit: contain; display: block; }
 
 .navlinks { display: flex; align-items: center; gap: 22px; font-family: 'Roboto', sans-serif; font-size: 13px; font-weight: 700; color: var(--brand-secondary); }
 .navlinks a:hover, .nav-active > a, .nav-drop-btn:hover, .nav-drop-btn.active { color: var(--brand-primary); }
@@ -378,7 +378,7 @@ button, input, textarea, select { font: inherit; }
   .contact-strip h2 { font-size: 22px; }
   .site-footer-dark { padding-top: 42px; }
   .footer-dark-grid { gap: 26px; padding-bottom: 32px; }
-  .footer-logo-img { height: 74px; }
+  .footer-logo-img { height: 64px; }
   .footer-bottom-bar { padding: 16px 0 74px; }
   .float-direction-btn { left: auto; right: 16px; bottom: 16px; width: 44px; height: 44px; }
 }
