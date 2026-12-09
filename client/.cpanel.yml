@@ -1,10 +1,1 @@
----
-deployment:
-  tasks:
-    - export DEPLOYPATH=${HOME}/public_html/
-    - export PATH=/opt/cpanel/ea-nodejs22/bin:/opt/cpanel/ea-nodejs20/bin:/opt/cpanel/ea-nodejs18/bin:/usr/local/bin:$PATH
-    - npm --prefix client ci --no-audit --no-fund
-    - npm --prefix client run build
-    - /bin/mkdir -p $DEPLOYPATH
-    - /bin/rm -rf ${DEPLOYPATH}assets
-    - /bin/cp -R client/dist/. $DEPLOYPATH
+
