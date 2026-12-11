@@ -1,12 +1,41 @@
 import { useEffect, useState } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
-import { ArrowRight, CheckCircle2, ArrowLeft } from "lucide-react";
+import {
+  ArrowRight,
+  CheckCircle2,
+  ArrowLeft,
+  Download,
+  ShieldCheck,
+  Ruler,
+  Wrench,
+  Clock,
+  FlaskConical,
+  Building2,
+  HeartPulse,
+  Warehouse,
+  Factory,
+  ShoppingBag,
+  Mail,
+  Phone,
+  Globe,
+  MapPin
+} from "lucide-react";
 import { PublicLayout } from "../../components/PublicLayout";
 import { QuoteForm } from "../../components/QuoteForm";
 import { SeoHead } from "../../components/SeoHead";
-import { SERVICES, SITE_SETTINGS } from "../../data/siteData";
+import { PRODUCTS_SOLUTIONS_DATA, SERVICES, SITE_SETTINGS } from "../../data/siteData";
 
 const VALID_GROUPS = ["all", "ducting", "steel", "hvac"];
+
+const ADVANTAGE_ICONS = [ShieldCheck, Ruler, Wrench, Clock];
+const INDUSTRY_ICONS = {
+  pharma: FlaskConical,
+  commercial: Building2,
+  healthcare: HeartPulse,
+  warehouses: Warehouse,
+  manufacturing: Factory,
+  hospitality: ShoppingBag
+};
 
 export function ServicesPage() {
   const [searchParams, setSearchParams] = useSearchParams();
@@ -30,44 +59,65 @@ export function ServicesPage() {
   const steelItems = SERVICES.filter((s) => s.group === "steel");
   const hvacItems = SERVICES.filter((s) => s.group === "hvac");
 
-  const showDucting = group === "all" || group === "ducting";
-  const showSteel = group === "all" || group === "steel";
-  const showHvac = group === "all" || group === "hvac";
+  const { hero, intro, categories, advantages, industries, bottomCta } =
+    PRODUCTS_SOLUTIONS_DATA;
 
   return (
     <PublicLayout>
       <SeoHead
-        title={`Products & Services | ${SITE_SETTINGS.companyName}`}
-        description="GI, SS 304/316 & Aluminum HVAC ducting fabrication, MS/SS handrails, industrial steel platforms, AHUs, aluminum diffusers, grilles, and Central AC AMC in Hyderabad."
+        title={`Products & Solutions | ${SITE_SETTINGS.companyName}`}
+        description="Precision-engineered SMACNA GI ducting, AHUs & TFAs, aluminum air grilles & diffusers, VCD & fire dampers, Class O nitrile rubber foam insulation, evaporative coolers, and custom steel fabrication in Hyderabad."
         canonicalPath="/services"
         pageType="CollectionPage"
         breadcrumbs={[
           { name: "Home", url: "/" },
-          { name: "Products & Services", url: "/services" }
+          { name: "Products & Solutions", url: "/services" }
         ]}
       />
 
+      {/* 1. Hero Banner / Page Header */}
       <section className="page-banner">
         <div className="wrap">
           <div className="eyebrow">
-            <span /> PRODUCTS &amp; SERVICES
+            <span /> {hero.eyebrow}
           </div>
-          <h1>HVAC Ducting, Steel Fabrication &amp; Air Systems</h1>
-          <p>
-            Custom-engineered sheet metal ducting, MS/SS architectural &amp; industrial steelwork, and complete air distribution components.
-          </p>
+          <h1>{hero.title}</h1>
+          <p>{hero.subtitle}</p>
+          <div className="hero-actions banner-actions">
+            <a className="btn" href="#quote">
+              {hero.primaryCta} <ArrowRight size={17} aria-hidden="true" />
+            </a>
+            <button
+              type="button"
+              className="btn btn-outline no-print"
+              onClick={() => window.print()}
+              aria-label="Print or save Products & Solutions brochure as PDF"
+            >
+              <Download size={16} aria-hidden="true" /> {hero.secondaryCta}
+            </button>
+          </div>
         </div>
       </section>
 
+      {/* 2. Introduction Section */}
+      <section className="section section-soft products-intro-band">
+        <div className="wrap products-intro-inner">
+          <div className="eyebrow dark">{intro.eyebrow}</div>
+          <h2>{intro.heading}</h2>
+          <p>{intro.description}</p>
+        </div>
+      </section>
+
+      {/* 3. Core Product Categories & Filterable Catalog */}
       <section className="section wrap">
-        <div className="filter-pills" role="group" aria-label="Filter products and services">
+        <div className="filter-pills no-print" role="group" aria-label="Filter products and services">
           <button
             type="button"
             aria-pressed={group === "all"}
             className={`pill-btn ${group === "all" ? "active" : ""}`}
             onClick={() => selectGroup("all")}
           >
-            All Products &amp; Services
+            All Products &amp; Solutions
           </button>
           <button
             type="button"
@@ -95,7 +145,45 @@ export function ServicesPage() {
           </button>
         </div>
 
-        {showDucting && (
+        {group === "all" && (
+          <div style={{ marginTop: 38 }}>
+            <div className="eyebrow dark">CORE PRODUCT CATEGORIES</div>
+            <h2 className="group-heading">Comprehensive HVAC &amp; Fabrication Solutions</h2>
+            <p className="group-sub">
+              Explore our seven core product and engineering divisions manufactured to SMACNA, IS, and industrial plant standards.
+            </p>
+
+            <div className="showcase-grid">
+              {categories.map((cat) => (
+                <article className="service-card product-solution-card" key={cat.id}>
+                  <div className="card-thumb">
+                    <img
+                      src={cat.imageUrl}
+                      alt={`${cat.title} — AKT Air Management Systems Hyderabad`}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </div>
+                  <h3>{cat.title}</h3>
+                  <p className="product-tagline">{cat.tagline}</p>
+                  <p>{cat.description}</p>
+                  <p className="product-apps">
+                    <strong>Key Applications:</strong> {cat.applications}
+                  </p>
+                  <Link
+                    to={cat.to}
+                    className="btn btn-small product-cta-btn"
+                    aria-label={`${cat.ctaLabel} — ${cat.title}`}
+                  >
+                    {cat.ctaLabel} <ArrowRight size={15} aria-hidden="true" />
+                  </Link>
+                </article>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {group === "ducting" && (
           <div style={{ marginTop: 42 }}>
             <div className="eyebrow dark">CORE SPECIALTY</div>
             <h2 className="group-heading">HVAC Ducting Fabrication</h2>
@@ -147,8 +235,8 @@ export function ServicesPage() {
           </div>
         )}
 
-        {showSteel && (
-          <div style={{ marginTop: 56 }}>
+        {group === "steel" && (
+          <div style={{ marginTop: 42 }}>
             <div className="eyebrow dark">CORE SPECIALTY</div>
             <h2 className="group-heading">Steel Fabrication Works</h2>
             <p className="group-sub">
@@ -175,12 +263,12 @@ export function ServicesPage() {
           </div>
         )}
 
-        {showHvac && (
-          <div style={{ marginTop: 56 }}>
+        {group === "hvac" && (
+          <div style={{ marginTop: 42 }}>
             <div className="eyebrow dark">HVAC DIVISION</div>
             <h2 className="group-heading">Complete HVAC Systems &amp; Air Distribution</h2>
             <p className="group-sub">
-              Beyond fabrication, we supply and maintain complete air management components including AHUs, aluminum diffusers, grilles, and Central AC AMC programs.
+              Beyond fabrication, we supply and maintain complete air management components including AHUs, TFAs, industrial evaporative coolers, aluminum diffusers, grilles, and Central AC AMC programs.
             </p>
             <div className="showcase-grid">
               {hvacItems.map((item) => (
@@ -202,6 +290,133 @@ export function ServicesPage() {
             </div>
           </div>
         )}
+      </section>
+
+      {/* 4. Why Choose AKT Air Management Systems? (4-Column Feature Strip) */}
+      <section className="darkband" aria-labelledby="why-choose-products-heading">
+        <div className="wrap">
+          <div className="eyebrow">WHY CHOOSE AKT AIR MANAGEMENT SYSTEMS?</div>
+          <h2 id="why-choose-products-heading">
+            Engineered for <em>compliance &amp; reliability</em>
+          </h2>
+          <div className="advantages-grid-4">
+            {advantages.map((adv, idx) => {
+              const Icon = ADVANTAGE_ICONS[idx] || ShieldCheck;
+              return (
+                <article className="advantage-card" key={adv.title}>
+                  <div className="advantage-icon" aria-hidden="true">
+                    <Icon size={20} />
+                  </div>
+                  <h3>{adv.title}</h3>
+                  <p>{adv.description}</p>
+                </article>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* 5. Industries We Serve (6-Item Icon / Tag Strip) */}
+      <section className="section wrap" aria-labelledby="products-industries-heading">
+        <div className="section-head" style={{ marginBottom: 28 }}>
+          <div>
+            <div className="eyebrow dark">INDUSTRIES WE SERVE</div>
+            <h2 id="products-industries-heading">
+              Proven across <em>industrial &amp; commercial sectors</em>
+            </h2>
+          </div>
+          <p>Custom air distribution, cleanroom handling, and steel supports tailored for critical facilities.</p>
+        </div>
+
+        <div className="industry-strip-grid">
+          {industries.map((ind) => {
+            const Icon = INDUSTRY_ICONS[ind.id] || Building2;
+            return (
+              <div className="industry-strip-item" key={ind.id}>
+                <span className="service-icon" aria-hidden="true">
+                  <Icon size={20} />
+                </span>
+                <span>{ind.label}</span>
+              </div>
+            );
+          })}
+        </div>
+      </section>
+
+      {/* 6. Bottom Call-to-Action (CTA) Banner */}
+      <section className="contact-strip" aria-labelledby="products-cta-heading">
+        <div className="wrap products-cta-banner">
+          <div className="products-cta-copy">
+            <span>{bottomCta.eyebrow}</span>
+            <h2 id="products-cta-heading">{bottomCta.heading}</h2>
+            <p>{bottomCta.description}</p>
+            <div className="products-cta-meta">
+              <span>
+                <MapPin size={14} aria-hidden="true" /> {SITE_SETTINGS.address}
+              </span>
+              <span>
+                <Mail size={14} aria-hidden="true" />{" "}
+                <a href={`mailto:${SITE_SETTINGS.email}`}>{SITE_SETTINGS.email}</a>
+              </span>
+              <span>
+                <Globe size={14} aria-hidden="true" /> {SITE_SETTINGS.website}
+              </span>
+              {SITE_SETTINGS.phones?.length > 0 && (
+                <span>
+                  <Phone size={14} aria-hidden="true" />{" "}
+                  {SITE_SETTINGS.phones.map((num, idx) => (
+                    <span key={num}>
+                      <a href={`tel:${num.replace(/\s+/g, "")}`}>{num}</a>
+                      {idx < SITE_SETTINGS.phones.length - 1 ? " / " : ""}
+                    </span>
+                  ))}
+                </span>
+              )}
+            </div>
+          </div>
+          <a className="btn btn-light" href="#quote">
+            {bottomCta.ctaLabel} <ArrowRight size={17} aria-hidden="true" />
+          </a>
+        </div>
+      </section>
+
+      {/* Embedded Technical Quote / BOQ Form */}
+      <section className="section section-soft no-print" id="quote">
+        <div className="wrap quote-layout">
+          <div>
+            <div className="eyebrow dark">SEND YOUR BOQ / INQUIRY</div>
+            <h2>
+              Request a <em>technical estimate.</em>
+            </h2>
+            <p>
+              Share your CAD drawings, BOQ quantities, sheet gauges, or AHU/damper specifications for a fast quotation from our Hyderabad engineering team.
+            </p>
+            <div className="contact-points">
+              <p>
+                <MapPin aria-hidden="true" />
+                <span>{SITE_SETTINGS.address}</span>
+              </p>
+              <p>
+                <Mail aria-hidden="true" />
+                <a href={`mailto:${SITE_SETTINGS.email}`}>{SITE_SETTINGS.email}</a>
+              </p>
+              {SITE_SETTINGS.phones?.length > 0 && (
+                <p>
+                  <Phone aria-hidden="true" />
+                  <span>
+                    {SITE_SETTINGS.phones.map((num, idx) => (
+                      <span key={num}>
+                        <a href={`tel:${num.replace(/\s+/g, "")}`}>{num}</a>
+                        {idx < SITE_SETTINGS.phones.length - 1 ? " / " : ""}
+                      </span>
+                    ))}
+                  </span>
+                </p>
+              )}
+            </div>
+          </div>
+          <QuoteForm />
+        </div>
       </section>
     </PublicLayout>
   );

@@ -468,3 +468,71 @@ button, input, textarea, select { font: inherit; }
   .quote-form { padding: 16px; }
   .info-box { padding: 20px; }
 }
+
+/* Products & Solutions Page Sections */
+.banner-actions { margin-top: 24px; }
+.products-intro-band { padding-top: 56px; padding-bottom: 56px; border-bottom: 1px solid #eceef1; }
+.products-intro-inner { max-width: 860px; }
+.products-intro-inner h2 { font: 900 clamp(24px, 3.6vw, 38px)/1.2 'Roboto', sans-serif; letter-spacing: -.02em; margin: 12px 0 14px; color: var(--brand-secondary); }
+.products-intro-inner p { color: var(--text-muted); font-size: 14px; line-height: 1.85; margin: 0; }
+
+.product-solution-card .product-tagline { font-weight: 700; color: var(--brand-primary); font-size: 12.5px; line-height: 1.5; margin-bottom: 8px; flex: 0; }
+.product-solution-card .product-apps { font-size: 11.5px; color: #343a40; background: var(--surface-soft); border-left: 3px solid var(--brand-accent); padding: 9px 11px; margin: 12px 0 16px; line-height: 1.55; flex: 0; }
+.product-cta-btn { align-self: flex-start; margin-top: auto; }
+
+.advantages-grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 28px; }
+.advantage-card { background: rgba(255, 255, 255, .04); border: 1px solid rgba(255, 255, 255, .12); border-top: 3px solid var(--brand-accent); padding: 22px; border-radius: 3px; }
+.advantage-icon { width: 40px; height: 40px; border-radius: 4px; background: rgba(0, 161, 205, .14); color: #5ad2f4; display: grid; place-items: center; margin-bottom: 14px; }
+.advantage-card h3 { font: 700 16px/1.35 'Roboto', sans-serif; color: #fff; margin: 0 0 8px; }
+.advantage-card p { font-size: 12.5px; color: #cfd5dc; line-height: 1.7; margin: 0; }
+
+.industry-strip-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.industry-strip-item { display: flex; align-items: center; gap: 14px; background: var(--surface-soft); border: 1px solid #e5e8ec; padding: 16px 18px; border-radius: 3px; font: 700 13.5px/1.35 'Roboto', sans-serif; color: var(--brand-secondary); }
+.industry-strip-item .service-icon { flex-shrink: 0; }
+
+.products-cta-banner { display: flex; justify-content: space-between; align-items: center; gap: 32px; }
+.products-cta-copy { max-width: 760px; }
+.products-cta-copy > p { color: #fce8f4; font-size: 13.5px; line-height: 1.7; margin: 10px 0 14px; }
+.products-cta-meta { display: flex; flex-wrap: wrap; gap: 10px 20px; font-size: 12px; color: #fff; }
+.products-cta-meta > span { display: inline-flex; align-items: center; gap: 6px; letter-spacing: normal; font-weight: 500; color: #fff; }
+.products-cta-meta a:hover { text-decoration: underline; }
+
+@media (max-width: 1024px) {
+  .advantages-grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .industry-strip-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 760px) {
+  .products-intro-band { padding-top: 42px; padding-bottom: 42px; }
+  .products-cta-banner { flex-direction: column; align-items: flex-start; gap: 20px; }
+  .products-cta-banner .btn { width: 100%; min-height: 46px; }
+  .products-cta-meta { flex-direction: column; gap: 8px; }
+  .products-cta-meta > span { align-items: flex-start; overflow-wrap: anywhere; }
+  .product-cta-btn { width: 100%; min-height: 42px; }
+}
+
+@media (max-width: 560px) {
+  .advantages-grid-4 { grid-template-columns: 1fr; }
+  .industry-strip-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+  .banner-actions { flex-direction: column; align-items: stretch; }
+  .banner-actions .btn { width: 100%; min-height: 46px; }
+}
+
+.industries-grid-6 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+@media (max-width: 900px) { .industries-grid-6 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .industries-grid-6 { grid-template-columns: 1fr; } }
+
+@media print {
+  .site-header, .site-footer-dark, .float-direction-btn, .no-print { display: none !important; }
+  .section { padding-top: 24px; padding-bottom: 24px; }
+  .page-banner { padding: 24px 0; background: #fff !important; color: #1a1919 !important; border-bottom: 2px solid #9e006c; }
+  .page-banner p { color: #343a40 !important; }
+  .darkband { background: #fff !important; color: #1a1919 !important; border-top: 2px solid #9e006c; }
+  .advantage-card { border: 1px solid #ccc; }
+  .advantage-card h3, .advantage-card p { color: #1a1919 !important; }
+  .contact-strip { background: #fff !important; color: #1a1919 !important; border-top: 2px solid #9e006c; }
+  .products-cta-copy > p, .products-cta-meta > span { color: #1a1919 !important; }
+}

@@ -4,14 +4,15 @@ import {
   ArrowRight,
   ChevronLeft,
   ChevronRight,
-  CheckCircle2,
+  Download,
   Phone,
   Mail,
   MapPin,
   Clock,
   ShieldCheck,
   Building2,
-  Factory
+  Factory,
+  Globe
 } from "lucide-react";
 import { GallerySection } from "../../components/GallerySection";
 import { PublicLayout } from "../../components/PublicLayout";
@@ -23,6 +24,7 @@ import {
   FAQS,
   HERO_SLIDES,
   INDUSTRIES,
+  PRODUCTS_SOLUTIONS_DATA,
   PROJECTS,
   SERVICES,
   SITE_SETTINGS,
@@ -30,6 +32,7 @@ import {
 } from "../../data/siteData";
 
 const GROUP_TABS = [
+  { id: "all", label: "All Products & Solutions" },
   { id: "ducting", label: "HVAC Ducting Fabrication" },
   { id: "steel", label: "Steel Fabrication Works" },
   { id: "hvac", label: "HVAC Systems & Air Distribution" }
@@ -37,7 +40,7 @@ const GROUP_TABS = [
 
 export function HomePage() {
   const [slideIndex, setSlideIndex] = useState(0);
-  const [activeGroup, setActiveGroup] = useState("ducting");
+  const [activeGroup, setActiveGroup] = useState("all");
 
   useEffect(() => {
     const timer = window.setInterval(() => {
@@ -51,6 +54,7 @@ export function HomePage() {
   const nextSlide = () => setSlideIndex((prev) => (prev + 1) % HERO_SLIDES.length);
 
   const activeServices = SERVICES.filter((s) => s.group === activeGroup);
+  const { hero, intro, categories, bottomCta } = PRODUCTS_SOLUTIONS_DATA;
 
   return (
     <PublicLayout>
@@ -60,7 +64,7 @@ export function HomePage() {
         imageAlt="Precision GI HVAC spiral ductwork fabricated by AKT Air Management Systems in Hyderabad"
       />
 
-      {/* Centered Faded Hero Slideshow matching msairsystems.com */}
+      {/* Centered Faded Hero Slideshow */}
       <section className="hero hero-centered" aria-label="HVAC ducting and steel fabrication showcase">
         <div className="hero-slides" aria-hidden="true">
           {HERO_SLIDES.map((slide, idx) => (
@@ -96,15 +100,20 @@ export function HomePage() {
           <div className="eyebrow eyebrow-centered">
             <span /> {HERO_SLIDES[slideIndex].eyebrow} <span />
           </div>
-          <h1>Precision Ducting &amp; Custom Steel Fabrication in Hyderabad</h1>
-          <p>{SITE_SETTINGS.tagline}</p>
+          <h1>{hero.title}</h1>
+          <p>{hero.subtitle}</p>
           <div className="hero-actions hero-actions-centered">
             <a className="btn" href="#quote">
-              Request a Quote <ArrowRight size={17} aria-hidden="true" />
+              {hero.primaryCta} <ArrowRight size={17} aria-hidden="true" />
             </a>
-            <Link className="btn btn-outline" to="/services">
-              Explore Our Capabilities
-            </Link>
+            <button
+              type="button"
+              className="btn btn-outline no-print"
+              onClick={() => window.print()}
+              aria-label="Print or save Products & Solutions brochure as PDF"
+            >
+              <Download size={16} aria-hidden="true" /> {hero.secondaryCta}
+            </button>
           </div>
 
           <div className="hero-dots hero-dots-centered" aria-label="Hero slideshow controls">
@@ -133,7 +142,7 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* Angled Divider + Company Overview */}
+      {/* Introduction Section */}
       <section className="section wrap intro" id="about">
         <div className="intro-image">
           <img
@@ -145,18 +154,18 @@ export function HomePage() {
           <div className="image-label">
             <Factory size={22} aria-hidden="true" />
             <span>
-              Hyderabad Hub
+              Patancheru, Hyderabad
               <br />
-              M G Road, Hyderabad
+              M.G. Road, Telangana
             </span>
           </div>
         </div>
         <div className="intro-copy">
-          <div className="eyebrow dark">ENGINEERING &amp; MANUFACTURING PARTNER</div>
+          <div className="eyebrow dark">{intro.eyebrow}</div>
           <h2>
-            Sheet metal HVAC ducting &amp; <em>custom steel fabrication.</em>
+            Engineered for Airflow Efficiency, <em>Built for Industrial Durability</em>
           </h2>
-          <p>{SITE_SETTINGS.description}</p>
+          <p>{intro.description}</p>
           <div className="inline-links-row">
             <Link
               to="/about"
@@ -172,7 +181,7 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* Core Capabilities Snapshot (msairsystems.com elevated cards style) */}
+      {/* Core Capabilities Snapshot */}
       <section className="section section-soft angled-top" id="capabilities">
         <div className="wrap">
           <div className="section-head-centered">
@@ -212,19 +221,19 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* Numbered Products & Services Showcase (matching msairsystems.com 1..N showcase) */}
+      {/* Core Product Categories Showcase */}
       <section className="section wrap" id="services">
         <div className="section-head">
           <div>
-            <div className="eyebrow dark">PRODUCTS &amp; SERVICES</div>
+            <div className="eyebrow dark">CORE PRODUCT CATEGORIES</div>
             <h2>
               Engineered for <em>performance &amp; durability</em>
             </h2>
           </div>
-          <p>Browse our HVAC ducting, structural/architectural steel fabrication, and air distribution solutions.</p>
+          <p>Browse our SMACNA-standard HVAC ducting, AHUs &amp; TFAs, dampers, insulation, ventilation blowers, and steel fabrication solutions.</p>
         </div>
 
-        <div className="filter-pills" style={{ marginBottom: 24 }} role="tablist" aria-label="Product and service categories">
+        <div className="filter-pills no-print" style={{ marginBottom: 24 }} role="tablist" aria-label="Product and service categories">
           {GROUP_TABS.map((t) => (
             <button
               key={t.id}
@@ -239,49 +248,81 @@ export function HomePage() {
           ))}
         </div>
 
-        <div className="showcase-grid">
-          {activeServices.map((item) => (
-            <article className="service-card" key={item.slug}>
-              <div className="card-thumb">
-                <img src={item.imageUrl} alt={`${item.title} — ${item.category} in Hyderabad`} loading="lazy" decoding="async" />
-              </div>
-              <h3>{item.title}</h3>
-              <p>{item.shortDescription}</p>
-              <Link
-                to={`/services/${item.slug}`}
-                className="text-link"
-                aria-label={`View specifications for ${item.title}`}
-              >
-                View specifications <ArrowRight size={15} aria-hidden="true" />
-              </Link>
-            </article>
-          ))}
-        </div>
-
-        {activeGroup === "ducting" && (
-          <div className="specs-table-wrap">
-            <h3>HVAC Ducting Fabrication Specifications</h3>
-            <table className="specs-table">
-              <thead>
-                <tr>
-                  <th scope="col">Ducting Category</th>
-                  <th scope="col">Specifications &amp; Applications</th>
-                </tr>
-              </thead>
-              <tbody>
-                {activeServices.map((row) => (
-                  <tr key={row.slug}>
-                    <td>
-                      <Link to={`/services/${row.slug}`} className="table-link">
-                        {row.title}
-                      </Link>
-                    </td>
-                    <td>{row.shortDescription}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
+        {activeGroup === "all" ? (
+          <div className="showcase-grid">
+            {categories.map((cat) => (
+              <article className="service-card product-solution-card" key={cat.id}>
+                <div className="card-thumb">
+                  <img
+                    src={cat.imageUrl}
+                    alt={`${cat.title} — AKT Air Management Systems Hyderabad`}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <h3>{cat.title}</h3>
+                <p className="product-tagline">{cat.tagline}</p>
+                <p>{cat.description}</p>
+                <p className="product-apps">
+                  <strong>Key Applications:</strong> {cat.applications}
+                </p>
+                <Link
+                  to={cat.to}
+                  className="btn btn-small product-cta-btn"
+                  aria-label={`${cat.ctaLabel} — ${cat.title}`}
+                >
+                  {cat.ctaLabel} <ArrowRight size={15} aria-hidden="true" />
+                </Link>
+              </article>
+            ))}
           </div>
+        ) : (
+          <>
+            <div className="showcase-grid">
+              {activeServices.map((item) => (
+                <article className="service-card" key={item.slug}>
+                  <div className="card-thumb">
+                    <img src={item.imageUrl} alt={`${item.title} — ${item.category} in Hyderabad`} loading="lazy" decoding="async" />
+                  </div>
+                  <h3>{item.title}</h3>
+                  <p>{item.shortDescription}</p>
+                  <Link
+                    to={`/services/${item.slug}`}
+                    className="text-link"
+                    aria-label={`View specifications for ${item.title}`}
+                  >
+                    View specifications <ArrowRight size={15} aria-hidden="true" />
+                  </Link>
+                </article>
+              ))}
+            </div>
+
+            {activeGroup === "ducting" && (
+              <div className="specs-table-wrap">
+                <h3>HVAC Ducting Fabrication Specifications</h3>
+                <table className="specs-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Ducting Category</th>
+                      <th scope="col">Specifications &amp; Applications</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {activeServices.map((row) => (
+                      <tr key={row.slug}>
+                        <td>
+                          <Link to={`/services/${row.slug}`} className="table-link">
+                            {row.title}
+                          </Link>
+                        </td>
+                        <td>{row.shortDescription}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
+          </>
         )}
 
         <div className="section-cta-center">
@@ -302,8 +343,7 @@ export function HomePage() {
               <em>Built to Standard.</em>
             </h2>
             <p style={{ color: "#d5d9df", lineHeight: 1.8, marginTop: 14, fontSize: 14 }}>
-              From our manufacturing hub on M G Road, we maintain strict control over raw material sourcing,
-              cutting, bending, TIG/MIG welding, and finishing.
+              From site survey and fabrication in Patancheru/Hyderabad to installation, testing, and commissioning, we maintain strict compliance with SMACNA and IS standards.
             </p>
             <Link to="/about" className="btn btn-small" style={{ marginTop: 18 }}>
               Our Manufacturing Edge <ArrowRight size={16} aria-hidden="true" />
@@ -335,7 +375,7 @@ export function HomePage() {
             </div>
             <p>Tailored HVAC ducting, cleanroom setups, and custom steel fabrication across Telangana and South India.</p>
           </div>
-          <div className="industries-grid-5">
+          <div className="industries-grid-6">
             {INDUSTRIES.map((ind) => (
               <article className="industry-card" key={ind.slug}>
                 <div className="industry-img">
@@ -417,7 +457,7 @@ export function HomePage() {
       </section>
 
       {/* Quick Inquiry & Quote Section */}
-      <section className="section section-soft" id="quote">
+      <section className="section section-soft no-print" id="quote">
         <div className="wrap quote-layout">
           <div>
             <div className="eyebrow dark">REQUEST A QUOTE</div>
@@ -464,14 +504,38 @@ export function HomePage() {
 
       {/* Bottom CTA Strip */}
       <section className="contact-strip" id="contact">
-        <div className="wrap contact-strip-inner">
-          <div>
-            <span>WORKSHOP · HYDERABAD</span>
-            <h2>Precision Ducting &amp; Steel Fabrication Delivered On Time.</h2>
+        <div className="wrap products-cta-banner">
+          <div className="products-cta-copy">
+            <span>{bottomCta.eyebrow}</span>
+            <h2>{bottomCta.heading}</h2>
+            <p>{bottomCta.description}</p>
+            <div className="products-cta-meta">
+              <span>
+                <MapPin size={14} aria-hidden="true" /> {SITE_SETTINGS.address}
+              </span>
+              <span>
+                <Mail size={14} aria-hidden="true" />{" "}
+                <a href={`mailto:${SITE_SETTINGS.email}`}>{SITE_SETTINGS.email}</a>
+              </span>
+              <span>
+                <Globe size={14} aria-hidden="true" /> {SITE_SETTINGS.website}
+              </span>
+              {SITE_SETTINGS.phones?.length > 0 && (
+                <span>
+                  <Phone size={14} aria-hidden="true" />{" "}
+                  {SITE_SETTINGS.phones.map((num, idx) => (
+                    <span key={num}>
+                      <a href={`tel:${num.replace(/\s+/g, "")}`}>{num}</a>
+                      {idx < SITE_SETTINGS.phones.length - 1 ? " / " : ""}
+                    </span>
+                  ))}
+                </span>
+              )}
+            </div>
           </div>
           <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
             <a className="btn btn-light" href="#quote">
-              <CheckCircle2 size={17} aria-hidden="true" /> Request a Quote
+              {bottomCta.ctaLabel} <ArrowRight size={17} aria-hidden="true" />
             </a>
             <Link className="btn btn-outline" to="/contact">
               Contact Us

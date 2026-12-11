@@ -159,7 +159,7 @@ export function Footer() {
             target="_blank"
             rel="noopener noreferrer"
             className="footer-readmore"
-            aria-label="Get directions to AKT Air Management Systems Hyderabad workshop on Google Maps"
+            aria-label="Get directions to AKT Air Management Systems Patancheru, Hyderabad location on Google Maps"
           >
             Get Directions →
           </a>
@@ -212,7 +212,7 @@ export function Footer() {
           <span>
             © {new Date().getFullYear()} {SITE_SETTINGS.companyName}. All Rights Reserved.
           </span>
-          <span>Hyderabad Industrial Hub, Telangana</span>
+          <span>Patancheru, Hyderabad, Telangana, India</span>
         </div>
       </div>
 
@@ -221,8 +221,8 @@ export function Footer() {
         target="_blank"
         rel="noopener noreferrer"
         className="float-direction-btn"
-        aria-label="Directions to Hyderabad workshop"
-        title="Directions to Hyderabad Workshop"
+        aria-label="Directions to Patancheru, Hyderabad office"
+        title="Directions to Patancheru, Hyderabad"
       >
         <Navigation size={20} aria-hidden="true" />
       </a>

@@ -2,18 +2,18 @@ export const SITE_SETTINGS = {
   companyName: "AKT Air Management Systems Private Limited",
   shortName: "AKT AIR MANAGEMENT SYSTEMS",
   tagline:
-    "Engineering high-performance HVAC air distribution systems and heavy-duty architectural & industrial steel structures—built to international standards from our Hyderabad manufacturing hub.",
+    "High-performance air distribution, handling, and climate control systems manufactured in Hyderabad to meet SMACNA and international industrial standards.",
   description:
-    "AKT Air Management Systems Pvt. Ltd. is a premier engineering and manufacturing partner based in Hyderabad. While we deliver end-to-end HVAC air management solutions, our core strength lies in precision sheet metal ducting fabrication and custom steel fabrication works. From high-velocity industrial ductwork to heavy-duty MS/SS handrails, staircases, and equipment supports, we combine modern machinery with skilled craftsmanship to deliver durable, safe, and cost-effective installations.",
+    "At AKT Air Management Systems Pvt Ltd, we design, manufacture, and supply comprehensive HVAC and air distribution equipment across Hyderabad, Telangana, and pan-India industrial corridors. From pharmaceutical cleanrooms and commercial high-rises to heavy manufacturing plants, every product is fabricated for minimal air leakage, acoustic control, and long-term operational efficiency.",
   phone: "+91 7660001293",
   phones: ["+91 7660001293", "+91 7660001294", "+91 7660001295"],
   email: "info@aktams.com",
   whatsapp: "",
   website: "www.aktams.com",
   address:
-    "Building No./Flat No. 6-79/2, M G Road, Hyderabad, Telangana – 502319, India",
+    "M.G. Road, Patancheru, Hyderabad, Sangareddy District, Telangana – 502319, India",
   mapsUrl:
-    "https://www.google.com/maps/search/?api=1&query=M+G+Road+Hyderabad+Telangana+502319",
+    "https://www.google.com/maps/search/?api=1&query=M+G+Road+Patancheru+Hyderabad+Telangana+502319",
   businessHours: "Monday – Saturday | 9:30 AM – 6:30 PM",
   heroImageUrl: "/images/hero-duct-1.jpg",
   aboutImageUrl: "/images/hero-duct-3.jpg",
@@ -56,8 +56,8 @@ export const HERO_SLIDES = [
   {
     src: "/images/hero-duct-1.jpg",
     alt: "Parallel galvanized spiral HVAC air ducts and ceiling distribution network",
-    eyebrow: "HYDERABAD MANUFACTURING HUB",
-    title: "Precision Ducting & Custom Steel Fabrication in Hyderabad"
+    eyebrow: "PATANCHERU, HYDERABAD · TELANGANA",
+    title: "Precision-Engineered HVAC & Air Management Products"
   },
   {
     src: "/images/hero-duct-3.jpg",
@@ -130,29 +130,24 @@ export const CORE_CAPABILITIES = [
 
 export const WHY_CHOOSE_AKT = [
   {
-    title: "Strict Quality Assurance",
+    title: "SMACNA & IS Compliance",
     description:
-      "All ducting adheres to SMACNA/IS standards, and all steel fabrication undergoes rigorous weld, dimension, and finish inspections."
+      "Every duct section, damper, and AHU is fabricated to strict dimensional tolerances and leakage-class standards."
   },
   {
-    title: "Skilled Fabrication Workforce",
+    title: "Custom Project Engineering",
     description:
-      "Experienced TIG/MIG welders, sheet metal technicians, and HVAC site engineers."
+      "Tailored sizing, static pressure calculations, and material gauges matched to your MEP drawings and BOQ."
   },
   {
-    title: "Custom-Built to Drawing",
+    title: "End-to-End Execution",
     description:
-      "Share your CAD drawings or BOQ—we fabricate exact dimensions to minimize on-site adjustments."
+      "Complete support from site survey and fabrication in Patancheru/Hyderabad to installation, testing, and commissioning."
   },
   {
-    title: "Timely Delivery & Installation",
+    title: "Central AC AMC & After-Sales",
     description:
-      "Streamlined Hyderabad workshop operations guarantee adherence to tight project schedules."
-  },
-  {
-    title: "Dedicated After-Sales & AMC",
-    description:
-      "Long-term operational peace of mind through proactive maintenance support."
+      "Dedicated preventive maintenance and spare-parts support to maximize equipment lifespan and uptime."
   }
 ];
 
@@ -250,6 +245,54 @@ export const SERVICES = [
       "Lower HVAC chiller/AHU energy losses",
       "Quiet indoor acoustic comfort",
       "Prevents ceiling sweating and moisture damage"
+    ]
+  },
+  {
+    slug: "volume-control-fire-dampers",
+    group: "ducting",
+    groupLabel: "HVAC Ducting Fabrication",
+    title: "Volume Control Dampers (VCDs) & Fire Dampers",
+    category: "Airflow & Fire Isolation",
+    shortDescription:
+      "Heavy-duty galvanized steel and aluminum dampers available in opposed-blade, parallel-blade, motorized, and fusible-link fire/smoke configurations.",
+    fullDescription:
+      "Heavy-duty galvanized steel and extruded aluminum dampers engineered for accurate airflow balancing and certified fire-safety isolation. Available in opposed-blade and parallel-blade configurations with manual quadrant locks, motorized actuator-ready shafts, and UL/IS-aligned fusible-link fire and smoke dampers.",
+    specifications: "GI & Aluminum · Opposed/Parallel Blade · Manual, Motorized & Fire/Smoke",
+    imageUrl: "/images/hero-duct-5.jpg",
+    features: [
+      "Opposed-blade and parallel-blade Volume Control Dampers (VCDs)",
+      "Manual quadrant-lock and motorized actuator-ready damper shafts",
+      "Fusible-link fire dampers and fire/smoke isolation sleeves",
+      "Low-leakage blade seals for multi-zone branch balancing"
+    ],
+    benefits: [
+      "Accurate multi-zone HVAC airflow balancing",
+      "Certified fire compartmentation across rated partition walls",
+      "Heavy-duty frame rigidity for AHU discharge plenums"
+    ]
+  },
+  {
+    slug: "nitrile-rubber-foam-acoustic-insulation",
+    group: "ducting",
+    groupLabel: "HVAC Ducting Fabrication",
+    title: "Nitrile Rubber Foam & Acoustic Duct Insulation",
+    category: "Thermal & Acoustic Insulation",
+    shortDescription:
+      "High-density closed-cell elastomeric nitrile rubber sheets and tubes (Class O fire-rated) for thermal gain/loss prevention and condensation control.",
+    fullDescription:
+      "High-density closed-cell elastomeric nitrile rubber sheets and tubes (Class O fire-rated) engineered to prevent conductive thermal gain/loss, stop surface condensation buildup, and dampen airflow noise across chilled water piping, conditioned supply air ducts, and mechanical plant rooms.",
+    specifications: "Class O Fire-Rated · Closed-Cell Elastomeric Nitrile Rubber · Thermal & Acoustic",
+    imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.57.02 AM (1).jpeg",
+    features: [
+      "Class O fire-rated closed-cell elastomeric nitrile rubber",
+      "Available in foil-faced sheets and pre-formed pipe insulation tubes",
+      "High water-vapor diffusion resistance against condensation",
+      "Acoustic lining grades for fan and plenum noise attenuation"
+    ],
+    benefits: [
+      "Prevents ceiling sweating and chilled-water pipe condensation",
+      "Reduces HVAC thermal loss and improves chiller efficiency",
+      "Lowers airborne duct noise in offices, hospitals, and plants"
     ]
   },
   {
@@ -399,23 +442,48 @@ export const SERVICES = [
     slug: "air-handling-units-ahus",
     group: "hvac",
     groupLabel: "HVAC Systems & Air Distribution",
-    title: "Air Handling Units (AHUs)",
+    title: "Air Handling Units (AHUs) & Treated Fresh Air Units (TFAs)",
     category: "Air Handling",
     shortDescription:
-      "High-performance modular AHUs engineered for precise temperature, humidity, and filtration control in hospitals, cleanrooms, and plants.",
+      "Modular, thermally broken double-skin AHUs and TFAs engineered with multi-stage filtration, cooling coils, and backward-curved plug fans.",
     fullDescription:
-      "Supply and integration of high-performance double-skin modular Air Handling Units (AHUs) configured with chilled-water/DX coils, backward-curved plug fans, and multi-stage filtration (Pre, Fine, HEPA) for hospitals, cleanrooms, and industrial manufacturing.",
-    specifications: "Modular double-skin AHUs · Multi-stage filtration",
+      "Double-skin thermally broken modular Air Handling Units (AHUs) and Treated Fresh Air Units (TFAs) engineered for superior indoor air quality (IAQ) and energy efficiency. Configurable with chilled/hot water coils, DX coils, backward-curved plug fans, and multi-stage filtration (Pre-filters, Fine filters, HEPA) for cleanrooms, auditoriums, hospitals, shopping malls, and process cooling plants.",
+    specifications: "Modular Double-Skin AHUs & TFAs · Multi-Stage HEPA Filtration · Chilled Water / DX",
     imageUrl: "/images/hero-duct-3.jpg",
     features: [
-      "Double-skin PUF-insulated panel construction",
-      "High-efficiency cooling/heating coils and drain pans",
-      "Pre-filter, fine filter, and HEPA module compatibility"
+      "Double-skin PUF-insulated thermally broken panel construction",
+      "Multi-stage Pre, Fine, and HEPA filtration configurations",
+      "High-efficiency chilled/hot water and DX cooling coils",
+      "Backward-curved EC/plug fans for quiet, low-power airflow"
     ],
     benefits: [
-      "Consistent temperature, humidity, and cleanroom air quality",
-      "Low thermal bridging and quiet operation",
-      "Seamless integration with our custom ducting & skids"
+      "Consistent IAQ, temperature, and humidity control",
+      "Low thermal bridging and energy-efficient operation",
+      "Custom sizing seamlessly integrated with AKT ductwork & skids"
+    ]
+  },
+  {
+    slug: "industrial-evaporative-coolers-blowers",
+    group: "hvac",
+    groupLabel: "HVAC Systems & Air Distribution",
+    title: "Industrial Evaporative Air Coolers & Ventilation Blowers",
+    category: "Industrial Ventilation",
+    shortDescription:
+      "High-CFM evaporative air coolers with cellulose cooling pads alongside centrifugal exhaust blowers and axial fans for large-volume workspaces.",
+    fullDescription:
+      "Heavy-duty industrial evaporative air coolers equipped with high-efficiency cellulose cooling pads alongside dynamically balanced centrifugal exhaust blowers and axial fans designed for continuous heat, fume, and stale-air extraction across warehouses, fabrication facilities, factories, commercial kitchens, and assembly lines.",
+    specifications: "High-CFM Evaporative Coolers · Centrifugal Exhaust Blowers · Axial Fans",
+    imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.56.56 AM.jpeg",
+    features: [
+      "High-efficiency honeycomb cellulose evaporative cooling pads",
+      "Heavy-duty centrifugal exhaust blowers and flanged axial fans",
+      "Custom GI/MS intake transitions, weather cowls, and mounting stands",
+      "Continuous-duty industrial motors for heat and fume extraction"
+    ],
+    benefits: [
+      "High-CFM spot and plant-wide cooling at low power consumption",
+      "Effective heat, dust, and kitchen/process fume exhaust",
+      "Rugged construction built for industrial plant environments"
     ]
   },
   {
@@ -534,44 +602,52 @@ export const PROJECTS = [
 
 export const INDUSTRIES = [
   {
-    slug: "pharmaceuticals-cleanrooms",
-    title: "Pharmaceuticals & Cleanrooms",
+    slug: "pharmaceuticals-biotech",
+    title: "Pharmaceuticals & Biotech",
     description:
-      "SS ducting, HEPA filtration setups, and hygienic SS railings.",
-    servicesOffered: ["SS 304/316 Ducting", "HEPA AHUs", "Hygienic SS Railings"],
+      "SS 304/316 ducting, HEPA filtration AHUs/TFAs, and hygienic cleanroom railings.",
+    servicesOffered: ["SS 304/316 Ducting", "HEPA AHUs & TFAs", "Hygienic SS Railings"],
     imageUrl: "/images/cleanroom.jpg"
   },
   {
-    slug: "manufacturing-industrial-plants",
-    title: "Manufacturing & Industrial Plants",
+    slug: "commercial-offices-it-parks",
+    title: "Commercial Offices & IT Parks",
     description:
-      "Heavy exhaust ducting, structural steel platforms, safety handrails, and equipment supports.",
-    servicesOffered: ["Exhaust Ducting", "Steel Platforms", "Equipment Supports"],
-    imageUrl: "/images/hero-duct-1.jpg"
+      "SMACNA GI ducting, architectural diffusers/grilles, VCDs, and staircase handrails.",
+    servicesOffered: ["GI Ducting", "Diffusers & Grilles", "VCDs & Handrails"],
+    imageUrl: "/images/commercial-bldg.jpg"
   },
   {
     slug: "hospitals-healthcare",
     title: "Hospitals & Healthcare",
     description:
-      "Precision AHUs, sterile air distribution, and corrosion-resistant fabrication.",
-    servicesOffered: ["Modular AHUs", "Sterile Air Distribution", "SS Fabrication"],
+      "Thermally broken AHUs, sterile air distribution, acoustic insulation, and fire dampers.",
+    servicesOffered: ["Modular AHUs", "Sterile Air Distribution", "Fire Dampers"],
     imageUrl: "/images/hospital.jpg"
-  },
-  {
-    slug: "commercial-it-parks",
-    title: "Commercial & IT Parks",
-    description:
-      "High-volume GI ducting, architectural diffusers/grills, and staircase handrails.",
-    servicesOffered: ["GI Ducting", "Diffusers & Grills", "Staircase Handrails"],
-    imageUrl: "/images/commercial-bldg.jpg"
   },
   {
     slug: "warehouses-logistics",
     title: "Warehouses & Logistics",
     description:
-      "Industrial ventilation systems, mezzanine railings, and heavy-duty gates.",
-    servicesOffered: ["Industrial Ventilation", "Mezzanine Railings", "Security Gates"],
+      "High-CFM evaporative air coolers, industrial ventilation blowers, and steel platforms.",
+    servicesOffered: ["Evaporative Coolers", "Ventilation Blowers", "Mezzanine Railings"],
     imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.56.56 AM.jpeg"
+  },
+  {
+    slug: "manufacturing-engineering-plants",
+    title: "Manufacturing & Engineering Plants",
+    description:
+      "Heavy exhaust ducting, centrifugal blowers, equipment skids, and structural supports.",
+    servicesOffered: ["Exhaust Ducting", "Centrifugal Blowers", "Equipment Supports"],
+    imageUrl: "/images/hero-duct-1.jpg"
+  },
+  {
+    slug: "hospitality-retail-malls",
+    title: "Hospitality & Retail Malls",
+    description:
+      "Linear slot diffusers, kitchen SS exhaust systems, nitrile acoustic insulation, and Central AC AMC.",
+    servicesOffered: ["Linear Diffusers", "Acoustic Insulation", "Central AC AMC"],
+    imageUrl: "/images/hero-duct-2.jpg"
   }
 ];
 
@@ -715,3 +791,136 @@ export const GALLERY_ITEMS = [
     alt: "Custom fabricated brushed stainless steel handrail installation"
   }
 ];
+
+export const PRODUCTS_SOLUTIONS_DATA = {
+  hero: {
+    eyebrow: "PRODUCTS & SOLUTIONS",
+    title: "Precision-Engineered HVAC & Air Management Products",
+    subtitle:
+      "High-performance air distribution, handling, and climate control systems manufactured in Hyderabad to meet SMACNA and international industrial standards.",
+    primaryCta: "Request a Technical Quote",
+    secondaryCta: "Download Product Brochure"
+  },
+  intro: {
+    eyebrow: "AIRFLOW EFFICIENCY & DURABILITY",
+    heading: "Engineered for Airflow Efficiency, Built for Industrial Durability",
+    description:
+      "At AKT Air Management Systems Pvt Ltd, we design, manufacture, and supply comprehensive HVAC and air distribution equipment across Hyderabad, Telangana, and pan-India industrial corridors. From pharmaceutical cleanrooms and commercial high-rises to heavy manufacturing plants, every product is fabricated for minimal air leakage, acoustic control, and long-term operational efficiency."
+  },
+  categories: [
+    {
+      id: "smacna-gi-ducting",
+      title: "SMACNA-Standard GI & Machine-Made Ducting",
+      tagline: "Precision-fabricated rectangular, round, and oval ductwork for zero-leakage air distribution.",
+      description:
+        "Manufactured using automated coil lines with lock-forming and TDF/slip-on flange profiles. Built strictly in compliance with SMACNA and IS standards using prime-grade Galvanized Iron (GI), Stainless Steel (SS 304/316), and Aluminum sheets.",
+      applications: "Commercial complexes, IT parks, pharma facilities, industrial ventilation, and hospital HVAC networks.",
+      ctaLabel: "View Ducting Specs",
+      to: "/services/gi-galvanized-iron-ducting",
+      imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.57.03 AM.jpeg"
+    },
+    {
+      id: "ahus-and-tfas",
+      title: "Air Handling Units (AHUs) & Treated Fresh Air Units (TFAs)",
+      tagline: "Modular, thermally broken air handling systems for customized climate control.",
+      description:
+        "Double-skin insulated units engineered for superior indoor air quality (IAQ) and energy efficiency. Configurable with multi-stage filtration (pre-filters, fine filters, HEPA), chilled/hot water coils, DX coils, and backward-curved plug fans.",
+      applications: "Cleanrooms, auditoriums, hospitals, shopping malls, and process cooling plants.",
+      ctaLabel: "Explore AHU Models",
+      to: "/services/air-handling-units-ahus",
+      imageUrl: "/images/hero-duct-3.jpg"
+    },
+    {
+      id: "air-grilles-diffusers-louvers",
+      title: "Aluminum Air Grilles, Diffusers & Louvers",
+      tagline: "Architectural air terminals for uniform air throw and silent operation.",
+      description:
+        "Extruded aluminum supply/return air grilles, 4-way square ceiling diffusers, linear slot diffusers, jet nozzles, and weather-resistant fresh air/exhaust louvers finished in durable powder coating.",
+      applications: "Office interiors, retail spaces, cleanrooms, and external building facades.",
+      ctaLabel: "View Air Terminals",
+      to: "/services/aluminum-air-grills",
+      imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.56.54 AM.jpeg"
+    },
+    {
+      id: "vcds-and-fire-dampers",
+      title: "Volume Control Dampers (VCDs) & Fire Dampers",
+      tagline: "Accurate airflow balancing and certified fire-safety isolation.",
+      description:
+        "Heavy-duty galvanized steel and aluminum dampers available in opposed-blade and parallel-blade configurations. Options include manual quadrant lock, motorized actuator-ready shafts, and fusible-link fire/smoke dampers.",
+      applications: "Multi-zone HVAC duct branches, AHU discharge plenums, and fire-rated partition walls.",
+      ctaLabel: "View Damper Range",
+      to: "/services/volume-control-fire-dampers",
+      imageUrl: "/images/hero-duct-5.jpg"
+    },
+    {
+      id: "nitrile-rubber-foam-insulation",
+      title: "Nitrile Rubber Foam & Acoustic Duct Insulation",
+      tagline: "Closed-cell thermal and acoustic insulation for condensation control.",
+      description:
+        "High-density closed-cell elastomeric nitrile rubber sheets and tubes (Class O fire-rated) engineered to prevent thermal gain/loss, stop condensation buildup, and dampen airflow noise across chilled water piping and supply ducts.",
+      applications: "Chilled water pipelines, conditioned supply air ducts, and mechanical plant rooms.",
+      ctaLabel: "Check Insulation Specs",
+      to: "/services/nitrile-rubber-foam-acoustic-insulation",
+      imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.57.02 AM (1).jpeg"
+    },
+    {
+      id: "evaporative-coolers-blowers",
+      title: "Industrial Evaporative Air Coolers & Ventilation Blowers",
+      tagline: "High-CFM cooling and exhaust solutions for large-volume workspaces.",
+      description:
+        "Heavy-duty industrial air coolers with high-efficiency cellulose cooling pads alongside centrifugal exhaust blowers and axial fans designed for continuous heat, fume, and stale-air extraction.",
+      applications: "Warehouses, fabrication workshops, factories, commercial kitchens, and assembly lines.",
+      ctaLabel: "Explore Ventilation Systems",
+      to: "/services/industrial-evaporative-coolers-blowers",
+      imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.56.56 AM.jpeg"
+    },
+    {
+      id: "custom-steel-fabrication",
+      title: "Custom Structural & Architectural Steel Fabrication",
+      tagline: "Precision MS and SS fabrication supporting MEP and building infrastructure.",
+      description:
+        "Custom-fabricated equipment skids, AHU mounting frames, duct support hangers, industrial platforms, and architectural SS/MS handrails built to structural load specifications.",
+      applications: "Rooftop HVAC installations, industrial plant mezzanines, and commercial stairways.",
+      ctaLabel: "Request Custom Fabrication",
+      to: "/services/hvac-mep-structural-supports",
+      imageUrl: "/images/steel-stairs.jpg"
+    }
+  ],
+  advantages: [
+    {
+      title: "SMACNA & IS Compliance",
+      description:
+        "Every duct section, damper, and AHU is fabricated to strict dimensional tolerances and leakage-class standards."
+    },
+    {
+      title: "Custom Project Engineering",
+      description:
+        "Tailored sizing, static pressure calculations, and material gauges matched to your MEP drawings and BOQ."
+    },
+    {
+      title: "End-to-End Execution",
+      description:
+        "Complete support from site survey and fabrication in Patancheru/Hyderabad to installation, testing, and commissioning."
+    },
+    {
+      title: "Central AC AMC & After-Sales",
+      description:
+        "Dedicated preventive maintenance and spare-parts support to maximize equipment lifespan and uptime."
+    }
+  ],
+  industries: [
+    { id: "pharma", label: "Pharmaceuticals & Biotech" },
+    { id: "commercial", label: "Commercial Offices & IT Parks" },
+    { id: "healthcare", label: "Hospitals & Healthcare" },
+    { id: "warehouses", label: "Warehouses & Logistics" },
+    { id: "manufacturing", label: "Manufacturing & Engineering Plants" },
+    { id: "hospitality", label: "Hospitality & Retail Malls" }
+  ],
+  bottomCta: {
+    eyebrow: "BOQ & TECHNICAL QUOTATIONS",
+    heading: "Have an Upcoming HVAC Project or BOQ Requirement?",
+    description:
+      "Share your drawings or technical specifications with our engineering team in Hyderabad for a fast, itemized commercial quotation.",
+    ctaLabel: "Send Your BOQ / Inquiry"
+  }
+};

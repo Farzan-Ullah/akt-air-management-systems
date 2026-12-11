@@ -100,7 +100,7 @@ export function ContactPage() {
                   className="text-link"
                   style={{ marginTop: 0 }}
                 >
-                  Open Hyderabad Location in Google Maps <ExternalLink size={14} aria-hidden="true" />
+                  Open Patancheru, Hyderabad Location in Google Maps <ExternalLink size={14} aria-hidden="true" />
                 </a>
               </p>
             </div>
