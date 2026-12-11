@@ -106,14 +106,14 @@ export function HomePage() {
             <a className="btn" href="#quote">
               {hero.primaryCta} <ArrowRight size={17} aria-hidden="true" />
             </a>
-            <button
-              type="button"
+            <a
               className="btn btn-outline no-print"
-              onClick={() => window.print()}
-              aria-label="Print or save Products & Solutions brochure as PDF"
+              href={hero.brochureUrl}
+              download="AKT-Air-Management-Systems-Product-Brochure.pdf"
+              aria-label="Download AKT Air Management Systems Product Brochure PDF"
             >
               <Download size={16} aria-hidden="true" /> {hero.secondaryCta}
-            </button>
+            </a>
           </div>
 
           <div className="hero-dots hero-dots-centered" aria-label="Hero slideshow controls">

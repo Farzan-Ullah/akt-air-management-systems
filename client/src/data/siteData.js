@@ -54,34 +54,16 @@ export const NAV_LINKS = [
 
 export const HERO_SLIDES = [
   {
-    src: "/images/hero-duct-1.jpg",
-    alt: "Parallel galvanized spiral HVAC air ducts and ceiling distribution network",
+    src: "/images/hero-highbay-ducting.jpg",
+    alt: "Parallel insulated HVAC rectangular supply ducts with air grilles suspended under industrial steel truss roof",
     eyebrow: "PATANCHERU, HYDERABAD · TELANGANA",
     title: "Precision-Engineered HVAC & Air Management Products"
   },
   {
-    src: "/images/hero-duct-3.jpg",
-    alt: "Commercial Air Handling Units connected to insulated supply and return ducts",
-    eyebrow: "HVAC AIR DISTRIBUTION & AHUs",
-    title: "Engineered HVAC Ductwork & Air Handling Systems"
-  },
-  {
-    src: "/images/steel-stairs.jpg",
-    alt: "Custom fabricated stainless steel handrails and architectural safety railings",
-    eyebrow: "STRUCTURAL & ARCHITECTURAL STEEL",
-    title: "Heavy-Duty MS & SS Handrails, Platforms & Supports"
-  },
-  {
-    src: "/images/hero-duct-2.jpg",
-    alt: "Commercial curved ventilation ductwork and air distribution manifold",
+    src: "/images/industrial-insulated-ducting.jpg",
+    alt: "High-bay galvanized iron elbows and foil-insulated rectangular HVAC ducting under steel truss roof",
     eyebrow: "SMACNA / IS STANDARD FABRICATION",
-    title: "Custom Sheet Metal & Cleanroom Ducting Works"
-  },
-  {
-    src: "/images/hero-duct-5.jpg",
-    alt: "Industrial centrifugal air handling blower and intake damper grille",
-    eyebrow: "INDUSTRIAL VENTILATION",
-    title: "High-Velocity Exhaust & Fresh Air Systems"
+    title: "Engineered HVAC Ductwork & Air Distribution Systems"
   }
 ];
 
@@ -235,7 +217,7 @@ export const SERVICES = [
     fullDescription:
       "Thermal and acoustic-lined ducting assemblies engineered to reduce conductive heat gain, prevent surface condensation, and absorb equipment fan noise across offices, hospitals, auditoriums, and cleanrooms.",
     specifications: "Thermal cladding & acoustic inner lining",
-    imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.57.02 AM (1).jpeg",
+    imageUrl: "/images/industrial-insulated-ducting.jpg",
     features: [
       "Nitrile rubber / glass-wool thermal insulation",
       "Perforated acoustic liner options near AHU discharges",
@@ -282,7 +264,7 @@ export const SERVICES = [
     fullDescription:
       "High-density closed-cell elastomeric nitrile rubber sheets and tubes (Class O fire-rated) engineered to prevent conductive thermal gain/loss, stop surface condensation buildup, and dampen airflow noise across chilled water piping, conditioned supply air ducts, and mechanical plant rooms.",
     specifications: "Class O Fire-Rated · Closed-Cell Elastomeric Nitrile Rubber · Thermal & Acoustic",
-    imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.57.02 AM (1).jpeg",
+    imageUrl: "/images/industrial-insulated-ducting.jpg",
     features: [
       "Class O fire-rated closed-cell elastomeric nitrile rubber",
       "Available in foil-faced sheets and pre-formed pipe insulation tubes",
@@ -689,7 +671,7 @@ export const ABOUT_DATA = {
   manufacturingEdge:
     "Located at M G Road, Hyderabad, our workshop is equipped to handle bulk manufacturing as well as bespoke site-specific fabrication. By maintaining strict control over material sourcing, cutting, bending, welding, and finishing, we eliminate middleman delays and ensure consistent quality across every linear foot of ducting and every ton of fabricated steel.",
   heroImageUrl: "/images/hero-duct-3.jpg",
-  introImageUrl: "/images/WhatsApp Image 2026-12-02 at 11.57.02 AM (1).jpeg",
+  introImageUrl: "/images/industrial-insulated-ducting.jpg",
   workshopImageUrl: "/images/steel-welding.jpg"
 };
 
@@ -704,11 +686,11 @@ export const GALLERY_ITEMS = [
   },
   {
     id: "insulated-ducting-ss-hoods",
-    title: "Thermal-Insulated Ducting & SS Exhaust Hoods",
+    title: "High-Bay GI Elbows & Foil-Insulated Ducting",
     category: "Ducting Fabrication",
-    caption: "Foil-clad insulated rectangular supply ducting on channel trapeze supports alongside SS hoods.",
-    imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.57.02 AM (1).jpeg",
-    alt: "Thermal-insulated foil-clad HVAC ducting and stainless steel exhaust hoods"
+    caption: "Large-span galvanized iron elbows and foil-insulated rectangular ducting suspended under a steel truss roof.",
+    imageUrl: "/images/industrial-insulated-ducting.jpg",
+    alt: "High-bay galvanized iron elbows and foil-insulated rectangular HVAC ducting under steel truss roof"
   },
   {
     id: "suspended-exterior-ductwork",
@@ -799,7 +781,8 @@ export const PRODUCTS_SOLUTIONS_DATA = {
     subtitle:
       "High-performance air distribution, handling, and climate control systems manufactured in Hyderabad to meet SMACNA and international industrial standards.",
     primaryCta: "Request a Technical Quote",
-    secondaryCta: "Download Product Brochure"
+    secondaryCta: "Download Product Brochure",
+    brochureUrl: "/brochures/AKT-Air-Management-Systems-Product-Brochure.pdf"
   },
   intro: {
     eyebrow: "AIRFLOW EFFICIENCY & DURABILITY",
@@ -861,7 +844,7 @@ export const PRODUCTS_SOLUTIONS_DATA = {
       applications: "Chilled water pipelines, conditioned supply air ducts, and mechanical plant rooms.",
       ctaLabel: "Check Insulation Specs",
       to: "/services/nitrile-rubber-foam-acoustic-insulation",
-      imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.57.02 AM (1).jpeg"
+      imageUrl: "/images/industrial-insulated-ducting.jpg"
     },
     {
       id: "evaporative-coolers-blowers",
