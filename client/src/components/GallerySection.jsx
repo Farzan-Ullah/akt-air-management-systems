@@ -54,7 +54,7 @@ export function GallerySection() {
           </div>
           <p>
             Explore real sheet-metal ducting, AHU installations, exhaust blowers, and structural steelwork from our
-            Patancheru workshop and project sites.
+            Hyderabad workshop and project sites.
           </p>
         </div>
 

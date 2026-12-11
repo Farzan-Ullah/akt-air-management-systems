@@ -139,7 +139,7 @@ export function SeoHead({
           : {}),
         address: {
           "@type": "PostalAddress",
-          streetAddress: "Building No./Flat No. 6-79/2, M G Road, Patancheru",
+          streetAddress: "Building No./Flat No. 6-79/2, M G Road",
           addressLocality: "Hyderabad",
           addressRegion: "Telangana",
           postalCode: "502319",
@@ -160,7 +160,7 @@ export function SeoHead({
             closes: "18:30"
           }
         ],
-        areaServed: ["Patancheru", "Hyderabad", "Sangareddy", "Telangana", "South India"],
+        areaServed: ["Hyderabad", "Telangana", "South India"],
         parentOrganization: { "@id": orgId }
       },
       {

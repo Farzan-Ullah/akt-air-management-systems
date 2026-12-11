@@ -9,7 +9,7 @@ export function ContactPage() {
     <PublicLayout>
       <SeoHead
         title={`Contact Us | ${SITE_SETTINGS.companyName}`}
-        description="Contact AKT Air Management Systems Pvt. Ltd. at M G Road, Patancheru, Hyderabad for GI/SS HVAC ducting, MS/SS steel fabrication, AHU & Central AC AMC quotes."
+        description="Contact AKT Air Management Systems Pvt. Ltd. at M G Road, Hyderabad for GI/SS HVAC ducting, MS/SS steel fabrication, AHU & Central AC AMC quotes."
         canonicalPath="/contact"
         pageType="ContactPage"
         breadcrumbs={[
@@ -39,7 +39,7 @@ export function ContactPage() {
               {SITE_SETTINGS.shortName} <em>Pvt. Ltd.</em>
             </h2>
             <p>
-              Visit our Patancheru manufacturing facility or send your project specifications and drawings.
+              Visit our Hyderabad manufacturing facility or send your project specifications and drawings.
             </p>
             <div className="contact-points">
               <p>
@@ -100,7 +100,7 @@ export function ContactPage() {
                   className="text-link"
                   style={{ marginTop: 0 }}
                 >
-                  Open Patancheru Location in Google Maps <ExternalLink size={14} aria-hidden="true" />
+                  Open Hyderabad Location in Google Maps <ExternalLink size={14} aria-hidden="true" />
                 </a>
               </p>
             </div>

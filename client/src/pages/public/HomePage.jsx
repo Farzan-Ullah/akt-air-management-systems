@@ -57,7 +57,7 @@ export function HomePage() {
       <SeoHead
         canonicalPath="/"
         faqSchema={FAQS}
-        imageAlt="Precision GI HVAC spiral ductwork fabricated by AKT Air Management Systems in Patancheru, Hyderabad"
+        imageAlt="Precision GI HVAC spiral ductwork fabricated by AKT Air Management Systems in Hyderabad"
       />
 
       {/* Centered Faded Hero Slideshow matching msairsystems.com */}
@@ -138,14 +138,14 @@ export function HomePage() {
         <div className="intro-image">
           <img
             src={SITE_SETTINGS.aboutImageUrl}
-            alt="Commercial Air Handling Units and HVAC ducting manufactured in Patancheru, Hyderabad"
+            alt="Commercial Air Handling Units and HVAC ducting manufactured in Hyderabad"
             loading="lazy"
             decoding="async"
           />
           <div className="image-label">
             <Factory size={22} aria-hidden="true" />
             <span>
-
+              Hyderabad Hub
               <br />
               M G Road, Hyderabad
             </span>
@@ -397,7 +397,7 @@ export function HomePage() {
             <h2>
               Technical <em>questions</em>
             </h2>
-            <p>Have a CAD drawing, BOQ, or custom steel specification? Reach out to our Patancheru engineering team.</p>
+            <p>Have a CAD drawing, BOQ, or custom steel specification? Reach out to our Hyderabad engineering team.</p>
             <a href="#quote" className="text-link">
               Submit a Quick Inquiry <ArrowRight size={16} aria-hidden="true" />
             </a>

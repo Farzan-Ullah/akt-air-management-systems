@@ -9,9 +9,9 @@ export function AboutPage() {
     <PublicLayout>
       <SeoHead
         title={`About Us | ${SITE_SETTINGS.companyName}`}
-        description="Learn about AKT Air Management Systems Pvt. Ltd. in Patancheru, Hyderabad — in-house HVAC ducting fabrication and MS/SS structural steel manufacturing."
+        description="Learn about AKT Air Management Systems Pvt. Ltd. in Hyderabad — in-house HVAC ducting fabrication and MS/SS structural steel manufacturing."
         image={ABOUT_DATA.heroImageUrl}
-        imageAlt="AKT Air Management Systems HVAC ducting and steel fabrication workshop in Patancheru, Hyderabad"
+        imageAlt="AKT Air Management Systems HVAC ducting and steel fabrication workshop in Hyderabad"
         canonicalPath="/about"
         pageType="AboutPage"
         breadcrumbs={[
@@ -39,14 +39,14 @@ export function AboutPage() {
         <div className="intro-image">
           <img
             src={ABOUT_DATA.introImageUrl}
-            alt="HVAC ductwork fabrication by AKT Air Management Systems in Patancheru, Hyderabad"
+            alt="HVAC ductwork fabrication by AKT Air Management Systems in Hyderabad"
             loading="lazy"
             decoding="async"
           />
           <div className="image-label">
             <Factory size={22} aria-hidden="true" />
             <span>
-              Patancheru Hub
+              Hyderabad Hub
               <br />
               M G Road Workshop
             </span>
@@ -100,7 +100,7 @@ export function AboutPage() {
         <div className="intro-image">
           <img
             src={ABOUT_DATA.workshopImageUrl}
-            alt="Patancheru workshop steel fabrication and TIG/MIG welding capabilities"
+            alt="Hyderabad workshop steel fabrication and TIG/MIG welding capabilities"
             loading="lazy"
             decoding="async"
           />

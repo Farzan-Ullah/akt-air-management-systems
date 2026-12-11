@@ -242,8 +242,8 @@ export function ServiceDetailPage() {
     <PublicLayout>
       <SeoHead
         title={`${service.title} | ${SITE_SETTINGS.companyName}`}
-        description={`${service.title} in Patancheru, Hyderabad — ${service.shortDescription}`}
-        keywords={`${service.title} Hyderabad, ${service.category} Patancheru, ${SITE_SETTINGS.seo.defaultKeywords}`}
+        description={`${service.title} in Hyderabad — ${service.shortDescription}`}
+        keywords={`${service.title} Hyderabad, ${service.category} Telangana, ${SITE_SETTINGS.seo.defaultKeywords}`}
         image={service.imageUrl}
         imageAlt={`${service.title} by AKT Air Management Systems in Hyderabad`}
         canonicalPath={`/services/${service.slug}`}
@@ -277,7 +277,7 @@ export function ServiceDetailPage() {
         <div className="detail-grid">
           <div>
             <div className="detail-hero-img">
-              <img src={service.imageUrl} alt={`${service.title} — ${service.category} fabricated in Patancheru, Hyderabad`} decoding="async" />
+              <img src={service.imageUrl} alt={`${service.title} — ${service.category} fabricated in Hyderabad`} decoding="async" />
             </div>
             {service.specifications && (
               <div className="spec-chip-bar">{service.specifications}</div>

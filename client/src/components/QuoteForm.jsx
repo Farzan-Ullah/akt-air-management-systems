@@ -103,7 +103,7 @@ export function QuoteForm({ defaultService = "" }) {
           Project Location &amp; Approximate Quantity
           <input
             name="locationQty"
-            placeholder="e.g., Patancheru · 5,000 sq.ft GI ducting / 200 mtr SS railing"
+            placeholder="e.g., Hyderabad · 5,000 sq.ft GI ducting / 200 mtr SS railing"
           />
         </label>
         <label>

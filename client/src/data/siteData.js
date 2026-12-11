@@ -2,32 +2,32 @@ export const SITE_SETTINGS = {
   companyName: "AKT Air Management Systems Private Limited",
   shortName: "AKT AIR MANAGEMENT SYSTEMS",
   tagline:
-    "Engineering high-performance HVAC air distribution systems and heavy-duty architectural & industrial steel structures—built to international standards from our Patancheru manufacturing hub.",
+    "Engineering high-performance HVAC air distribution systems and heavy-duty architectural & industrial steel structures—built to international standards from our Hyderabad manufacturing hub.",
   description:
-    "AKT Air Management Systems Pvt. Ltd. is a premier engineering and manufacturing partner based in Patancheru, Hyderabad. While we deliver end-to-end HVAC air management solutions, our core strength lies in precision sheet metal ducting fabrication and custom steel fabrication works. From high-velocity industrial ductwork to heavy-duty MS/SS handrails, staircases, and equipment supports, we combine modern machinery with skilled craftsmanship to deliver durable, safe, and cost-effective installations.",
+    "AKT Air Management Systems Pvt. Ltd. is a premier engineering and manufacturing partner based in Hyderabad. While we deliver end-to-end HVAC air management solutions, our core strength lies in precision sheet metal ducting fabrication and custom steel fabrication works. From high-velocity industrial ductwork to heavy-duty MS/SS handrails, staircases, and equipment supports, we combine modern machinery with skilled craftsmanship to deliver durable, safe, and cost-effective installations.",
   phone: "+91 7660001293",
   phones: ["+91 7660001293", "+91 7660001294", "+91 7660001295"],
   email: "info@aktams.com",
   whatsapp: "",
   website: "www.aktams.com",
   address:
-    "Building No./Flat No. 6-79/2, M G Road, Patancheru, Sangareddy District, Hyderabad, Telangana – 502319, India",
+    "Building No./Flat No. 6-79/2, M G Road, Hyderabad, Telangana – 502319, India",
   mapsUrl:
-    "https://www.google.com/maps/search/?api=1&query=M+G+Road+Patancheru+Hyderabad+Telangana+502319",
+    "https://www.google.com/maps/search/?api=1&query=M+G+Road+Hyderabad+Telangana+502319",
   businessHours: "Monday – Saturday | 9:30 AM – 6:30 PM",
   heroImageUrl: "/images/hero-duct-1.jpg",
   aboutImageUrl: "/images/hero-duct-3.jpg",
   footerTagline: "PRECISION DUCTING & STEEL FABRICATION",
   footerDescription:
-    "Headquartered in Patancheru, Hyderabad, delivering precision sheet metal HVAC ducting, custom MS/SS steel fabrication, AHUs, air distribution terminals, and Central AC AMC across Telangana.",
+    "Headquartered in Hyderabad, delivering precision sheet metal HVAC ducting, custom MS/SS steel fabrication, AHUs, air distribution terminals, and Central AC AMC across Telangana.",
   seo: {
     canonicalBaseUrl: "https://www.aktams.com",
     defaultTitle:
       "AKT Air Management Systems | HVAC Ducting & Steel Fabrication Hyderabad",
     defaultDescription:
-      "Precision HVAC ducting (GI, SS 304/316, Aluminum), MS/SS handrails, industrial steel platforms, AHUs, diffusers & Central AC AMC in Patancheru, Hyderabad.",
+      "Precision HVAC ducting (GI, SS 304/316, Aluminum), MS/SS handrails, industrial steel platforms, AHUs, diffusers & Central AC AMC in Hyderabad.",
     defaultKeywords:
-      "HVAC ducting fabrication Hyderabad, GI ducting Patancheru, stainless steel ducting cleanroom, MS SS handrails Hyderabad, industrial steel fabrication Hyderabad, Air Handling Units Hyderabad, aluminum air diffusers grilles Hyderabad, Central AC AMC Hyderabad",
+      "HVAC ducting fabrication Hyderabad, GI ducting Telangana, stainless steel ducting cleanroom, MS SS handrails Hyderabad, industrial steel fabrication Hyderabad, Air Handling Units Hyderabad, aluminum air diffusers grilles Hyderabad, Central AC AMC Hyderabad",
     ogImageUrl: "/images/hero-duct-1.jpg"
   }
 };
@@ -56,7 +56,7 @@ export const HERO_SLIDES = [
   {
     src: "/images/hero-duct-1.jpg",
     alt: "Parallel galvanized spiral HVAC air ducts and ceiling distribution network",
-    eyebrow: "PATANCHERU MANUFACTURING HUB",
+    eyebrow: "HYDERABAD MANUFACTURING HUB",
     title: "Precision Ducting & Custom Steel Fabrication in Hyderabad"
   },
   {
@@ -88,7 +88,7 @@ export const HERO_SLIDES = [
 export const CORE_VALUE_STRIP = [
   {
     title: "In-House Manufacturing",
-    description: "Dedicated fabrication facility in Patancheru, Hyderabad."
+    description: "Dedicated fabrication facility in Hyderabad."
   },
   {
     title: "Dual Expertise",
@@ -147,7 +147,7 @@ export const WHY_CHOOSE_AKT = [
   {
     title: "Timely Delivery & Installation",
     description:
-      "Streamlined Patancheru workshop operations guarantee adherence to tight project schedules."
+      "Streamlined Hyderabad workshop operations guarantee adherence to tight project schedules."
   },
   {
     title: "Dedicated After-Sales & AMC",
@@ -167,7 +167,7 @@ export const SERVICES = [
     shortDescription:
       "Fabricated using high-grade galvanized steel sheets (18G to 26G) with precision Pittsburgh/snap-lock seams and TDF/angle flanges.",
     fullDescription:
-      "Manufactured at our Patancheru facility using high-grade galvanized steel sheets (18G to 26G) with precision Pittsburgh and snap-lock seams, TDF flanges, and angle-iron stiffeners for commercial and industrial HVAC systems.",
+      "Manufactured at our Hyderabad facility using high-grade galvanized steel sheets (18G to 26G) with precision Pittsburgh and snap-lock seams, TDF flanges, and angle-iron stiffeners for commercial and industrial HVAC systems.",
     specifications: "18G to 26G GI sheets · Pittsburgh / snap-lock seams · TDF & angle flanges",
     imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.57.03 AM.jpeg",
     features: [
@@ -492,11 +492,11 @@ export const SERVICES = [
 
 export const PROJECTS = [
   {
-    slug: "patancheru-pharma-ss-cleanroom-ducting",
+    slug: "hyderabad-pharma-ss-cleanroom-ducting",
     title: "Pharmaceutical Cleanroom SS Ducting & AHU Integration",
     category: "HVAC Ducting & Cleanrooms",
     clientName: "Pharmaceutical & Biotech Facility",
-    location: "Patancheru & Pashamylaram Industrial Area, Hyderabad",
+    location: "Hyderabad & Pashamylaram Industrial Area, Telangana",
     completionDate: "2025",
     description:
       "SS 304 cleanroom ductwork, HEPA terminal plenums, acoustic lining, and SS safety railings engineered for sterile production zones.",
@@ -514,7 +514,7 @@ export const PROJECTS = [
     description:
       "Heavy-gauge GI exhaust duct runs, structural pipe racks, MS catwalk maintenance platforms, and caged access ladders.",
     fullDescription:
-      "Delivered integrated sheet-metal exhaust ducting alongside heavy structural MS maintenance platforms, anti-slip grating walkways, safety handrails, and equipment support skids—manufactured in-house at M G Road, Patancheru.",
+      "Delivered integrated sheet-metal exhaust ducting alongside heavy structural MS maintenance platforms, anti-slip grating walkways, safety handrails, and equipment support skids—manufactured in-house at M G Road, Hyderabad.",
     imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.56.56 AM.jpeg"
   },
   {
@@ -579,7 +579,7 @@ export const FAQS = [
   {
     question: "Do you manufacture both HVAC ducting and steel fabrication works in-house?",
     answer:
-      "Yes. From our manufacturing workshop at M G Road, Patancheru, Hyderabad, we fabricate GI, SS, and Aluminum HVAC ducting as well as custom MS/SS handrails, industrial platforms, staircases, caged ladders, and MEP structural supports."
+      "Yes. From our manufacturing workshop at M G Road, Hyderabad, we fabricate GI, SS, and Aluminum HVAC ducting as well as custom MS/SS handrails, industrial platforms, staircases, caged ladders, and MEP structural supports."
   },
   {
     question: "Can you fabricate directly from our CAD drawings or BOQ?",
@@ -600,18 +600,18 @@ export const FAQS = [
 
 export const ABOUT_DATA = {
   eyebrow: "ABOUT AKT AIR MANAGEMENT SYSTEMS PVT. LTD.",
-  title: "Precision Ducting & Custom Steel Fabrication Hub in Patancheru",
+  title: "Precision Ducting & Custom Steel Fabrication Hub in Hyderabad",
   subtitle:
     "Founded on a commitment to structural integrity, aerodynamic efficiency, and engineering excellence.",
   whoWeAre:
-    "Headquartered in the industrial hub of Patancheru, Hyderabad, AKT Air Management Systems Pvt. Ltd. specializes in precision fabrication and HVAC engineering. Founded on a commitment to structural integrity, aerodynamic efficiency, and engineering excellence, we serve commercial complexes, pharmaceutical facilities, hospitals, laboratories, warehouses, and manufacturing plants across Telangana and beyond.",
+    "Headquartered in the industrial hub of Hyderabad, AKT Air Management Systems Pvt. Ltd. specializes in precision fabrication and HVAC engineering. Founded on a commitment to structural integrity, aerodynamic efficiency, and engineering excellence, we serve commercial complexes, pharmaceutical facilities, hospitals, laboratories, warehouses, and manufacturing plants across Telangana and beyond.",
   mission:
     "To deliver safe, energy-efficient, and structurally sound ducting and steel fabrication solutions through precision engineering, superior raw materials, and customer-centric execution.",
   vision:
     "To be the most trusted name in South India for integrated HVAC ducting and custom industrial steel fabrication.",
-  manufacturingEdgeTitle: "Our Manufacturing Edge — M G Road, Patancheru",
+  manufacturingEdgeTitle: "Our Manufacturing Edge — M G Road, Hyderabad",
   manufacturingEdge:
-    "Located at M G Road, Patancheru, our workshop is equipped to handle bulk manufacturing as well as bespoke site-specific fabrication. By maintaining strict control over material sourcing, cutting, bending, welding, and finishing, we eliminate middleman delays and ensure consistent quality across every linear foot of ducting and every ton of fabricated steel.",
+    "Located at M G Road, Hyderabad, our workshop is equipped to handle bulk manufacturing as well as bespoke site-specific fabrication. By maintaining strict control over material sourcing, cutting, bending, welding, and finishing, we eliminate middleman delays and ensure consistent quality across every linear foot of ducting and every ton of fabricated steel.",
   heroImageUrl: "/images/hero-duct-3.jpg",
   introImageUrl: "/images/WhatsApp Image 2026-12-02 at 11.57.02 AM (1).jpeg",
   workshopImageUrl: "/images/steel-welding.jpg"
@@ -622,9 +622,9 @@ export const GALLERY_ITEMS = [
     id: "workshop-flanged-gi-ducting",
     title: "Workshop-Fabricated Rectangular GI Ducts",
     category: "Ducting Fabrication",
-    caption: "Precision flanged galvanized iron ductwork fabricated in-house at our Patancheru workshop.",
+    caption: "Precision flanged galvanized iron ductwork fabricated in-house at our Hyderabad workshop.",
     imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.57.03 AM.jpeg",
-    alt: "Stacked rectangular flanged GI ducts fabricated at AKT Patancheru workshop"
+    alt: "Stacked rectangular flanged GI ducts fabricated at AKT Hyderabad workshop"
   },
   {
     id: "insulated-ducting-ss-hoods",
