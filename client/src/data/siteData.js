@@ -8,7 +8,9 @@ export const SITE_SETTINGS = {
   phone: "+91 7660001293",
   phones: ["+91 7660001293", "+91 7660001294", "+91 7660001295"],
   email: "info@aktams.com",
-  whatsapp: "",
+  whatsapp: "917660001293",
+  whatsappMessage:
+    "Hello AKT Air Management Systems, I would like to inquire about your HVAC ducting and air management products.",
   website: "www.aktams.com",
   address:
     "M.G. Road, Patancheru, Hyderabad, Sangareddy District, Telangana – 502319, India",
