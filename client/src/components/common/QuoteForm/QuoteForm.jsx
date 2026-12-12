@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { ArrowRight, CheckCircle2, Mail, Paperclip } from "lucide-react";
-import { SITE_SETTINGS } from "../data/siteData";
+import { SITE_SETTINGS } from "../../../data/siteData";
+import styles from "./QuoteForm.module.css";
 
 const INQUIRY_SERVICE_OPTIONS = [
   "HVAC Ducting Fabrication",
@@ -51,14 +52,14 @@ export function QuoteForm({ defaultService = "" }) {
     )}&body=${encodeURIComponent(bodyText)}`;
 
     return (
-      <div className="success" role="status" aria-live="polite">
+      <div className={styles.success} role="status" aria-live="polite">
         <CheckCircle2 size={32} aria-hidden="true" />
         <h3>Inquiry Summary Ready — {submitted.name}</h3>
         <p>
           Click below to send your specifications (and attach your CAD/BOQ file if applicable) directly to{" "}
           <strong>{SITE_SETTINGS.email}</strong>.
         </p>
-        <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
+        <div className={styles.successActions}>
           <a className="btn" href={mailHref}>
             <Mail size={16} aria-hidden="true" /> Send via Email ({SITE_SETTINGS.email})
           </a>
@@ -71,8 +72,8 @@ export function QuoteForm({ defaultService = "" }) {
   }
 
   return (
-    <form className="quote-form" onSubmit={submit} aria-label="Request a technical quote">
-      <div className="form-grid">
+    <form className={styles.quoteForm} onSubmit={submit} aria-label="Request a technical quote">
+      <div className={styles.formGrid}>
         <label>
           Full Name / Company Name *
           <input name="name" required autoComplete="organization" placeholder="Your name or company" />
@@ -98,7 +99,7 @@ export function QuoteForm({ defaultService = "" }) {
         </label>
       </div>
 
-      <div className="form-grid">
+      <div className={styles.formGrid}>
         <label>
           Project Location &amp; Approximate Quantity
           <input
@@ -108,11 +109,11 @@ export function QuoteForm({ defaultService = "" }) {
         </label>
         <label>
           BOQ / CAD Drawing Reference (optional)
-          <div className="file-input-wrap">
+          <div className={styles.fileInputWrap}>
             <Paperclip size={15} aria-hidden="true" />
             <input type="file" accept=".pdf,.dwg,.dxf,.xls,.xlsx,.doc,.docx,image/*" onChange={onBoqChange} />
           </div>
-          {boqFileName && <small className="file-selected-name">Selected: {boqFileName}</small>}
+          {boqFileName && <small className={styles.fileSelectedName}>Selected: {boqFileName}</small>}
         </label>
       </div>
 
@@ -125,12 +126,12 @@ export function QuoteForm({ defaultService = "" }) {
         />
       </label>
 
-      {error && <p className="error" role="alert">{error}</p>}
+      {error && <p className={styles.error} role="alert">{error}</p>}
 
       <button className="btn" type="submit">
         Request Technical Estimate <ArrowRight size={17} aria-hidden="true" />
       </button>
-      <p className="fineprint">
+      <p className={styles.fineprint}>
         Or email your BOQ / CAD drawings directly to {SITE_SETTINGS.email}.
       </p>
     </form>

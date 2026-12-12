@@ -1,4 +1,5 @@
 import { Component } from "react";
+import styles from "./ErrorBoundary.module.css";
 
 export class ErrorBoundary extends Component {
   state = { hasError: false, message: "" };
@@ -14,12 +15,12 @@ export class ErrorBoundary extends Component {
   render() {
     if (this.state.hasError) {
       return (
-        <div className="login-screen">
-          <div className="login-card">
+        <div className={styles.loginScreen}>
+          <div className={styles.loginCard}>
             <div className="eyebrow dark">APPLICATION NOTICE</div>
             <h1>Something went wrong</h1>
             <p>{this.state.message}</p>
-            <button className="btn full" onClick={() => window.location.reload()}>
+            <button className={`btn ${styles.full}`} onClick={() => window.location.reload()}>
               Reload page
             </button>
           </div>

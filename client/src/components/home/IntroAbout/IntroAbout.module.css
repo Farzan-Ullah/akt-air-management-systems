@@ -1,0 +1,92 @@
+.intro {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.introImage {
+  height: 410px;
+  position: relative;
+}
+
+.introImage > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 3px;
+  box-shadow: 0 16px 35px rgba(0, 0, 0, .12);
+}
+
+.imageLabel {
+  position: absolute;
+  bottom: 22px;
+  right: -18px;
+  background: var(--brand-primary);
+  color: white;
+  padding: 16px 20px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 1.45;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, .2);
+}
+
+.introCopy h2 {
+  font: 900 clamp(28px, 3.6vw, 40px)/1.2 'Roboto', sans-serif;
+  letter-spacing: -.02em;
+  margin: 14px 0;
+}
+
+.introCopy p {
+  color: var(--text-muted);
+  line-height: 1.8;
+  font-size: 13.5px;
+  margin-bottom: 14px;
+}
+
+.inlineLinksRow {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 18px;
+}
+
+@media (max-width: 900px) {
+  .intro {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}
+
+@media (max-width: 760px) {
+  .intro {
+    gap: 28px;
+  }
+
+  .introImage {
+    height: 260px;
+    margin-right: 0;
+  }
+
+  .imageLabel {
+    right: 12px;
+    bottom: 12px;
+    padding: 11px 14px;
+    font-size: 11px;
+    border-radius: 3px;
+  }
+
+  .introCopy h2 {
+    font-size: clamp(24px, 6vw, 32px);
+  }
+}
+
+@media (max-width: 480px) {
+  .inlineLinksRow {
+    gap: 14px;
+  }
+}

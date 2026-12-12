@@ -1,0 +1,63 @@
+.quoteLayout {
+  display: grid;
+  grid-template-columns: .85fr 1.15fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.quoteLayout h2 {
+  font: 900 clamp(28px, 3.6vw, 40px)/1.2 'Roboto', sans-serif;
+  letter-spacing: -.02em;
+  margin: 14px 0;
+}
+
+.quoteLayout p {
+  color: var(--text-muted);
+  line-height: 1.8;
+  font-size: 13.5px;
+  margin-bottom: 14px;
+}
+
+.contactPoints {
+  margin-top: 24px;
+}
+
+.contactPoints p {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 14px;
+  font-size: 13px;
+  color: #343a40;
+  line-height: 1.6;
+}
+
+.contactPoints svg {
+  width: 17px;
+  color: var(--brand-primary);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+@media (max-width: 900px) {
+  .quoteLayout {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}
+
+@media (max-width: 760px) {
+  .quoteLayout {
+    gap: 28px;
+  }
+
+  .quoteLayout h2 {
+    font-size: clamp(24px, 6vw, 32px);
+  }
+}
+
+@media (max-width: 480px) {
+  .contactPoints {
+    overflow-wrap: anywhere;
+  }
+}

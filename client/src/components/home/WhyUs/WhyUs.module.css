@@ -1,0 +1,85 @@
+.darkband {
+  background: var(--brand-secondary);
+  color: white;
+  padding: 78px 0;
+  border-top: 4px solid var(--brand-primary);
+}
+
+.darkbandInner {
+  display: grid;
+  grid-template-columns: .95fr 1.15fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.darkband h2 {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 900;
+  line-height: 1.14;
+  letter-spacing: -.02em;
+  margin: 18px 0;
+  font-size: 38px;
+}
+
+.darkband h2 em {
+  font-style: normal;
+  color: #5ad2f4;
+}
+
+.leadCopy {
+  color: #d5d9df;
+  line-height: 1.8;
+  margin-top: 14px;
+  font-size: 14px;
+}
+
+.steps > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, .15);
+  padding: 14px 0;
+  font-size: 13.5px;
+}
+
+.steps b {
+  color: var(--brand-accent);
+  font: 700 13px 'Roboto', sans-serif;
+}
+
+.stepTitle {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.stepDesc {
+  font-size: 12px;
+  color: #cfd5dc;
+}
+
+@media (max-width: 900px) {
+  .darkbandInner {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}
+
+@media (max-width: 760px) {
+  .darkband {
+    padding: 52px 0;
+  }
+
+  .darkband h2 {
+    font-size: clamp(25px, 6.2vw, 32px);
+  }
+
+  .darkbandInner {
+    gap: 28px;
+  }
+
+  .steps > div {
+    gap: 14px;
+    padding: 12px 0;
+    font-size: 13px;
+  }
+}

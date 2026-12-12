@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { SITE_SETTINGS } from "../data/siteData";
+import { SITE_SETTINGS } from "../../../data/siteData";
 
 function toAbsoluteUrl(baseUrl, pathOrUrl) {
   if (!pathOrUrl) return "";

@@ -1,0 +1,18 @@
+.loginScreen {
+  min-height: 100vh;
+  background: #f2f6f8;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.loginCard {
+  width: min(420px, 100%);
+  background: #fff;
+  padding: 40px;
+  box-shadow: 0 20px 60px #10243a15;
+}
+
+.full {
+  width: 100%;
+}

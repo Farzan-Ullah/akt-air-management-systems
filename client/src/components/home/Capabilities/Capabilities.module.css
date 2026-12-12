@@ -1,0 +1,90 @@
+.angledTop {
+  clip-path: polygon(0 24px, 100% 0, 100% 100%, 0 100%);
+  padding-top: 104px;
+  margin-top: -24px;
+}
+
+.capGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.capCard {
+  background: #fff;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, .07);
+  border-bottom: 3px solid var(--brand-primary);
+  transition: transform .25s, box-shadow .25s;
+  display: flex;
+  flex-direction: column;
+}
+
+.capCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 42px rgba(0, 0, 0, .12);
+}
+
+.capCardImg {
+  position: relative;
+  height: 210px;
+  overflow: hidden;
+}
+
+.capCardImg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .4s;
+}
+
+.capCard:hover .capCardImg img {
+  transform: scale(1.05);
+}
+
+.capCardBody {
+  padding: 24px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.capCardBody h3 {
+  font: 900 18px 'Roboto', sans-serif;
+  color: var(--brand-secondary);
+  margin: 0 0 10px;
+}
+
+.capCardBody p {
+  font-size: 12.5px;
+  color: var(--text-muted);
+  line-height: 1.7;
+  flex: 1;
+}
+
+.capReadmore {
+  font: 700 11.5px 'Roboto', sans-serif;
+  letter-spacing: .08em;
+  color: var(--brand-primary);
+  margin-top: 16px;
+  display: inline-block;
+}
+
+@media (max-width: 900px) {
+  .capGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 760px) {
+  .angledTop {
+    clip-path: none;
+    padding-top: 52px;
+    margin-top: 0;
+  }
+
+  .capGrid {
+    grid-template-columns: 1fr;
+  }
+}

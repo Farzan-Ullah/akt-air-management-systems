@@ -1,8 +1,10 @@
 import { useEffect, useState } from "react";
 import { ChevronLeft, ChevronRight, Expand, X } from "lucide-react";
-import { GALLERY_ITEMS } from "../data/siteData";
+import { GALLERY_ITEMS } from "../../../data/siteData";
+import styles from "./Gallery.module.css";
 
-export function GallerySection() {
+/** Interactive workshop and installation photo gallery with category filtering and lightbox. */
+export function Gallery() {
   const [activeCategory, setActiveCategory] = useState("All");
   const [lightboxIndex, setLightboxIndex] = useState(null);
 
@@ -19,9 +21,13 @@ export function GallerySection() {
       if (e.key === "Escape") {
         setLightboxIndex(null);
       } else if (e.key === "ArrowLeft") {
-        setLightboxIndex((prev) => (prev === null ? null : (prev - 1 + filteredItems.length) % filteredItems.length));
+        setLightboxIndex((prev) =>
+          prev === null ? null : (prev - 1 + filteredItems.length) % filteredItems.length
+        );
       } else if (e.key === "ArrowRight") {
-        setLightboxIndex((prev) => (prev === null ? null : (prev + 1) % filteredItems.length));
+        setLightboxIndex((prev) =>
+          prev === null ? null : (prev + 1) % filteredItems.length
+        );
       }
     };
 
@@ -72,27 +78,22 @@ export function GallerySection() {
           ))}
         </div>
 
-        <div className="gallery-grid">
+        <div className={styles.galleryGrid}>
           {filteredItems.map((item, idx) => (
-            <figure className="gallery-card" key={item.id}>
+            <figure className={styles.galleryCard} key={item.id}>
               <button
                 type="button"
-                className="gallery-thumb-btn"
+                className={styles.galleryThumbBtn}
                 onClick={() => setLightboxIndex(idx)}
                 aria-label={`View larger photo: ${item.title}`}
               >
-                <img
-                  src={item.imageUrl}
-                  alt={item.alt}
-                  loading="lazy"
-                  decoding="async"
-                />
-                <span className="gallery-zoom-badge" aria-hidden="true">
+                <img src={item.imageUrl} alt={item.alt} loading="lazy" decoding="async" />
+                <span className={styles.galleryZoomBadge} aria-hidden="true">
                   <Expand size={15} />
                 </span>
               </button>
-              <figcaption className="gallery-caption">
-                <span className="gallery-cat">{item.category}</span>
+              <figcaption className={styles.galleryCaption}>
+                <span className={styles.galleryCat}>{item.category}</span>
                 <h3>{item.title}</h3>
                 <p>{item.caption}</p>
               </figcaption>
@@ -103,26 +104,26 @@ export function GallerySection() {
 
       {activeItem && (
         <div
-          className="gallery-lightbox"
+          className={styles.galleryLightbox}
           role="dialog"
           aria-modal="true"
           aria-label={activeItem.title}
           onClick={() => setLightboxIndex(null)}
         >
-          <div className="gallery-lightbox-dialog" onClick={(e) => e.stopPropagation()}>
+          <div className={styles.galleryLightboxDialog} onClick={(e) => e.stopPropagation()}>
             <button
               type="button"
-              className="gallery-lightbox-close"
+              className={styles.galleryLightboxClose}
               onClick={() => setLightboxIndex(null)}
               aria-label="Close gallery preview"
             >
               <X size={20} aria-hidden="true" />
             </button>
 
-            <div className="gallery-lightbox-media">
+            <div className={styles.galleryLightboxMedia}>
               <button
                 type="button"
-                className="gallery-lightbox-nav gallery-lightbox-prev"
+                className={`${styles.galleryLightboxNav} ${styles.galleryLightboxPrev}`}
                 onClick={() =>
                   setLightboxIndex((lightboxIndex - 1 + filteredItems.length) % filteredItems.length)
                 }
@@ -135,7 +136,7 @@ export function GallerySection() {
 
               <button
                 type="button"
-                className="gallery-lightbox-nav gallery-lightbox-next"
+                className={`${styles.galleryLightboxNav} ${styles.galleryLightboxNext}`}
                 onClick={() => setLightboxIndex((lightboxIndex + 1) % filteredItems.length)}
                 aria-label="Next image"
               >
@@ -143,13 +144,13 @@ export function GallerySection() {
               </button>
             </div>
 
-            <div className="gallery-lightbox-info">
+            <div className={styles.galleryLightboxInfo}>
               <div>
-                <span className="gallery-cat">{activeItem.category}</span>
+                <span className={styles.galleryCat}>{activeItem.category}</span>
                 <h3>{activeItem.title}</h3>
                 <p>{activeItem.caption}</p>
               </div>
-              <span className="gallery-lightbox-counter">
+              <span className={styles.galleryLightboxCounter}>
                 {lightboxIndex + 1} / {filteredItems.length}
               </span>
             </div>

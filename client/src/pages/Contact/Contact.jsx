@@ -1,8 +1,11 @@
 import { Phone, Mail, MapPin, Clock, Globe, ExternalLink } from "lucide-react";
-import { PublicLayout } from "../../components/PublicLayout";
-import { QuoteForm } from "../../components/QuoteForm";
-import { SeoHead } from "../../components/SeoHead";
+import { QuoteForm } from "../../components/common/QuoteForm/QuoteForm";
+import { SeoHead } from "../../components/common/SeoHead/SeoHead";
+import { ROUTES } from "../../constants/routes";
 import { SITE_SETTINGS } from "../../data/siteData";
+import { PublicLayout } from "../../layouts/PublicLayout/PublicLayout";
+import { toTelHref } from "../../utils/contact";
+import styles from "./Contact.module.css";
 
 export function ContactPage() {
   return (
@@ -10,11 +13,11 @@ export function ContactPage() {
       <SeoHead
         title={`Contact Us | ${SITE_SETTINGS.companyName}`}
         description="Contact AKT Air Management Systems Pvt. Ltd. at M G Road, Hyderabad for GI/SS HVAC ducting, MS/SS steel fabrication, AHU & Central AC AMC quotes."
-        canonicalPath="/contact"
+        canonicalPath={ROUTES.CONTACT}
         pageType="ContactPage"
         breadcrumbs={[
-          { name: "Home", url: "/" },
-          { name: "Contact Us", url: "/contact" }
+          { name: "Home", url: ROUTES.HOME },
+          { name: "Contact Us", url: ROUTES.CONTACT }
         ]}
       />
 
@@ -32,7 +35,7 @@ export function ContactPage() {
       </section>
 
       <section className="section section-soft">
-        <div className="wrap quote-layout">
+        <div className={`wrap ${styles.quoteLayout}`}>
           <div>
             <div className="eyebrow dark">HEAD OFFICE &amp; WORKSHOP</div>
             <h2>
@@ -41,7 +44,7 @@ export function ContactPage() {
             <p>
               Visit our Hyderabad manufacturing facility or send your project specifications and drawings.
             </p>
-            <div className="contact-points">
+            <div className={styles.contactPoints}>
               <p>
                 <MapPin aria-hidden="true" />
                 <span>
@@ -67,7 +70,7 @@ export function ContactPage() {
                     {SITE_SETTINGS.phones.map((num, idx) => (
                       <span key={num}>
                         <a
-                          href={`tel:${num.replace(/\s+/g, "")}`}
+                          href={toTelHref(num)}
                           className="text-link"
                           style={{ marginTop: 0 }}
                         >

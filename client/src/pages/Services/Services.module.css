@@ -1,0 +1,496 @@
+.bannerActions {
+  margin-top: 24px;
+  display: flex;
+  gap: 13px;
+  flex-wrap: wrap;
+}
+
+.productsIntroBand {
+  padding-top: 56px;
+  padding-bottom: 56px;
+  border-bottom: 1px solid #eceef1;
+}
+
+.productsIntroInner {
+  max-width: 860px;
+}
+
+.productsIntroInner h2 {
+  font: 900 clamp(24px, 3.6vw, 38px)/1.2 'Roboto', sans-serif;
+  letter-spacing: -.02em;
+  margin: 12px 0 14px;
+  color: var(--brand-secondary);
+}
+
+.productsIntroInner p {
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.85;
+  margin: 0;
+}
+
+.groupHeading {
+  font: 900 28px 'Roboto', sans-serif;
+  margin: 10px 0 8px;
+  color: var(--brand-secondary);
+}
+
+.groupSub {
+  font-size: 13px;
+  color: var(--text-muted);
+  max-width: 720px;
+  line-height: 1.7;
+  margin-bottom: 22px;
+}
+
+.showcaseGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.serviceCard {
+  background: white;
+  border: 1px solid #e5e8ec;
+  padding: 24px;
+  position: relative;
+  transition: .25s;
+  display: flex;
+  flex-direction: column;
+  border-radius: 3px;
+}
+
+.serviceCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, .09);
+  border-color: #d6dbe0;
+}
+
+.serviceCard h3 {
+  font: 700 16px/1.4 'Roboto', sans-serif;
+  margin: 18px 0 8px;
+  color: var(--brand-secondary);
+}
+
+.serviceCard p {
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.7;
+  flex: 1;
+}
+
+.serviceCard :global(.text-link) {
+  font-size: 12px;
+  margin-top: 14px;
+}
+
+.cardThumb {
+  height: 175px;
+  margin: -24px -24px 0;
+  overflow: hidden;
+}
+
+.cardThumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.productTagline {
+  font-weight: 700;
+  color: var(--brand-primary) !important;
+  font-size: 12.5px !important;
+  line-height: 1.5 !important;
+  margin-bottom: 8px;
+  flex: 0 !important;
+}
+
+.productApps {
+  font-size: 11.5px !important;
+  color: #343a40 !important;
+  background: var(--surface-soft);
+  border-left: 3px solid var(--brand-accent);
+  padding: 9px 11px;
+  margin: 12px 0 16px;
+  line-height: 1.55 !important;
+  flex: 0 !important;
+}
+
+.productCtaBtn {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+.specsTableWrap {
+  margin-top: 18px;
+  margin-bottom: 28px;
+  background: #fff;
+  border: 1px solid #e2e6eb;
+  border-radius: 3px;
+  overflow-x: auto;
+}
+
+.specsTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12.5px;
+}
+
+.specsTable th {
+  text-align: left;
+  padding: 12px 18px;
+  background: #f3f5f7;
+  border-bottom: 2px solid #dee2e6;
+  font-family: 'Roboto', sans-serif;
+  color: var(--brand-secondary);
+}
+
+.specsTable td {
+  padding: 13px 18px;
+  border-bottom: 1px solid #edf0f3;
+  color: #495057;
+  line-height: 1.6;
+  vertical-align: top;
+}
+
+.tableLink {
+  font-weight: 700;
+  color: var(--brand-primary);
+}
+
+.tableLink:hover {
+  text-decoration: underline;
+}
+
+.darkband {
+  background: var(--brand-secondary);
+  color: white;
+  padding: 78px 0;
+  border-top: 4px solid var(--brand-primary);
+}
+
+.darkband h2 {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 900;
+  line-height: 1.14;
+  letter-spacing: -.02em;
+  font-size: 38px;
+  margin: 18px 0;
+}
+
+.darkband h2 em {
+  font-style: normal;
+  color: #5ad2f4;
+}
+
+.advantagesGrid4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-top: 28px;
+}
+
+.advantageCard {
+  background: rgba(255, 255, 255, .04);
+  border: 1px solid rgba(255, 255, 255, .12);
+  border-top: 3px solid var(--brand-accent);
+  padding: 22px;
+  border-radius: 3px;
+}
+
+.advantageIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: 4px;
+  background: rgba(0, 161, 205, .14);
+  color: #5ad2f4;
+  display: grid;
+  place-items: center;
+  margin-bottom: 14px;
+}
+
+.advantageCard h3 {
+  font: 700 16px/1.35 'Roboto', sans-serif;
+  color: #fff;
+  margin: 0 0 8px;
+}
+
+.advantageCard p {
+  font-size: 12.5px;
+  color: #cfd5dc;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.industryStripGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.industryStripItem {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--surface-soft);
+  border: 1px solid #e5e8ec;
+  padding: 16px 18px;
+  border-radius: 3px;
+  font: 700 13.5px/1.35 'Roboto', sans-serif;
+  color: var(--brand-secondary);
+}
+
+.industryStripItem :global(.service-icon) {
+  flex-shrink: 0;
+}
+
+.contactStrip {
+  background: var(--brand-primary);
+  color: white;
+  padding: 48px 0;
+}
+
+.contactStrip span {
+  font-size: 10px;
+  letter-spacing: .18em;
+  font-weight: 700;
+  color: #f6cbe6;
+}
+
+.contactStrip h2 {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 900;
+  line-height: 1.14;
+  letter-spacing: -.02em;
+  font-size: 28px;
+  margin: 10px 0 0;
+}
+
+.productsCtaBanner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+}
+
+.productsCtaCopy {
+  max-width: 760px;
+}
+
+.productsCtaCopy > p {
+  color: #fce8f4;
+  font-size: 13.5px;
+  line-height: 1.7;
+  margin: 10px 0 14px;
+}
+
+.productsCtaMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  font-size: 12px;
+  color: #fff;
+}
+
+.productsCtaMeta > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  letter-spacing: normal;
+  font-weight: 500;
+  color: #fff;
+}
+
+.productsCtaMeta a:hover {
+  text-decoration: underline;
+}
+
+.quoteLayout {
+  display: grid;
+  grid-template-columns: .85fr 1.15fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.quoteLayout h2 {
+  font: 900 clamp(28px, 3.6vw, 40px)/1.2 'Roboto', sans-serif;
+  letter-spacing: -.02em;
+  margin: 14px 0;
+}
+
+.quoteLayout p {
+  color: var(--text-muted);
+  line-height: 1.8;
+  font-size: 13.5px;
+  margin-bottom: 14px;
+}
+
+.contactPoints {
+  margin-top: 24px;
+}
+
+.contactPoints p {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 14px;
+  font-size: 13px;
+  color: #343a40;
+  line-height: 1.6;
+}
+
+.contactPoints svg {
+  width: 17px;
+  color: var(--brand-primary);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+@media (max-width: 1024px) {
+  .advantagesGrid4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .industryStripGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .showcaseGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .quoteLayout {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}
+
+@media (max-width: 760px) {
+  .productsIntroBand {
+    padding-top: 42px;
+    padding-bottom: 42px;
+  }
+
+  .groupHeading {
+    font-size: clamp(22px, 5.5vw, 28px);
+  }
+
+  .showcaseGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .serviceCard {
+    padding: 18px;
+  }
+
+  .cardThumb {
+    margin: -18px -18px 0;
+    height: 180px;
+  }
+
+  .productCtaBtn {
+    width: 100%;
+    min-height: 42px;
+  }
+
+  .specsTable thead {
+    display: none;
+  }
+
+  .specsTable,
+  .specsTable tbody,
+  .specsTable tr,
+  .specsTable td {
+    display: block;
+    width: 100%;
+  }
+
+  .specsTable tr {
+    padding: 12px 16px;
+    border-bottom: 1px solid #edf0f3;
+  }
+
+  .specsTable tr:last-child {
+    border-bottom: 0;
+  }
+
+  .specsTable td {
+    padding: 0;
+    border: 0;
+  }
+
+  .specsTable td:first-child {
+    margin-bottom: 4px;
+  }
+
+  .darkband {
+    padding: 52px 0;
+  }
+
+  .darkband h2 {
+    font-size: clamp(25px, 6.2vw, 32px);
+  }
+
+  .contactStrip {
+    padding: 38px 0;
+  }
+
+  .contactStrip h2 {
+    font-size: 22px;
+  }
+
+  .productsCtaBanner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .productsCtaBanner .btn {
+    width: 100%;
+    min-height: 46px;
+  }
+
+  .productsCtaMeta {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .productsCtaMeta > span {
+    align-items: flex-start;
+    overflow-wrap: anywhere;
+  }
+
+  .quoteLayout {
+    gap: 28px;
+  }
+
+  .quoteLayout h2 {
+    font-size: clamp(24px, 6vw, 32px);
+  }
+}
+
+@media (max-width: 560px) {
+  .advantagesGrid4,
+  .industryStripGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .bannerActions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .bannerActions .btn {
+    width: 100%;
+    min-height: 46px;
+  }
+
+  .contactPoints {
+    overflow-wrap: anywhere;
+  }
+}

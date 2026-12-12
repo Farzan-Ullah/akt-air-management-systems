@@ -1,0 +1,154 @@
+.quoteForm {
+  background: white;
+  padding: 30px;
+  border: 1px solid #e2e6eb;
+  border-top: 3px solid var(--brand-primary);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, .06);
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.quoteForm label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #343a40;
+  margin-bottom: 14px;
+}
+
+.quoteForm input,
+.quoteForm textarea,
+.quoteForm select {
+  border: 1px solid #d5dbe1;
+  background: #fbfcfd;
+  padding: 11px 12px;
+  outline: none;
+  font-size: 12px;
+  color: var(--text-main);
+  border-radius: 2px;
+  width: 100%;
+}
+
+.quoteForm input:focus,
+.quoteForm textarea:focus,
+.quoteForm select:focus {
+  border-color: var(--brand-primary);
+}
+
+.quoteForm textarea {
+  resize: vertical;
+}
+
+.fileInputWrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px dashed #c8cfd6;
+  padding: 8px 10px;
+  background: #fbfcfd;
+}
+
+.fileInputWrap input {
+  border: 0;
+  padding: 0;
+  background: transparent;
+}
+
+.fileSelectedName {
+  color: var(--brand-primary);
+  font-size: 11px;
+}
+
+.fineprint {
+  font-size: 10px !important;
+  color: #868e96 !important;
+  margin-top: 10px;
+}
+
+.error {
+  color: #c43e3e;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.success {
+  background: #fff;
+  padding: 34px;
+  border: 1px solid #cbead8;
+  color: #246b45;
+}
+
+.success svg {
+  color: #2a9b62;
+}
+
+.success h3 {
+  font: 700 20px 'Roboto', sans-serif;
+  margin: 12px 0 8px;
+}
+
+.success p {
+  margin-bottom: 18px;
+  color: #3d634f;
+  font-size: 13px;
+}
+
+.successActions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 760px) {
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .quoteForm {
+    padding: 20px;
+  }
+
+  .quoteForm input,
+  .quoteForm textarea,
+  .quoteForm select {
+    font-size: 16px;
+    min-width: 0;
+  }
+
+  .fileInputWrap {
+    overflow: hidden;
+    min-width: 0;
+  }
+
+  .fileInputWrap input {
+    font-size: 13px;
+  }
+
+  .quoteForm .btn {
+    width: 100%;
+    min-height: 46px;
+  }
+}
+
+@media (max-width: 480px) {
+  .success {
+    padding: 20px;
+  }
+
+  .success .btn {
+    width: 100%;
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 359px) {
+  .quoteForm {
+    padding: 16px;
+  }
+}
