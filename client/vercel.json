@@ -1,5 +1,50 @@
 {
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    },
+    {
+      "source": "/images/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    },
+    {
+      "source": "/sitemap.xml",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=3600" }
+      ]
+    }
+  ],
   "rewrites": [
+    { "source": "/about", "destination": "/__seo/about.html" },
+    { "source": "/services", "destination": "/__seo/services.html" },
+    { "source": "/services/gi-galvanized-iron-ducting", "destination": "/__seo/services/gi-galvanized-iron-ducting.html" },
+    { "source": "/services/stainless-steel-ss-ducting", "destination": "/__seo/services/stainless-steel-ss-ducting.html" },
+    { "source": "/services/aluminum-ducting", "destination": "/__seo/services/aluminum-ducting.html" },
+    { "source": "/services/pre-insulated-acoustic-ducting", "destination": "/__seo/services/pre-insulated-acoustic-ducting.html" },
+    { "source": "/services/volume-control-fire-dampers", "destination": "/__seo/services/volume-control-fire-dampers.html" },
+    { "source": "/services/nitrile-rubber-foam-acoustic-insulation", "destination": "/__seo/services/nitrile-rubber-foam-acoustic-insulation.html" },
+    { "source": "/services/duct-accessories", "destination": "/__seo/services/duct-accessories.html" },
+    { "source": "/services/handrails-safety-railings", "destination": "/__seo/services/handrails-safety-railings.html" },
+    { "source": "/services/industrial-platforms-walkways", "destination": "/__seo/services/industrial-platforms-walkways.html" },
+    { "source": "/services/staircases-caged-ladders", "destination": "/__seo/services/staircases-caged-ladders.html" },
+    { "source": "/services/hvac-mep-structural-supports", "destination": "/__seo/services/hvac-mep-structural-supports.html" },
+    { "source": "/services/custom-gates-grills-enclosures", "destination": "/__seo/services/custom-gates-grills-enclosures.html" },
+    { "source": "/services/air-handling-units-ahus", "destination": "/__seo/services/air-handling-units-ahus.html" },
+    { "source": "/services/industrial-evaporative-coolers-blowers", "destination": "/__seo/services/industrial-evaporative-coolers-blowers.html" },
+    { "source": "/services/aluminum-air-diffusers", "destination": "/__seo/services/aluminum-air-diffusers.html" },
+    { "source": "/services/aluminum-air-grills", "destination": "/__seo/services/aluminum-air-grills.html" },
+    { "source": "/services/central-ac-amc-services", "destination": "/__seo/services/central-ac-amc-services.html" },
+    { "source": "/projects", "destination": "/__seo/projects.html" },
+    { "source": "/projects/hyderabad-pharma-ss-cleanroom-ducting", "destination": "/__seo/projects/hyderabad-pharma-ss-cleanroom-ducting.html" },
+    { "source": "/projects/industrial-exhaust-ducting-and-steel-platforms", "destination": "/__seo/projects/industrial-exhaust-ducting-and-steel-platforms.html" },
+    { "source": "/projects/commercial-it-park-gi-ducting-and-handrails", "destination": "/__seo/projects/commercial-it-park-gi-ducting-and-handrails.html" },
+    { "source": "/contact", "destination": "/__seo/contact.html" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }

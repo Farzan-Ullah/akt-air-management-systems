@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+Allow: /images/
+Allow: /brochures/
+Disallow: /__seo/
 
 Sitemap: https://www.aktams.com/sitemap.xml

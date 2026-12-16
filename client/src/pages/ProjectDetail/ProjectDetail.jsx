@@ -2,7 +2,7 @@ import { Link, useParams } from "react-router-dom";
 import { ArrowLeft, Calendar, MapPin, Building2, ArrowRight } from "lucide-react";
 import { SeoHead } from "../../components/common/SeoHead/SeoHead";
 import { ROUTES } from "../../constants/routes";
-import { PROJECTS, SITE_SETTINGS } from "../../data/siteData";
+import { PAGE_SEO, PROJECTS, SITE_SETTINGS } from "../../data/siteData";
 import { PublicLayout } from "../../layouts/PublicLayout/PublicLayout";
 import styles from "./ProjectDetail.module.css";
 
@@ -31,8 +31,9 @@ export function ProjectDetailPage() {
   return (
     <PublicLayout>
       <SeoHead
-        title={`${project.title} | ${SITE_SETTINGS.companyName}`}
-        description={project.description}
+        title={project.seo?.title || `${project.title} | ${SITE_SETTINGS.companyName}`}
+        description={project.seo?.description || project.description}
+        keywords={project.seo?.keywords || PAGE_SEO.projects.keywords}
         image={project.imageUrl}
         imageAlt={`${project.title} — ${project.location}`}
         canonicalPath={`${ROUTES.PROJECTS}/${project.slug}`}

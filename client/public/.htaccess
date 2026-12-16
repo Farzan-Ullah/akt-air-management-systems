@@ -2,7 +2,51 @@
   RewriteEngine On
   RewriteBase /
   RewriteRule ^index\.html$ - [L]
+  RewriteRule ^__seo/ - [L]
+
+  # Serve route-specific prerendered SEO HTML without trailing-slash redirects
+  RewriteRule ^about/?$ __seo/about.html [L]
+  RewriteRule ^services/?$ __seo/services.html [L]
+  RewriteRule ^services/gi-galvanized-iron-ducting/?$ __seo/services/gi-galvanized-iron-ducting.html [L]
+  RewriteRule ^services/stainless-steel-ss-ducting/?$ __seo/services/stainless-steel-ss-ducting.html [L]
+  RewriteRule ^services/aluminum-ducting/?$ __seo/services/aluminum-ducting.html [L]
+  RewriteRule ^services/pre-insulated-acoustic-ducting/?$ __seo/services/pre-insulated-acoustic-ducting.html [L]
+  RewriteRule ^services/volume-control-fire-dampers/?$ __seo/services/volume-control-fire-dampers.html [L]
+  RewriteRule ^services/nitrile-rubber-foam-acoustic-insulation/?$ __seo/services/nitrile-rubber-foam-acoustic-insulation.html [L]
+  RewriteRule ^services/duct-accessories/?$ __seo/services/duct-accessories.html [L]
+  RewriteRule ^services/handrails-safety-railings/?$ __seo/services/handrails-safety-railings.html [L]
+  RewriteRule ^services/industrial-platforms-walkways/?$ __seo/services/industrial-platforms-walkways.html [L]
+  RewriteRule ^services/staircases-caged-ladders/?$ __seo/services/staircases-caged-ladders.html [L]
+  RewriteRule ^services/hvac-mep-structural-supports/?$ __seo/services/hvac-mep-structural-supports.html [L]
+  RewriteRule ^services/custom-gates-grills-enclosures/?$ __seo/services/custom-gates-grills-enclosures.html [L]
+  RewriteRule ^services/air-handling-units-ahus/?$ __seo/services/air-handling-units-ahus.html [L]
+  RewriteRule ^services/industrial-evaporative-coolers-blowers/?$ __seo/services/industrial-evaporative-coolers-blowers.html [L]
+  RewriteRule ^services/aluminum-air-diffusers/?$ __seo/services/aluminum-air-diffusers.html [L]
+  RewriteRule ^services/aluminum-air-grills/?$ __seo/services/aluminum-air-grills.html [L]
+  RewriteRule ^services/central-ac-amc-services/?$ __seo/services/central-ac-amc-services.html [L]
+  RewriteRule ^projects/?$ __seo/projects.html [L]
+  RewriteRule ^projects/hyderabad-pharma-ss-cleanroom-ducting/?$ __seo/projects/hyderabad-pharma-ss-cleanroom-ducting.html [L]
+  RewriteRule ^projects/industrial-exhaust-ducting-and-steel-platforms/?$ __seo/projects/industrial-exhaust-ducting-and-steel-platforms.html [L]
+  RewriteRule ^projects/commercial-it-park-gi-ducting-and-handrails/?$ __seo/projects/commercial-it-park-gi-ducting-and-handrails.html [L]
+  RewriteRule ^contact/?$ __seo/contact.html [L]
+
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteRule . /index.html [L]
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css application/javascript application/json image/svg+xml
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType application/xml "access plus 1 hour"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType application/pdf "access plus 1 month"
 </IfModule>

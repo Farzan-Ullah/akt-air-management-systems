@@ -1,12 +1,6 @@
 import { useEffect } from "react";
 import { SITE_SETTINGS } from "../../../data/siteData";
-
-function toAbsoluteUrl(baseUrl, pathOrUrl) {
-  if (!pathOrUrl) return "";
-  if (/^https?:\/\//i.test(pathOrUrl)) return pathOrUrl;
-  const normalized = pathOrUrl.startsWith("/") ? pathOrUrl : `/${pathOrUrl}`;
-  return `${baseUrl}${encodeURI(normalized)}`;
-}
+import { buildJsonLdGraph, toAbsoluteUrl } from "../../../utils/seoSchema";
 
 export function SeoHead({
   title,
@@ -19,7 +13,9 @@ export function SeoHead({
   pageType = "WebPage",
   breadcrumbs,
   serviceSchema,
-  faqSchema
+  faqSchema,
+  itemListSchema,
+  includeCatalog = false
 }) {
   useEffect(() => {
     const companyName = SITE_SETTINGS.companyName;
@@ -58,6 +54,9 @@ export function SeoHead({
     );
     setMeta("name", "description", resolvedDesc);
     setMeta("name", "keywords", resolvedKeywords);
+    setMeta("name", "author", companyName);
+    setMeta("name", "geo.region", "IN-TG");
+    setMeta("name", "geo.placename", "Patancheru, Hyderabad, Telangana");
     setMeta("property", "og:locale", "en_IN");
     setMeta("property", "og:site_name", companyName);
     setMeta("property", "og:title", resolvedTitle);
@@ -84,133 +83,20 @@ export function SeoHead({
     }
     canonicalEl.href = resolvedCanonical;
 
-    const orgId = `${baseUrl}/#organization`;
-    const websiteId = `${baseUrl}/#website`;
-    const localBusinessId = `${baseUrl}/#localbusiness`;
-    const logoUrl = toAbsoluteUrl(baseUrl, "/images/akt-logo.png");
-
-    const graph = [
-      {
-        "@type": "Organization",
-        "@id": orgId,
-        name: companyName,
-        url: `${baseUrl}/`,
-        logo: logoUrl,
-        ...(SITE_SETTINGS.email ? { email: SITE_SETTINGS.email } : {}),
-        ...(SITE_SETTINGS.phone ? { telephone: SITE_SETTINGS.phone } : {}),
-        ...(SITE_SETTINGS.phones?.length
-          ? {
-              contactPoint: SITE_SETTINGS.phones.map((num) => ({
-                "@type": "ContactPoint",
-                telephone: num,
-                contactType: "customer service",
-                areaServed: "IN"
-              }))
-            }
-          : {})
-      },
-      {
-        "@type": "WebSite",
-        "@id": websiteId,
-        url: `${baseUrl}/`,
-        name: companyName,
-        publisher: { "@id": orgId },
-        inLanguage: "en-IN"
-      },
-      {
-        "@type": "LocalBusiness",
-        "@id": localBusinessId,
-        name: companyName,
-        description: resolvedDesc,
-        url: `${baseUrl}/`,
-        logo: logoUrl,
-        ...(resolvedImage ? { image: resolvedImage } : {}),
-        ...(SITE_SETTINGS.email ? { email: SITE_SETTINGS.email } : {}),
-        ...(SITE_SETTINGS.phone ? { telephone: SITE_SETTINGS.phone } : {}),
-        ...(SITE_SETTINGS.phones?.length
-          ? {
-              contactPoint: SITE_SETTINGS.phones.map((num) => ({
-                "@type": "ContactPoint",
-                telephone: num,
-                contactType: "customer service",
-                areaServed: "IN"
-              }))
-            }
-          : {}),
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: "M.G. Road, Patancheru",
-          addressLocality: "Hyderabad",
-          addressRegion: "Telangana",
-          postalCode: "502319",
-          addressCountry: "IN"
-        },
-        openingHoursSpecification: [
-          {
-            "@type": "OpeningHoursSpecification",
-            dayOfWeek: [
-              "Monday",
-              "Tuesday",
-              "Wednesday",
-              "Thursday",
-              "Friday",
-              "Saturday"
-            ],
-            opens: "09:30",
-            closes: "18:30"
-          }
-        ],
-        areaServed: ["Patancheru", "Hyderabad", "Sangareddy", "Telangana", "South India"],
-        parentOrganization: { "@id": orgId }
-      },
-      {
-        "@type": pageType,
-        "@id": `${resolvedCanonical}#webpage`,
-        url: resolvedCanonical,
-        name: resolvedTitle,
-        description: resolvedDesc,
-        isPartOf: { "@id": websiteId },
-        about: { "@id": localBusinessId },
-        inLanguage: "en-IN"
-      }
-    ];
-
-    if (breadcrumbs?.length) {
-      graph.push({
-        "@type": "BreadcrumbList",
-        itemListElement: breadcrumbs.map((b, idx) => ({
-          "@type": "ListItem",
-          position: idx + 1,
-          name: b.name,
-          item: `${baseUrl}${b.url}`
-        }))
-      });
-    }
-
-    if (serviceSchema) {
-      graph.push({
-        "@type": "Service",
-        name: serviceSchema.name,
-        description: serviceSchema.description || resolvedDesc,
-        serviceType: serviceSchema.category || "HVAC Ducting & Ventilation",
-        provider: { "@id": localBusinessId },
-        areaServed: "Hyderabad, Telangana, India"
-      });
-    }
-
-    if (faqSchema?.length) {
-      graph.push({
-        "@type": "FAQPage",
-        mainEntity: faqSchema.map((item) => ({
-          "@type": "Question",
-          name: item.question,
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: item.answer
-          }
-        }))
-      });
-    }
+    const jsonLd = buildJsonLdGraph({
+      baseUrlOverride: baseUrl,
+      title: resolvedTitle,
+      description: resolvedDesc,
+      image: image || SITE_SETTINGS.seo.ogImageUrl,
+      imageAlt: resolvedImageAlt,
+      canonicalPath: normalizedPath,
+      pageType,
+      breadcrumbs,
+      serviceSchema,
+      faqSchema,
+      itemListSchema,
+      includeCatalog
+    });
 
     let ld = document.getElementById("akt-jsonld");
     if (!ld) {
@@ -219,7 +105,7 @@ export function SeoHead({
       ld.type = "application/ld+json";
       document.head.appendChild(ld);
     }
-    ld.textContent = JSON.stringify({ "@context": "https://schema.org", "@graph": graph });
+    ld.textContent = JSON.stringify(jsonLd);
   }, [
     title,
     description,
@@ -231,7 +117,9 @@ export function SeoHead({
     pageType,
     breadcrumbs,
     serviceSchema,
-    faqSchema
+    faqSchema,
+    itemListSchema,
+    includeCatalog
   ]);
 
   return null;

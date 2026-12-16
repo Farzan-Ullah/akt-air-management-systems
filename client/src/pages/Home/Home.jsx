@@ -12,7 +12,7 @@ import { ServicesShowcase } from "../../components/home/ServicesShowcase/Service
 import { TrustStrip } from "../../components/home/TrustStrip/TrustStrip";
 import { WhyUs } from "../../components/home/WhyUs/WhyUs";
 import { ROUTES } from "../../constants/routes";
-import { FAQS } from "../../data/siteData";
+import { FAQS, PAGE_SEO } from "../../data/siteData";
 import { PublicLayout } from "../../layouts/PublicLayout/PublicLayout";
 import styles from "./Home.module.css";
 
@@ -21,9 +21,14 @@ export function HomePage() {
   return (
     <PublicLayout>
       <SeoHead
+        title={PAGE_SEO.home.title}
+        description={PAGE_SEO.home.description}
+        keywords={PAGE_SEO.home.keywords}
+        image={PAGE_SEO.home.image}
+        imageAlt={PAGE_SEO.home.imageAlt}
         canonicalPath={ROUTES.HOME}
         faqSchema={FAQS}
-        imageAlt="Precision GI HVAC spiral ductwork fabricated by AKT Air Management Systems in Hyderabad"
+        includeCatalog
       />
       <div className={styles.homePage}>
         <HeroBanner />

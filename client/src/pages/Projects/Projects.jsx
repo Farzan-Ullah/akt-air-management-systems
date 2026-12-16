@@ -2,9 +2,18 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import { SeoHead } from "../../components/common/SeoHead/SeoHead";
 import { ROUTES } from "../../constants/routes";
-import { PROJECTS, SITE_SETTINGS } from "../../data/siteData";
+import { PAGE_SEO, PROJECTS } from "../../data/siteData";
 import { PublicLayout } from "../../layouts/PublicLayout/PublicLayout";
 import styles from "./Projects.module.css";
+
+const PROJECTS_BREADCRUMBS = [
+  { name: "Home", url: ROUTES.HOME },
+  { name: "Projects", url: ROUTES.PROJECTS }
+];
+const PROJECTS_ITEM_LIST = {
+  name: "AKT Air Management Systems Hyderabad & Telangana Projects",
+  items: PROJECTS.map((p) => ({ name: p.title, url: `${ROUTES.PROJECTS}/${p.slug}` }))
+};
 
 export function ProjectsPage() {
   const [category, setCategory] = useState("All");
@@ -14,14 +23,15 @@ export function ProjectsPage() {
   return (
     <PublicLayout>
       <SeoHead
-        title={`Projects & Capabilities | ${SITE_SETTINGS.companyName}`}
-        description="Commercial, pharmaceutical, and industrial HVAC ducting and MS/SS steel fabrication installations executed by AKT Air Management Systems in Hyderabad."
+        title={PAGE_SEO.projects.title}
+        description={PAGE_SEO.projects.description}
+        keywords={PAGE_SEO.projects.keywords}
+        image={PAGE_SEO.projects.image}
+        imageAlt={PAGE_SEO.projects.imageAlt}
         canonicalPath={ROUTES.PROJECTS}
         pageType="CollectionPage"
-        breadcrumbs={[
-          { name: "Home", url: ROUTES.HOME },
-          { name: "Projects", url: ROUTES.PROJECTS }
-        ]}
+        breadcrumbs={PROJECTS_BREADCRUMBS}
+        itemListSchema={PROJECTS_ITEM_LIST}
       />
 
       <section className="page-banner">

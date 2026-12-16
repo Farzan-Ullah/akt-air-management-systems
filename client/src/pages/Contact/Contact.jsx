@@ -2,23 +2,28 @@ import { Phone, Mail, MapPin, Clock, Globe, ExternalLink } from "lucide-react";
 import { QuoteForm } from "../../components/common/QuoteForm/QuoteForm";
 import { SeoHead } from "../../components/common/SeoHead/SeoHead";
 import { ROUTES } from "../../constants/routes";
-import { SITE_SETTINGS } from "../../data/siteData";
+import { PAGE_SEO, SITE_SETTINGS } from "../../data/siteData";
 import { PublicLayout } from "../../layouts/PublicLayout/PublicLayout";
 import { toTelHref } from "../../utils/contact";
 import styles from "./Contact.module.css";
+
+const CONTACT_BREADCRUMBS = [
+  { name: "Home", url: ROUTES.HOME },
+  { name: "Contact Us", url: ROUTES.CONTACT }
+];
 
 export function ContactPage() {
   return (
     <PublicLayout>
       <SeoHead
-        title={`Contact Us | ${SITE_SETTINGS.companyName}`}
-        description="Contact AKT Air Management Systems Pvt. Ltd. at M G Road, Hyderabad for GI/SS HVAC ducting, MS/SS steel fabrication, AHU & Central AC AMC quotes."
+        title={PAGE_SEO.contact.title}
+        description={PAGE_SEO.contact.description}
+        keywords={PAGE_SEO.contact.keywords}
+        image={PAGE_SEO.contact.image}
+        imageAlt={PAGE_SEO.contact.imageAlt}
         canonicalPath={ROUTES.CONTACT}
         pageType="ContactPage"
-        breadcrumbs={[
-          { name: "Home", url: ROUTES.HOME },
-          { name: "Contact Us", url: ROUTES.CONTACT }
-        ]}
+        breadcrumbs={CONTACT_BREADCRUMBS}
       />
 
       <section className="page-banner">

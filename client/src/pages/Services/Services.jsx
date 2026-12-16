@@ -21,12 +21,20 @@ import {
 import { QuoteForm } from "../../components/common/QuoteForm/QuoteForm";
 import { SeoHead } from "../../components/common/SeoHead/SeoHead";
 import { ROUTES } from "../../constants/routes";
-import { PRODUCTS_SOLUTIONS_DATA, SERVICES, SITE_SETTINGS } from "../../data/siteData";
+import { PAGE_SEO, PRODUCTS_SOLUTIONS_DATA, SERVICES, SITE_SETTINGS } from "../../data/siteData";
 import { PublicLayout } from "../../layouts/PublicLayout/PublicLayout";
 import { toTelHref } from "../../utils/contact";
 import styles from "./Services.module.css";
 
 const VALID_GROUPS = ["all", "ducting", "steel", "hvac"];
+const SERVICES_BREADCRUMBS = [
+  { name: "Home", url: ROUTES.HOME },
+  { name: "Products & Solutions", url: ROUTES.SERVICES }
+];
+const SERVICES_ITEM_LIST = {
+  name: "AKT Air Management Systems HVAC & Steel Fabrication Services",
+  items: SERVICES.map((s) => ({ name: s.title, url: `${ROUTES.SERVICES}/${s.slug}` }))
+};
 
 const ADVANTAGE_ICONS = [ShieldCheck, Ruler, Wrench, Clock];
 const INDUSTRY_ICONS = {
@@ -66,14 +74,16 @@ export function ServicesPage() {
   return (
     <PublicLayout>
       <SeoHead
-        title={`Products & Solutions | ${SITE_SETTINGS.companyName}`}
-        description="Precision-engineered SMACNA GI ducting, AHUs & TFAs, aluminum air grilles & diffusers, VCD & fire dampers, Class O nitrile rubber foam insulation, evaporative coolers, and custom steel fabrication in Hyderabad."
+        title={PAGE_SEO.services.title}
+        description={PAGE_SEO.services.description}
+        keywords={PAGE_SEO.services.keywords}
+        image={PAGE_SEO.services.image}
+        imageAlt={PAGE_SEO.services.imageAlt}
         canonicalPath={ROUTES.SERVICES}
         pageType="CollectionPage"
-        breadcrumbs={[
-          { name: "Home", url: ROUTES.HOME },
-          { name: "Products & Solutions", url: ROUTES.SERVICES }
-        ]}
+        breadcrumbs={SERVICES_BREADCRUMBS}
+        itemListSchema={SERVICES_ITEM_LIST}
+        includeCatalog
       />
 
       <section className="page-banner">

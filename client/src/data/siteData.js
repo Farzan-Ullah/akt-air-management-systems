@@ -25,12 +25,70 @@ export const SITE_SETTINGS = {
   seo: {
     canonicalBaseUrl: "https://www.aktams.com",
     defaultTitle:
-      "AKT Air Management Systems | HVAC Ducting & Steel Fabrication Hyderabad",
+      "Duct Fabrication, HVAC, AHU, Ventilation & Steel Fabrication Services in Hyderabad | SS & MS Handrails, Staircases | AKT Air Management Systems",
     defaultDescription:
-      "Precision HVAC ducting (GI, SS 304/316, Aluminum), MS/SS handrails, industrial steel platforms, AHUs, diffusers & Central AC AMC in Hyderabad.",
+      "Leading HVAC and duct fabrication company in Hyderabad offering AHU installation, HVAC maintenance, ventilation systems, air grills, industrial coolers, stainless steel fabrication, MS fabrication, handrails, staircases, and turnkey industrial solutions across Telangana.",
     defaultKeywords:
-      "HVAC ducting fabrication Hyderabad, GI ducting Telangana, stainless steel ducting cleanroom, MS SS handrails Hyderabad, industrial steel fabrication Hyderabad, Air Handling Units Hyderabad, aluminum air diffusers grilles Hyderabad, Central AC AMC Hyderabad",
-    ogImageUrl: "/images/hero-duct-1.jpg"
+      "Duct Fabrication Hyderabad, HVAC Contractor Hyderabad, HVAC Services Hyderabad, AHU Services Hyderabad, HVAC Maintenance Hyderabad, Industrial HVAC Solutions Hyderabad, Commercial HVAC Contractor Hyderabad, GI Duct Fabrication Hyderabad, Air Handling Unit Installation Hyderabad, Ventilation Systems Hyderabad, Steel Fabrication Hyderabad, Stainless Steel Fabrication Hyderabad, MS Fabrication Hyderabad, SS Handrail Fabrication Hyderabad, Stainless Steel Handrails Hyderabad, Staircase Fabrication Hyderabad, Industrial Steel Fabrication Hyderabad, HVAC AMC Services Hyderabad, Air Grills and Diffusers Hyderabad, HVAC Company Hyderabad, Duct Fabrication Services, HVAC Installation Services, HVAC Repair Services, Industrial Evaporative Air Coolers Hyderabad, Best HVAC Contractor in Hyderabad, Top Duct Fabrication Company in Hyderabad, Patancheru, Secunderabad, Gachibowli, HITEC City, Kukatpally, Jeedimetla, Shamshabad, Telangana",
+    ogImageUrl: "/images/hero-highbay-ducting.jpg"
+  }
+};
+
+export const PAGE_SEO = {
+  home: {
+    title:
+      "Duct Fabrication, HVAC, AHU, Ventilation & Steel Fabrication Services in Hyderabad | SS & MS Handrails, Staircases | AKT Air Management Systems",
+    description:
+      "Leading HVAC and duct fabrication company in Hyderabad offering AHU installation, HVAC maintenance, ventilation systems, air grills, industrial coolers, stainless steel fabrication, MS fabrication, handrails, staircases, and turnkey industrial solutions across Telangana.",
+    keywords:
+      "Duct Fabrication Hyderabad, HVAC Contractor Hyderabad, HVAC Services Hyderabad, AHU Services Hyderabad, HVAC Maintenance Hyderabad, Industrial HVAC Solutions Hyderabad, Commercial HVAC Contractor Hyderabad, GI Duct Fabrication Hyderabad, Air Handling Unit Installation Hyderabad, Ventilation Systems Hyderabad, Steel Fabrication Hyderabad, Stainless Steel Fabrication Hyderabad, MS Fabrication Hyderabad, SS Handrail Fabrication Hyderabad, Stainless Steel Handrails Hyderabad, Staircase Fabrication Hyderabad, Industrial Steel Fabrication Hyderabad, HVAC AMC Services Hyderabad, Air Grills and Diffusers Hyderabad, HVAC Company Hyderabad, Patancheru, Secunderabad, Gachibowli, HITEC City, Kukatpally, Miyapur, Shamshabad, Jeedimetla, Telangana",
+    image: "/images/hero-highbay-ducting.jpg",
+    imageAlt:
+      "Precision GI HVAC spiral and rectangular ductwork fabricated by AKT Air Management Systems in Hyderabad"
+  },
+  about: {
+    title:
+      "About Us | Best HVAC Contractor, Duct & Steel Fabrication Company in Hyderabad | AKT Air Management Systems",
+    description:
+      "Headquartered in Patancheru, Hyderabad, AKT Air Management Systems Pvt. Ltd. manufactures SMACNA-compliant GI, SS & Aluminum HVAC ducting, AHUs, air grills, and MS/SS handrails & staircases across Telangana.",
+    keywords:
+      "HVAC Company Hyderabad, Top Duct Fabrication Company in Hyderabad, Best HVAC Contractor in Hyderabad, HVAC Contractor Telangana, Stainless Steel Fabricators Hyderabad, Mild Steel Fabricators Hyderabad, HVAC Engineering Services Hyderabad, Industrial HVAC Contractor Hyderabad, Patancheru, Hyderabad",
+    image: "/images/hero-duct-3.jpg",
+    imageAlt:
+      "AKT Air Management Systems HVAC ducting and steel fabrication workshop in Patancheru, Hyderabad"
+  },
+  services: {
+    title:
+      "HVAC Duct Fabrication, AHU, Ventilation, Grills, Coolers & SS/MS Steel Fabrication Services in Hyderabad | AKT Air Management Systems",
+    description:
+      "Explore GI & SS duct fabrication, AHU installation & maintenance, industrial evaporative coolers, aluminum air grills & diffusers, VCD & fire dampers, SS/MS handrails, steel staircases, and HVAC AMC services in Hyderabad & Telangana.",
+    keywords:
+      "Duct Fabrication Services, GI Duct Fabrication Hyderabad, HVAC Installation Services, HVAC Maintenance Services, HVAC Repair Services, AHU Installation Hyderabad, AHU Maintenance Hyderabad, Industrial Air Coolers Hyderabad, Air Grills Supplier Hyderabad, HVAC Diffuser Supplier Hyderabad, SS Handrail Fabrication Hyderabad, MS Handrails Hyderabad, Steel Staircase Fabrication Hyderabad, Industrial Steel Fabrication Hyderabad, HVAC AMC Services Hyderabad",
+    image: "/images/industrial-insulated-ducting.jpg",
+    imageAlt:
+      "SMACNA GI ducting, AHUs, air grills, evaporative coolers, and MS/SS steel fabrication in Hyderabad"
+  },
+  projects: {
+    title:
+      "HVAC Ducting, Cleanroom, Ventilation & Steel Fabrication Projects in Hyderabad & Telangana | AKT Air Management Systems",
+    description:
+      "View commercial and industrial HVAC duct fabrication, pharmaceutical cleanroom SS ducting, AHU installations, exhaust ventilation, and MS/SS handrail & staircase projects across Hyderabad, HITEC City, Pashamylaram, Jeedimetla & Sangareddy.",
+    keywords:
+      "Commercial HVAC Services Hyderabad, Industrial HVAC Solutions Hyderabad, Clean Room HVAC Contractor Hyderabad, Factory HVAC Solutions Hyderabad, HVAC Turnkey Projects Hyderabad, Steel Fabrication Hyderabad, SS Handrail Fabrication Hyderabad, Pashamylaram, Jeedimetla, HITEC City, Gachibowli, Sangareddy",
+    image: "/images/steel-stairs.jpg",
+    imageAlt:
+      "Commercial and industrial HVAC ducting and MS/SS steel fabrication installations in Hyderabad, Telangana"
+  },
+  contact: {
+    title:
+      "Contact Us | HVAC Contractor, Duct & Steel Fabrication Quotes in Hyderabad | AKT Air Management Systems",
+    description:
+      "Contact AKT Air Management Systems Pvt. Ltd. at M.G. Road, Patancheru, Hyderabad for GI/SS HVAC duct fabrication, AHU servicing, air grills, industrial coolers, MS/SS handrails, staircase fabrication, and Central AC AMC quotes.",
+    keywords:
+      "HVAC Contractor Near Me Hyderabad, Duct Fabrication Near Me, Steel Fabrication Near Me Hyderabad, AHU Service Near Me, Stainless Steel Fabricator Near Me, Handrail Fabrication Near Me Hyderabad, Staircase Fabrication Near Me Hyderabad, Patancheru, Secunderabad, Gachibowli, HITEC City, Kukatpally, Miyapur, Shamshabad, Jeedimetla",
+    image: "/images/hero-duct-1.jpg",
+    imageAlt:
+      "Contact AKT Air Management Systems Private Limited in Patancheru, Hyderabad for HVAC and steel fabrication quotes"
   }
 };
 
@@ -159,7 +217,14 @@ export const SERVICES = [
       "Zero-leakage static pressure retention",
       "Fast on-site assembly with minimal adjustments",
       "Long-term corrosion protection for commercial & plant HVAC"
-    ]
+    ],
+    seo: {
+      title: "GI Duct Fabrication Hyderabad | HVAC Duct Manufacturers & Ducting Contractors | AKT Air Management Systems",
+      description: "SMACNA-standard GI duct fabrication and HVAC ductwork installation in Hyderabad & Telangana. 18G–26G galvanized steel ducts with TDF flanges for commercial and industrial HVAC.",
+      keywords: "GI Duct Fabrication Hyderabad, Duct Fabrication Hyderabad, Duct Fabrication Services, HVAC Duct Manufacturers Hyderabad, Ducting Contractors Hyderabad, Air Conditioning Duct Fabrication Hyderabad, Ventilation Duct Fabrication Hyderabad, Custom Duct Fabrication, HVAC Ductwork Installation, GI Duct Fabrication Company Hyderabad, Top Duct Fabrication Company in Hyderabad, Duct Fabrication Near Me, Patancheru, Jeedimetla, Telangana",
+      serviceType: "GI Duct Fabrication & HVAC Ductwork Installation",
+      alternateName: "Galvanized Iron HVAC Duct Fabrication"
+    }
   },
   {
     slug: "stainless-steel-ss-ducting",
@@ -183,7 +248,14 @@ export const SERVICES = [
       "Hygienic performance in pharmaceutical and sterile zones",
       "Withstands chemical fumes, moisture, and high-temp exhaust",
       "Low maintenance and high structural durability"
-    ]
+    ],
+    seo: {
+      title: "Stainless Steel (SS) Ducting Hyderabad | Cleanroom & Kitchen Exhaust Duct Fabrication | AKT Air Management Systems",
+      description: "Corrosion-resistant SS 304 & SS 316 TIG-welded duct fabrication in Hyderabad for pharmaceutical cleanrooms, hospitals, biotech labs, and commercial kitchen exhaust systems.",
+      keywords: "Stainless Steel Ducting Hyderabad, SS Duct Fabrication Hyderabad, Clean Room HVAC Contractor Hyderabad, Pharmaceutical Cleanroom Ducting Hyderabad, Kitchen Exhaust Ducting Hyderabad, Industrial Ventilation Solutions Hyderabad, Exhaust Ventilation Systems Hyderabad, Custom Duct Fabrication, Telangana",
+      serviceType: "Stainless Steel HVAC & Cleanroom Duct Fabrication",
+      alternateName: "SS 304 / SS 316 Cleanroom & Exhaust Ductwork"
+    }
   },
   {
     slug: "aluminum-ducting",
@@ -206,7 +278,14 @@ export const SERVICES = [
       "Reduced structural roof/ceiling load",
       "Rust-free longevity in high-humidity spaces",
       "Clean appearance for exposed architectural layouts"
-    ]
+    ],
+    seo: {
+      title: "Aluminum Ducting Fabrication Hyderabad | Rust-Proof Industrial Ventilation Ducts | AKT Air Management Systems",
+      description: "Custom aluminum HVAC duct fabrication in Hyderabad for high-humidity facilities, process air lines, and lightweight commercial and industrial ventilation across Telangana.",
+      keywords: "Aluminum Ducting Hyderabad, Aluminum Duct Fabrication Hyderabad, Ventilation Duct Fabrication Hyderabad, Industrial Ventilation Solutions Hyderabad, Custom Duct Fabrication, HVAC Duct Manufacturing, Air Distribution Systems, Telangana",
+      serviceType: "Aluminum HVAC & Ventilation Duct Fabrication",
+      alternateName: "Corrosion-Proof Aluminum Air Ductwork"
+    }
   },
   {
     slug: "pre-insulated-acoustic-ducting",
@@ -229,7 +308,14 @@ export const SERVICES = [
       "Lower HVAC chiller/AHU energy losses",
       "Quiet indoor acoustic comfort",
       "Prevents ceiling sweating and moisture damage"
-    ]
+    ],
+    seo: {
+      title: "Pre-Insulated & Acoustic Ducting Hyderabad | Thermal HVAC Duct Fabrication | AKT Air Management Systems",
+      description: "Energy-efficient pre-insulated and acoustic-lined HVAC duct fabrication in Hyderabad to reduce thermal loss, condensation, and fan noise in offices, hospitals, and cleanrooms.",
+      keywords: "Pre-Insulated Duct Fabrication Hyderabad, Acoustic Ducting Hyderabad, HVAC Duct Manufacturing, Air Conditioning Duct Fabrication Hyderabad, Commercial HVAC Services Hyderabad, Industrial HVAC Solutions Hyderabad, Duct Fabrication Services, Telangana",
+      serviceType: "Pre-Insulated & Acoustic HVAC Duct Fabrication",
+      alternateName: "Thermal & Acoustic Lined HVAC Ductwork"
+    }
   },
   {
     slug: "volume-control-fire-dampers",
@@ -253,7 +339,14 @@ export const SERVICES = [
       "Accurate multi-zone HVAC airflow balancing",
       "Certified fire compartmentation across rated partition walls",
       "Heavy-duty frame rigidity for AHU discharge plenums"
-    ]
+    ],
+    seo: {
+      title: "Volume Control Dampers (VCDs) & Fire Dampers Supplier Hyderabad | AKT Air Management Systems",
+      description: "Manufacturer & supplier of GI and aluminum Volume Control Dampers (VCDs), motorized dampers, and fusible-link fire & smoke dampers in Hyderabad for commercial and industrial HVAC.",
+      keywords: "Volume Control Dampers Hyderabad, Fire Dampers Supplier Hyderabad, Motorized Dampers Telangana, HVAC Accessories Supplier Hyderabad, Air Distribution Products, HVAC Ductwork Installation, Commercial HVAC Services Hyderabad, Fire Smoke Dampers",
+      serviceType: "HVAC Volume Control & Fire Damper Manufacturing",
+      alternateName: "VCD & Fusible-Link Fire/Smoke Dampers"
+    }
   },
   {
     slug: "nitrile-rubber-foam-acoustic-insulation",
@@ -277,7 +370,14 @@ export const SERVICES = [
       "Prevents ceiling sweating and chilled-water pipe condensation",
       "Reduces HVAC thermal loss and improves chiller efficiency",
       "Lowers airborne duct noise in offices, hospitals, and plants"
-    ]
+    ],
+    seo: {
+      title: "Nitrile Rubber Foam & Acoustic Duct Insulation Hyderabad | Class O HVAC Insulation | AKT Air Management Systems",
+      description: "Class O fire-rated closed-cell nitrile rubber foam sheets, pipe tubes, and acoustic duct insulation in Hyderabad for chilled water piping and HVAC supply ducts.",
+      keywords: "Nitrile Rubber Foam Insulation Hyderabad, Acoustic Duct Insulation Hyderabad, HVAC Thermal Insulation Telangana, Chilled Water Pipe Insulation, Class O Fire Rated Duct Insulation, HVAC Accessories Supplier, Duct Fabrication Services",
+      serviceType: "HVAC Thermal & Acoustic Duct Insulation",
+      alternateName: "Class O Elastomeric Nitrile Rubber Insulation"
+    }
   },
   {
     slug: "duct-accessories",
@@ -300,7 +400,14 @@ export const SERVICES = [
       "Accurate branch airflow balancing",
       "Code-compliant fire compartmentation",
       "Vibration isolation between AHU and main trunk"
-    ]
+    ],
+    seo: {
+      title: "HVAC Duct Accessories Supplier Hyderabad | Dampers, Plenums, Transitions & Connectors | AKT Air Management Systems",
+      description: "Custom-fabricated HVAC duct accessories in Hyderabad including VCDs, fire dampers, AHU acoustic plenums, transitions, vane elbows, and flexible canvas connectors.",
+      keywords: "HVAC Accessories Supplier Hyderabad, Duct Accessories Hyderabad, Air Distribution Products, Plenums and Transitions Fabrication, Canvas Flexible Connectors, Duct Fabrication Hyderabad, HVAC Ductwork Installation, Telangana",
+      serviceType: "HVAC Duct Accessories & Airflow Components",
+      alternateName: "HVAC Plenums, Transitions, Elbows & Dampers"
+    }
   },
 
   // B. Steel Fabrication Works (Core Specialty)
@@ -326,7 +433,14 @@ export const SERVICES = [
       "Long-term structural safety for commercial & industrial traffic",
       "Corrosion-resistant finish for indoor and outdoor ramps",
       "Tailored to architectural drawings and site dimensions"
-    ]
+    ],
+    seo: {
+      title: "SS & MS Handrail Fabrication Hyderabad | Stainless Steel Handrails & Balcony Railings | AKT Air Management Systems",
+      description: "Custom SS 304/316 stainless steel handrails, MS handrails, glass handrail integration, balcony handrails, and industrial safety railings in Hyderabad & Telangana.",
+      keywords: "SS Handrail Fabrication Hyderabad, Stainless Steel Handrails Hyderabad, MS Handrails Hyderabad, MS Handrail Fabrication, Glass Handrail Installation Hyderabad, Balcony Handrails Hyderabad, Staircase Handrails Hyderabad, Designer Handrails Hyderabad, Industrial Handrails Hyderabad, Residential Handrails Hyderabad, Custom Stainless Steel Handrails, Handrail Fabrication Near Me Hyderabad, SS Fabrication Hyderabad, Telangana",
+      serviceType: "SS & MS Handrail Fabrication",
+      alternateName: "Stainless Steel & Mild Steel Safety Railings"
+    }
   },
   {
     slug: "industrial-platforms-walkways",
@@ -349,7 +463,14 @@ export const SERVICES = [
       "Safe elevated maintenance access around chillers and machinery",
       "High load-bearing reliability",
       "Modular shop fabrication for rapid site erection"
-    ]
+    ],
+    seo: {
+      title: "Industrial Steel Fabrication Hyderabad | Maintenance Platforms, Walkways & Catwalks | AKT Air Management Systems",
+      description: "Heavy-duty structural steel fabrication in Hyderabad for industrial catwalks, maintenance platforms, mezzanine walkways, and MS grating structures across Telangana.",
+      keywords: "Industrial Steel Fabrication Hyderabad, Structural Steel Fabrication Hyderabad, Steel Fabrication Services Hyderabad, MS Fabrication Contractor Hyderabad, Metal Fabrication Services Hyderabad, Steel Fabrication Near Me Hyderabad, Industrial Steel Fabrication Company, Patancheru, Jeedimetla, Telangana",
+      serviceType: "Industrial Structural Steel Fabrication",
+      alternateName: "Steel Catwalks, Mezzanines & Maintenance Platforms"
+    }
   },
   {
     slug: "staircases-caged-ladders",
@@ -372,7 +493,14 @@ export const SERVICES = [
       "Compliant emergency egress and rooftop equipment access",
       "Built to withstand heavy industrial use and weather",
       "Custom footprint engineered for tight plant layouts"
-    ]
+    ],
+    seo: {
+      title: "Steel Staircase Fabrication Hyderabad | MS, SS & Spiral Staircase Manufacturer | AKT Air Management Systems",
+      description: "Custom MS staircase, SS staircase fabrication, spiral staircases, fire-escape stairs, and safety-caged vertical ladders manufactured in Hyderabad & Telangana.",
+      keywords: "Staircase Fabrication Hyderabad, Steel Staircase Fabrication Hyderabad, Steel Staircase Manufacturer, MS Staircase Hyderabad, SS Staircase Fabrication Hyderabad, Spiral Staircase Hyderabad, Industrial Staircase Fabrication Hyderabad, Commercial Staircase Contractor Hyderabad, Custom Staircase Fabrication Hyderabad, Custom Staircase Design, Metal Staircase Fabrication Hyderabad, MS Staircase Fabrication Contractor Hyderabad, Staircase Fabrication Near Me Hyderabad",
+      serviceType: "MS & SS Steel Staircase Fabrication",
+      alternateName: "Spiral, Fire-Escape & Industrial Steel Staircases"
+    }
   },
   {
     slug: "hvac-mep-structural-supports",
@@ -395,7 +523,14 @@ export const SERVICES = [
       "Eliminates third-party delays between ducting and support fabrication",
       "Engineered for equipment dynamic loads",
       "Clean galvanized or epoxy-coated corrosion protection"
-    ]
+    ],
+    seo: {
+      title: "HVAC & MEP Structural Steel Supports Hyderabad | AHU Skids, Chiller Frames & Pipe Racks | AKT Air Management Systems",
+      description: "Custom MS & SS structural steel fabrication in Hyderabad for AHU base skids, chiller mounting frames, MEP pipe racks, duct trapeze supports, and rooftop pedestals.",
+      keywords: "Structural Steel Fabrication Hyderabad, Steel Fabrication Hyderabad, MS Fabrication Hyderabad, SS Fabrication Hyderabad, Mild Steel Fabricators Hyderabad, Stainless Steel Fabricators Hyderabad, Custom Steel Fabrication Hyderabad, Stainless Steel Welding Hyderabad, Steel Fabrication Services Near Me, Telangana",
+      serviceType: "HVAC & MEP Structural Steel Fabrication",
+      alternateName: "AHU Skids, Chiller Frames & MEP Pipe Racks"
+    }
   },
   {
     slug: "custom-gates-grills-enclosures",
@@ -418,7 +553,14 @@ export const SERVICES = [
       "Enhanced site security and operator safety",
       "Custom sizing to site openings",
       "Durable powder-coated or painted finish"
-    ]
+    ],
+    seo: {
+      title: "Custom Steel Fabrication Hyderabad | MS/SS Gates, Machine Guards & Metalwork | AKT Air Management Systems",
+      description: "Bespoke MS and SS fabrication in Hyderabad for industrial security gates, machine safety enclosures, louver frames, and custom architectural metalwork across Telangana.",
+      keywords: "Custom Steel Fabrication Hyderabad, Custom Steel Fabrication Services Hyderabad, MS Fabrication Hyderabad, SS Fabrication Works, Stainless Steel Fabricator Near Me, Metal Fabrication Services Hyderabad, Steel Fabrication Hyderabad, Industrial Steel Fabrication Hyderabad, Telangana",
+      serviceType: "Custom MS & SS Architectural Metalwork",
+      alternateName: "Custom Security Gates, Grills & Machine Guards"
+    }
   },
 
   // C. Complete HVAC Systems & Air Distribution
@@ -444,7 +586,14 @@ export const SERVICES = [
       "Consistent IAQ, temperature, and humidity control",
       "Low thermal bridging and energy-efficient operation",
       "Custom sizing seamlessly integrated with AKT ductwork & skids"
-    ]
+    ],
+    seo: {
+      title: "AHU Services, Installation & Maintenance Hyderabad | Air Handling Units & TFAs | AKT Air Management Systems",
+      description: "Double-skin modular AHU installation, AHU maintenance, Air Handling Unit repair, and Treated Fresh Air (TFA) unit solutions in Hyderabad & Telangana.",
+      keywords: "AHU Services Hyderabad, AHU Installation Hyderabad, AHU Maintenance Hyderabad, Air Handling Unit Repair Hyderabad, AHU Contractor Hyderabad, AHU Installation and Maintenance Hyderabad, Air Handling Unit Service Provider Hyderabad, Air Handling Unit Services, AHU Service Near Me, Treated Fresh Air Units Hyderabad, Clean Room HVAC Contractor Hyderabad, Telangana",
+      serviceType: "AHU & TFA Installation, Maintenance & Repair",
+      alternateName: "Air Handling Units & Treated Fresh Air Units"
+    }
   },
   {
     slug: "industrial-evaporative-coolers-blowers",
@@ -468,7 +617,14 @@ export const SERVICES = [
       "High-CFM spot and plant-wide cooling at low power consumption",
       "Effective heat, dust, and kitchen/process fume exhaust",
       "Rugged construction built for industrial plant environments"
-    ]
+    ],
+    seo: {
+      title: "Industrial Air Coolers & Ventilation Blowers Hyderabad | Evaporative Cooler & Exhaust Systems | AKT Air Management Systems",
+      description: "High-CFM industrial evaporative air cooler installation, centrifugal exhaust blowers, fresh air & exhaust ventilation systems in Hyderabad & Telangana.",
+      keywords: "Industrial Air Coolers Hyderabad, Evaporative Air Cooler Installation Hyderabad, Evaporative Cooler Services, Industrial Cooling Solutions Hyderabad, Commercial Cooling Systems Hyderabad, Cooling Tower Services Hyderabad, HVAC Cooling Solutions Hyderabad, Fresh Air Ventilation Systems Hyderabad, Exhaust Ventilation Systems Hyderabad, Industrial Ventilation System Contractor Hyderabad, Factory HVAC Solutions Hyderabad",
+      serviceType: "Industrial Evaporative Cooling & Ventilation Systems",
+      alternateName: "Evaporative Air Coolers, Centrifugal Blowers & Axial Fans"
+    }
   },
   {
     slug: "aluminum-air-diffusers",
@@ -491,7 +647,14 @@ export const SERVICES = [
       "Uniform, draft-free conditioned air throw",
       "Crisp integration with gypsum and grid ceilings",
       "Quiet air velocity performance"
-    ]
+    ],
+    seo: {
+      title: "HVAC Diffuser Supplier Hyderabad | Ceiling, Linear Slot & Supply Air Diffusers | AKT Air Management Systems",
+      description: "Manufacturer & supplier of powder-coated aluminum ceiling diffusers, linear slot diffusers, and supply/return air diffusers in Hyderabad & Telangana.",
+      keywords: "HVAC Diffuser Supplier Hyderabad, Ceiling Diffusers Hyderabad, Slot Diffusers Hyderabad, Linear Slot Diffusers, Supply Air Diffusers, Air Grills and Diffusers Hyderabad, Air Distribution Products, Aluminum Air Diffusers Hyderabad, Telangana",
+      serviceType: "Aluminum HVAC Air Diffuser Supply",
+      alternateName: "Ceiling, Round & Linear Slot Air Diffusers"
+    }
   },
   {
     slug: "aluminum-air-grills",
@@ -514,7 +677,14 @@ export const SERVICES = [
       "Reliable directional airflow control",
       "Corrosion-resistant outdoor louver protection",
       "Clean architectural finish"
-    ]
+    ],
+    seo: {
+      title: "Air Grills Supplier Hyderabad | Aluminum HVAC Grills, Linear & Return Air Grills | AKT Air Management Systems",
+      description: "Supplier of extruded aluminum air grills, linear bar grills, return air grills, fresh air grills, and HVAC ventilation louvers in Hyderabad & Telangana.",
+      keywords: "Air Grills Supplier Hyderabad, HVAC Grills Hyderabad, HVAC Grills Installation, Linear Grills Hyderabad, Return Air Grills Hyderabad, Fresh Air Grills Hyderabad, Aluminum Air Grills Hyderabad, Ventilation Grills Hyderabad, Air Grills and Diffusers Hyderabad, Air Distribution Products",
+      serviceType: "Aluminum Air Grills & Louvers Supply",
+      alternateName: "Supply, Return, Linear & Fresh Air Grills"
+    }
   },
   {
     slug: "central-ac-amc-services",
@@ -538,7 +708,14 @@ export const SERVICES = [
       "Maximized HVAC uptime and equipment lifespan",
       "Consistent cooling efficiency and lower power bills",
       "Single-point accountability for HVAC & duct health"
-    ]
+    ],
+    seo: {
+      title: "HVAC AMC Services & Maintenance Hyderabad | Central AC Repair & HVAC Contractor | AKT Air Management Systems",
+      description: "Reliable HVAC AMC services, HVAC maintenance, HVAC repair, chiller & AHU servicing, and commercial/industrial HVAC turnkey solutions across Hyderabad & Telangana.",
+      keywords: "HVAC AMC Services Hyderabad, HVAC AMC Contractor Hyderabad, HVAC Maintenance Hyderabad, HVAC Maintenance Services, HVAC Repair Hyderabad, HVAC Repair Services, Emergency HVAC Repair Services, Chiller Maintenance, Air Conditioning Installation, Air Conditioning Maintenance, Air Conditioning Repair, HVAC Contractor Hyderabad, Best HVAC Contractor in Hyderabad, Commercial HVAC Installation Services Hyderabad, Industrial HVAC Maintenance Services Hyderabad, HVAC Turnkey Projects Hyderabad, HVAC Design and Build Hyderabad, HVAC Contractor Near Me Hyderabad",
+      serviceType: "Central AC AMC & HVAC Maintenance Services",
+      alternateName: "HVAC Annual Maintenance Contracts & Repair"
+    }
   }
 ];
 
@@ -554,7 +731,12 @@ export const PROJECTS = [
       "SS 304 cleanroom ductwork, HEPA terminal plenums, acoustic lining, and SS safety railings engineered for sterile production zones.",
     fullDescription:
       "Fabricated and installed SS 304 cleanroom air distribution ducting paired with double-skin AHU connections, VCD balancing dampers, and brushed SS safety railings for cleanroom corridors and plant mezzanine access.",
-    imageUrl: "/images/hero-duct-3.jpg"
+    imageUrl: "/images/hero-duct-3.jpg",
+    seo: {
+      title: "Pharma Cleanroom SS Ducting & AHU Project in Hyderabad | AKT Air Management Systems",
+      description: "SS 304 cleanroom duct fabrication, double-skin AHU integration, VCD dampers, and SS safety railings executed in Pashamylaram, Hyderabad, Telangana.",
+      keywords: "Clean Room HVAC Contractor Hyderabad, Stainless Steel Ducting Hyderabad, AHU Installation Hyderabad, SS Handrail Fabrication Hyderabad, Pashamylaram, Patancheru, Telangana"
+    }
   },
   {
     slug: "industrial-exhaust-ducting-and-steel-platforms",
@@ -567,7 +749,12 @@ export const PROJECTS = [
       "Heavy-gauge GI exhaust duct runs, structural pipe racks, MS catwalk maintenance platforms, and caged access ladders.",
     fullDescription:
       "Delivered integrated sheet-metal exhaust ducting alongside heavy structural MS maintenance platforms, anti-slip grating walkways, safety handrails, and equipment support skids—manufactured in-house at M G Road, Hyderabad.",
-    imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.56.56 AM.jpeg"
+    imageUrl: "/images/WhatsApp Image 2026-12-02 at 11.56.56 AM.jpeg",
+    seo: {
+      title: "Industrial Exhaust Ducting & Structural Steel Platforms in Sangareddy & Jeedimetla | AKT Air Management Systems",
+      description: "Heavy-gauge GI exhaust duct fabrication, structural steel platforms, MS catwalks, handrails, and equipment skids executed in Sangareddy & Jeedimetla, Telangana.",
+      keywords: "Industrial HVAC Solutions Hyderabad, Exhaust Ventilation Systems Hyderabad, Industrial Steel Fabrication Hyderabad, Structural Steel Fabrication Hyderabad, MS Fabrication Hyderabad, Jeedimetla, Sangareddy, Telangana"
+    }
   },
   {
     slug: "commercial-it-park-gi-ducting-and-handrails",
@@ -580,7 +767,12 @@ export const PROJECTS = [
       "High-volume TDF-flanged GI duct networks, powder-coated aluminum diffusers/grilles, and brushed SS 304 staircase handrails.",
     fullDescription:
       "Executed multi-floor GI supply/return ducting fabricated to CAD drawings, fitted with linear slot diffusers and double-deflection grilles, complemented by architectural SS 304 staircase and mezzanine handrails.",
-    imageUrl: "/images/steel-stairs.jpg"
+    imageUrl: "/images/steel-stairs.jpg",
+    seo: {
+      title: "Commercial IT Park GI Ducting, Diffusers & SS Handrails in HITEC City & Gachibowli | AKT Air Management Systems",
+      description: "TDF-flanged GI ducting, aluminum linear slot diffusers, air grilles, and SS 304 staircase handrails installed in HITEC City & Gachibowli, Hyderabad.",
+      keywords: "Commercial HVAC Contractor Hyderabad, GI Duct Fabrication Hyderabad, Air Grills and Diffusers Hyderabad, Linear Slot Diffusers, SS Handrail Fabrication Hyderabad, Staircase Fabrication Hyderabad, HITEC City, Gachibowli, Hyderabad"
+    }
   }
 ];
 

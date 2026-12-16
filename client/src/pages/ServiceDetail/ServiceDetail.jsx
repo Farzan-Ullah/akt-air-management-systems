@@ -41,9 +41,12 @@ export function ServiceDetailPage() {
   return (
     <PublicLayout>
       <SeoHead
-        title={`${service.title} | ${SITE_SETTINGS.companyName}`}
-        description={`${service.title} in Hyderabad — ${service.shortDescription}`}
-        keywords={`${service.title} Hyderabad, ${service.category} Telangana, ${SITE_SETTINGS.seo.defaultKeywords}`}
+        title={service.seo?.title || `${service.title} | ${SITE_SETTINGS.companyName}`}
+        description={service.seo?.description || `${service.title} in Hyderabad — ${service.shortDescription}`}
+        keywords={
+          service.seo?.keywords ||
+          `${service.title} Hyderabad, ${service.category} Telangana, ${SITE_SETTINGS.seo.defaultKeywords}`
+        }
         image={service.imageUrl}
         imageAlt={`${service.title} by AKT Air Management Systems in Hyderabad`}
         canonicalPath={`${ROUTES.SERVICES}/${service.slug}`}
@@ -55,7 +58,9 @@ export function ServiceDetailPage() {
         ]}
         serviceSchema={{
           name: service.title,
+          alternateName: service.seo?.alternateName,
           description: service.fullDescription,
+          serviceType: service.seo?.serviceType || service.category,
           category: service.category
         }}
       />

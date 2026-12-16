@@ -2,24 +2,27 @@ import { Link } from "react-router-dom";
 import { ArrowRight, CheckCircle2, Target, Eye, Factory } from "lucide-react";
 import { SeoHead } from "../../components/common/SeoHead/SeoHead";
 import { ROUTES } from "../../constants/routes";
-import { ABOUT_DATA, SITE_SETTINGS, WHY_CHOOSE_AKT } from "../../data/siteData";
+import { ABOUT_DATA, PAGE_SEO, SITE_SETTINGS, WHY_CHOOSE_AKT } from "../../data/siteData";
 import { PublicLayout } from "../../layouts/PublicLayout/PublicLayout";
 import styles from "./About.module.css";
+
+const ABOUT_BREADCRUMBS = [
+  { name: "Home", url: ROUTES.HOME },
+  { name: "About Us", url: ROUTES.ABOUT }
+];
 
 export function AboutPage() {
   return (
     <PublicLayout>
       <SeoHead
-        title={`About Us | ${SITE_SETTINGS.companyName}`}
-        description="Learn about AKT Air Management Systems Pvt. Ltd. in Hyderabad — in-house HVAC ducting fabrication and MS/SS structural steel manufacturing."
-        image={ABOUT_DATA.heroImageUrl}
-        imageAlt="AKT Air Management Systems HVAC ducting and steel fabrication workshop in Hyderabad"
+        title={PAGE_SEO.about.title}
+        description={PAGE_SEO.about.description}
+        keywords={PAGE_SEO.about.keywords}
+        image={PAGE_SEO.about.image}
+        imageAlt={PAGE_SEO.about.imageAlt}
         canonicalPath={ROUTES.ABOUT}
         pageType="AboutPage"
-        breadcrumbs={[
-          { name: "Home", url: ROUTES.HOME },
-          { name: "About Us", url: ROUTES.ABOUT }
-        ]}
+        breadcrumbs={ABOUT_BREADCRUMBS}
       />
 
       <section
